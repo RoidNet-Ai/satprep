@@ -1,0 +1,58 @@
+=== GOOGLE PLAY — ENGLISH (copy-paste ready) ===
+Keyword data (keywords.roidnet.com, US, Nov 28 2026): primary "compound interest calculator" 823K vol LOW comp; "investment calculator" 450K; "retirement calculator" 368K; "401k calculator" 165K; "interest calculator" 135K; "coast fire calculator" 40.5K; "fire calculator" 18.1K — all LOW competition.
+
+App Title (29/30 chars):
+SAT Prep: Math + Vocab
+
+Short Description (78/80 chars):
+Compound interest calculator + retirement & FIRE planner. See your money grow!
+
+Full Description (3,312/4,000 chars):
+Grow your wealth with a powerful compound interest calculator, retirement calculator and FIRE calculator in one clean app. Whether you search for a compound interest calculator, an investment calculator, a savings calculator or a retirement calculator, this compound interest calculator gives you every answer in seconds.
+
+📈 COMPOUND INTEREST CALCULATOR
+The compound interest calculator shows exactly how your money compounds over time. Enter your initial investment, monthly contributions and interest rate, and the compound interest calculator projects your future value instantly. Unlike a basic interest calculator, this compound interest calculator supports daily, monthly, quarterly and annual compounding, contribution timing, yearly contribution increases and inflation adjustment, so the compound interest calculator shows your real returns in today's money. Every compound interest calculator result comes with a growth chart and a year-by-year table.
+
+🏖️ RETIREMENT CALCULATOR
+Plan retirement with a retirement calculator built for real life. The retirement calculator projects your savings at retirement, the nest egg you need, your sustainable monthly income and whether you face a shortfall or surplus. Use the retirement calculator as a 401k calculator, an investment calculator or a savings calculator: set your current age, retirement age, contributions and returns and the retirement calculator does the rest. This retirement calculator even shows the age your money runs out.
+
+🔥 FIRE CALCULATOR
+Join the financial independence retire early movement with a complete FIRE calculator. The FIRE calculator computes your FIRE number from your expenses and safe withdrawal rate, your savings rate, and the exact years and date until you reach FIRE. This FIRE calculator includes Coast FIRE, Lean FIRE, Barista FIRE and Fat FIRE variants, making it the most complete coast fire calculator and fire calculator for early retirement planning. Track your coast fire calculator target and watch your financial independence retire early date move closer.
+
+✅ WHY THIS COMPOUND INTEREST CALCULATOR
+✅ Compound interest calculator + retirement calculator + FIRE calculator in one app
+✅ Real investment calculator with inflation-adjusted results
+✅ Savings calculator and 401k calculator modes included
+✅ Coast fire calculator with Lean, Barista and Fat FIRE variants
+✅ Beautiful charts and year-by-year breakdowns
+✅ English and Arabic, light and dark themes
+✅ Works offline — your numbers never leave your phone
+
+
+💡 HOW THE COMPOUND INTEREST CALCULATOR WORKS
+Start with any initial amount, add a monthly contribution, pick your annual return and let the compound interest calculator compound it daily, monthly, quarterly or yearly. Watch deposits and interest separate on the growth chart, then open the year-by-year table to see every year of the plan. The compound interest calculator also works as an interest calculator for savings accounts and as an investment calculator for index funds.
+
+🎯 WHO THIS RETIREMENT CALCULATOR IS FOR
+Savers, investors, 401k planners and anyone chasing financial independence retire early. Use the retirement calculator as a 401k calculator, use the savings calculator mode for goals, and use the FIRE calculator and coast fire calculator to plan early retirement. One compound interest calculator, every answer.
+
+Millions search for a compound interest calculator every month because compounding is the engine of wealth. Download this compound interest calculator, retirement calculator and FIRE calculator now and see your money grow!
+
+Estimates are for education only and are not financial advice.
+
+Category: Finance (primary) → Tools → Business
+Tags: Finance, Investing, Budgeting, Retirement, Calculator, Money Manager, Savings, Wealth
+
+What's New (v1.0.0):
+🎉 First release!
+📈 Compound interest calculator with charts and yearly tables
+🏖️ Retirement calculator with nest egg and income projections
+🔥 FIRE calculator: FIRE number, Coast/Lean/Barista/Fat FIRE
+🌍 English + Arabic, dark mode
+⭐ Enjoying the app? A quick rating helps us a lot!
+
+In-App Products (Play Console):
+- Product ID: pro_weekly | Name: Premium Weekly | Base plan ID: weekly-auto (auto-renewing)
+- Product ID: pro_monthly | Name: Premium Monthly | Base plan ID: monthly-auto (auto-renewing)
+- Product ID: pro_yearly | Name: Premium Yearly | Base plan ID: yearly-auto (auto-renewing)
+- Product ID: pro_lifetime | Name: Premium Lifetime (one-time, non-consumable)
+Benefits: Ad-free experience, full year-by-year breakdown tables.

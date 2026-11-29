@@ -1,0 +1,50 @@
+=== APP STORE — ENGLISH (copy-paste ready) ===
+Remember: iOS ranking comes from Name + Subtitle + the 100-char keyword field, never from description density. No emoji anywhere.
+
+App Name (29/30): SAT Prep: Math + Vocab
+Subtitle (28/30): Retirement & Savings Planner
+
+Keyword Field (95/100, commas only, no repeats of name/subtitle words):
+401k,investment,interest,money,growth,wealth,net worth,coast fire,dividend,finance,early retire
+
+Promotional Text (163/170):
+New: Coast FIRE, Lean FIRE, Barista FIRE and Fat FIRE variants, inflation-adjusted results, and year-by-year growth tables. Plan your financial independence today.
+
+Description:
+See exactly how your money grows. This app combines a compound interest calculator, a retirement calculator and a FIRE calculator in one fast, offline experience.
+
+COMPOUND INTEREST
+Project your future value from an initial investment, monthly contributions and any interest rate. Choose daily, monthly, quarterly or annual compounding, set contribution timing and yearly increases, and adjust for inflation to see your results in today's money. A clear growth chart and a year-by-year table show deposits versus interest.
+
+RETIREMENT
+Project your savings at retirement, the nest egg you need, and your sustainable monthly income. See instantly whether you face a shortfall or a surplus, and the age your savings would run out.
+
+FIRE
+Compute your FIRE number from your annual expenses and safe withdrawal rate, track your savings rate, and get the years and estimated date to financial independence. Includes Coast FIRE, Lean FIRE, Barista FIRE and Fat FIRE variants.
+
+DESIGNED FOR EVERYDAY USE
+- English and Arabic with full right-to-left support
+- Light and dark themes
+- Works completely offline
+- No account required
+
+Estimates are for education only and are not financial advice.
+
+Support: info@roidnet.com
+
+Primary Category: Finance
+Secondary Category: Utilities
+
+What's New (v1.0.0):
+First release.
+- Compound interest calculator with charts and yearly tables
+- Retirement calculator with nest egg and income projections
+- FIRE calculator with Coast, Lean, Barista and Fat variants
+- English and Arabic, dark mode
+
+App Store Connect Products (one subscription group, auto-renewable + non-consumable lifetime):
+- Reference Name: Premium Weekly | Product ID: pro_weekly (auto-renewable)
+- Reference Name: Premium Monthly | Product ID: pro_monthly (auto-renewable)
+- Reference Name: Premium Yearly | Product ID: pro_yearly (auto-renewable)
+- Reference Name: Premium Lifetime | Product ID: pro_lifetime (non-consumable)
+Display name: Premium | Description: Ad-free experience and full year-by-year breakdown tables.
