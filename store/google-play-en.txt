@@ -55,4 +55,4 @@ In-App Products (Play Console):
 - Product ID: pro_monthly | Name: Premium Monthly | Base plan ID: monthly-auto (auto-renewing)
 - Product ID: pro_yearly | Name: Premium Yearly | Base plan ID: yearly-auto (auto-renewing)
 - Product ID: pro_lifetime | Name: Premium Lifetime (one-time, non-consumable)
-Benefits: Ad-free experience, full year-by-year breakdown tables.
+Benefits: Supports ongoing development and unlocks Pro features.

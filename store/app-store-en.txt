@@ -47,4 +47,4 @@ App Store Connect Products (one subscription group, auto-renewable + non-consuma
 - Reference Name: Premium Monthly | Product ID: pro_monthly (auto-renewable)
 - Reference Name: Premium Yearly | Product ID: pro_yearly (auto-renewable)
 - Reference Name: Premium Lifetime | Product ID: pro_lifetime (non-consumable)
-Display name: Premium | Description: Ad-free experience and full year-by-year breakdown tables.
+Display name: Premium | Description: Supports ongoing development and unlocks Pro features.
