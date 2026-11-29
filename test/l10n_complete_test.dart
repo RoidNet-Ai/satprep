@@ -44,4 +44,29 @@ void main() {
       expect(bad, isEmpty, reason: '$name placeholder mismatch');
     });
   }
+
+  test('no leftover text from other apps or the template', () {
+    final own = RegExp(r"appNameEn = '([^']*)'")
+        .firstMatch(File('lib/core/config/app_config.dart').readAsStringSync())!
+        .group(1)!
+        .toLowerCase();
+    final banned = <String>[
+      'CDL', 'FMCSA', 'DMV', 'Hanuman', 'Bhagavad', 'Quran',
+      'SAT Prep', 'UPSC Prelims Prep', 'NEET MCQ Practice', 'SSC CGL Maths',
+      'NCERT Notes', 'Tes IQ', 'Speed Reading Trainer', 'Chess Puzzles',
+      'GK Quiz', 'Mortgage & Loan', 'SIP EMI FD', 'English Urdu', 'Bahasa Inggris',
+    ].where((b) {
+      final l = b.toLowerCase();
+      return !own.contains(l) && !l.contains(own);
+    }).toList();
+    final hits = <String>[];
+    for (final f in files) {
+      final text = f.readAsStringSync();
+      for (final b in banned) {
+        final re = RegExp(r'\b' + RegExp.escape(b) + r'\b', caseSensitive: true);
+        if (re.hasMatch(text)) hits.add('${f.path.split('/').last}: $b');
+      }
+    }
+    expect(hits, isEmpty);
+  });
 }
