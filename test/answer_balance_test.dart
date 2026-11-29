@@ -13,4 +13,17 @@ void main() {
           reason: 'slot $i has ${counts[i]} of $n: $counts');
     }
   });
+
+  test('correct answer is not the longest option too often', () {
+    var longest = 0;
+    for (final q in satBank) {
+      final lens = q.options.map((o) => o.length).toList();
+      final max = lens.reduce((a, b) => a > b ? a : b);
+      if (lens[q.answerIndex] == max && lens.where((l) => l == max).length == 1) {
+        longest++;
+      }
+    }
+    expect(longest / satBank.length, lessThan(0.45),
+        reason: 'longest option is correct in \$longest of \${satBank.length}');
+  });
 }
