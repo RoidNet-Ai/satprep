@@ -10,7 +10,7 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get adFree => 'تجربة بدون إعلانات';
+  String get adFree => 'ميزات برو';
 
   @override
   String get adInspectorOpening => 'مفتش الإعلانات: جاري الفتح...';

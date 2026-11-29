@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get adFree => 'Ad-Free Experience';
+  String get adFree => 'Pro features';
 
   @override
   String get adInspectorOpening => 'Ad Inspector: Opening...';

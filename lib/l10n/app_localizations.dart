@@ -103,7 +103,7 @@ abstract class AppLocalizations {
   /// No description provided for @adFree.
   ///
   /// In en, this message translates to:
-  /// **'Ad-Free Experience'**
+  /// **'Pro features'**
   String get adFree;
 
   /// No description provided for @adInspectorOpening.

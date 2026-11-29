@@ -10,7 +10,7 @@ class AppLocalizationsEs extends AppLocalizations {
   AppLocalizationsEs([String locale = 'es']) : super(locale);
 
   @override
-  String get adFree => 'Experiencia sin anuncios';
+  String get adFree => 'Funciones Pro';
 
   @override
   String get adInspectorOpening => 'Inspector de anuncios: Abriendo...';

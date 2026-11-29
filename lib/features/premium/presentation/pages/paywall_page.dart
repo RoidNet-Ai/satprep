@@ -108,7 +108,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
             style: theme.textTheme.titleLarge,
           ),
           const SizedBox(height: 16),
-          _FeatureRow(icon: Icons.block, text: l10n.adFree),
+          _FeatureRow(icon: Icons.workspace_premium, text: l10n.adFree),
           _FeatureRow(icon: Icons.table_chart_outlined, text: l10n.fullBreakdownFeature),
           _FeatureRow(icon: Icons.favorite_outline, text: l10n.supportDevFeature),
           const SizedBox(height: 24),
