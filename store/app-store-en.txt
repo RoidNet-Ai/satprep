@@ -1,50 +1,48 @@
-=== APP STORE — ENGLISH (copy-paste ready) ===
-Remember: iOS ranking comes from Name + Subtitle + the 100-char keyword field, never from description density. No emoji anywhere.
+=== APP STORE — EN (copy-paste ready) ===
+Remember: iOS ranking comes from Name + Subtitle + the 100-char keyword field.
 
-App Name (29/30): SAT Prep: Math + Vocab
-Subtitle (28/30): Retirement & Savings Planner
+App Name (24/30): SAT Practice Test & Prep
+Subtitle (21/30): Drills, vocab, module
 
-Keyword Field (95/100, commas only, no repeats of name/subtitle words):
-401k,investment,interest,money,growth,wealth,net worth,coast fire,dividend,finance,early retire
+Keyword Field (87/100, commas only):
+digital,math,vocabulary,words,algebra,geometry,flashcards,adaptive,study,plan,quiz,exam
 
-Promotional Text (163/170):
-New: Coast FIRE, Lean FIRE, Barista FIRE and Fat FIRE variants, inflation-adjusted results, and year-by-year growth tables. Plan your financial independence today.
+Promotional Text (77/170):
+177 math drills with worked solutions, 60 vocab cards and an adaptive module.
 
 Description:
-See exactly how your money grows. This app combines a compound interest calculator, a retirement calculator and a FIRE calculator in one fast, offline experience.
+SAT practice test and prep for the digital SAT, with original practice content.
 
-COMPOUND INTEREST
-Project your future value from an initial investment, monthly contributions and any interest rate. Choose daily, monthly, quarterly or annual compounding, set contribution timing and yearly increases, and adjust for inflation to see your results in today's money. A clear growth chart and a year-by-year table show deposits versus interest.
+MATH DRILLS BY SKILL
+177 original SAT-style questions across algebra, problem solving & data, and geometry, each with a worked solution.
 
-RETIREMENT
-Project your savings at retirement, the nest egg you need, and your sustainable monthly income. See instantly whether you face a shortfall or a surplus, and the age your savings would run out.
+VOCABULARY DECK
+60 high-frequency SAT words with original definitions and context sentences.
 
-FIRE
-Compute your FIRE number from your annual expenses and safe withdrawal rate, track your savings rate, and get the years and estimated date to financial independence. Includes Coast FIRE, Lean FIRE, Barista FIRE and Fat FIRE variants.
+ADAPTIVE PRACTICE MODULE
+A two-stage, 18-question timed module that routes stage 2 by your stage-1 score, like the digital SAT. Ends with a rough score band, labeled as an estimate - not an official College Board prediction.
 
-DESIGNED FOR EVERYDAY USE
-- English and Arabic with full right-to-left support
-- Light and dark themes
-- Works completely offline
-- No account required
+STUDY PLAN
+Set your test date for a week-by-week focus plan.
 
-Estimates are for education only and are not financial advice.
+LANGUAGES
+English, Spanish and Arabic.
+
+PREMIUM
+Optional subscription: weekly, monthly, yearly or lifetime.
+
+Not affiliated with the College Board.
 
 Support: info@roidnet.com
 
-Primary Category: Finance
-Secondary Category: Utilities
+Primary Category: Education
 
 What's New (v1.0.0):
-First release.
-- Compound interest calculator with charts and yearly tables
-- Retirement calculator with nest egg and income projections
-- FIRE calculator with Coast, Lean, Barista and Fat variants
-- English and Arabic, dark mode
+First release: 177 math drills, 60 vocab cards, adaptive module, study plan, English/Spanish/Arabic.
 
 App Store Connect Products (one subscription group, auto-renewable + non-consumable lifetime):
-- Reference Name: Premium Weekly | Product ID: pro_weekly (auto-renewable)
-- Reference Name: Premium Monthly | Product ID: pro_monthly (auto-renewable)
-- Reference Name: Premium Yearly | Product ID: pro_yearly (auto-renewable)
-- Reference Name: Premium Lifetime | Product ID: pro_lifetime (non-consumable)
-Display name: Premium | Description: Supports ongoing development and unlocks Pro features.
+- Product ID: pro_weekly | Name: Pro Weekly | (auto-renewing)
+- Product ID: pro_monthly | Name: Pro Monthly | (auto-renewing)
+- Product ID: pro_yearly | Name: Pro Yearly | (auto-renewing)
+- Product ID: pro_lifetime | Name: Pro Lifetime (one-time, non-consumable)
+Display name: Pro | Description: Supports ongoing development and unlocks Pro features.
