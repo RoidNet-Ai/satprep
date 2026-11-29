@@ -5,8 +5,8 @@ import 'package:satprep/features/quiz/domain/sat_engine.dart';
 
 void main() {
   group('bank', () {
-    test('has 120 well formed math questions', () {
-      expect(satBank.length, 120);
+    test('has 150 well formed math questions', () {
+      expect(satBank.length, 150);
       for (final q in satBank) {
         expect(q.options.length, 4, reason: q.id);
         expect(q.answerIndex, inInclusiveRange(0, 3), reason: q.id);
@@ -26,9 +26,9 @@ void main() {
     });
 
     test('skill counts', () {
-      expect(satBySkill(SatSkill.algebra).length, 40);
-      expect(satBySkill(SatSkill.data).length, 40);
-      expect(satBySkill(SatSkill.geometry).length, 40);
+      expect(satBySkill(SatSkill.algebra).length, 50);
+      expect(satBySkill(SatSkill.data).length, 50);
+      expect(satBySkill(SatSkill.geometry).length, 50);
     });
   });
 

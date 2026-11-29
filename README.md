@@ -5,8 +5,8 @@ deck, an adaptive two-stage module and a study plan.
 
 ## Content (all original)
 
-- 120 SAT-style math questions with worked solutions:
-  algebra 40, problem solving & data 40, geometry 40.
+- 150 SAT-style math questions with worked solutions:
+  algebra 50, problem solving & data 50, geometry 50.
 - 60 high-frequency SAT words with original definitions and context
   sentences; flip-card deck with known/learning tracking.
 - Adaptive module: 18 timed questions in two stages, stage-2 routed by
