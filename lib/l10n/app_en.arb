@@ -136,5 +136,7 @@
   "versionInfo": "App Version {version}",
   "weeklyFocus": "Weekly focus",
   "weeksLeftLabel": "weeks left",
-  "yesILikeIt": "Yes, I like it"
+  "yesILikeIt": "Yes, I like it",
+  "reviewMistakes": "Review mistakes",
+  "@reviewMistakes": {}
 }

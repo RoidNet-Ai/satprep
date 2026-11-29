@@ -136,5 +136,7 @@
   "versionInfo": "إصدار التطبيق {version}",
   "weeklyFocus": "التركيز الأسبوعي",
   "weeksLeftLabel": "أسابيع متبقية",
-  "yesILikeIt": "نعم، أعجبني"
+  "yesILikeIt": "نعم، أعجبني",
+  "reviewMistakes": "مراجعة الأخطاء",
+  "@reviewMistakes": {}
 }

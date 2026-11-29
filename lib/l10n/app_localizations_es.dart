@@ -255,4 +255,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get yesILikeIt => 'Sí, me gusta';
+
+  @override
+  String get reviewMistakes => 'Repasar errores';
 }

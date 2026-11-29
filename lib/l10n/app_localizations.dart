@@ -567,6 +567,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Yes, I like it'**
   String get yesILikeIt;
+
+  /// No description provided for @reviewMistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'Review mistakes'**
+  String get reviewMistakes;
 }
 
 class _AppLocalizationsDelegate

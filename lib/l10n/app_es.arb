@@ -136,5 +136,7 @@
   "versionInfo": "Versión de la app {version}",
   "weeklyFocus": "Enfoque semanal",
   "weeksLeftLabel": "semanas restantes",
-  "yesILikeIt": "Sí, me gusta"
+  "yesILikeIt": "Sí, me gusta",
+  "reviewMistakes": "Repasar errores",
+  "@reviewMistakes": {}
 }

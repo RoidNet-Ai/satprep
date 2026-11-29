@@ -250,4 +250,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get yesILikeIt => 'نعم، أعجبني';
+
+  @override
+  String get reviewMistakes => 'مراجعة الأخطاء';
 }

@@ -5,6 +5,7 @@ import 'package:satprep/l10n/app_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../data/sat_model.dart';
+import '../../domain/mistake_book.dart';
 
 class SatRunner extends StatefulWidget {
   final List<SatQuestion> questions;
@@ -54,6 +55,7 @@ class _SatRunnerState extends State<SatRunner> {
       _correctness.add(ok);
       if (ok) _score += 1;
     });
+    MistakeBook.record(q.id, i == q.answerIndex);
     SharedPreferences.getInstance().then((prefs) {
       final raw = prefs.getStringList('sat_acc') ?? [];
       raw.add('${q.skill.name}|${i == q.answerIndex ? 1 : 0}');
