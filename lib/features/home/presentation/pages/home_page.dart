@@ -29,7 +29,7 @@ class _HomePageState extends State<HomePage> {
       l10n.tabModule,
       l10n.tabPlan,
     ];
-    const pages = [DrillsPage(), VocabPage(), ModulePage(), PlanPage()];
+    final pages = [DrillsPage(), VocabPage(), ModulePage(), PlanPage()];
 
     return DoubleBackToCloseWrapper(
       message: l10n.pressBackAgainToExit,
