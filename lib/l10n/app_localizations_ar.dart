@@ -52,7 +52,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get finishQuiz => 'إنهاء';
 
   @override
-  String get fullBreakdownFeature => 'جداول التفاصيل سنة بسنة كاملة';
+  String get fullBreakdownFeature => 'ساعد في تمويل محتوى وتحديثات جديدة';
 
   @override
   String get generalSettings => 'الإعدادات العامة';

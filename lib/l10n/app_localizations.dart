@@ -187,7 +187,7 @@ abstract class AppLocalizations {
   /// No description provided for @fullBreakdownFeature.
   ///
   /// In en, this message translates to:
-  /// **'Full year-by-year breakdown tables'**
+  /// **'Help fund new content and updates'**
   String get fullBreakdownFeature;
 
   /// No description provided for @generalSettings.

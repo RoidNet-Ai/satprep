@@ -52,7 +52,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get finishQuiz => 'Finish';
 
   @override
-  String get fullBreakdownFeature => 'Full year-by-year breakdown tables';
+  String get fullBreakdownFeature => 'Help fund new content and updates';
 
   @override
   String get generalSettings => 'General Settings';

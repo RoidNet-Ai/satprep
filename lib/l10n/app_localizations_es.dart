@@ -52,7 +52,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get finishQuiz => 'Terminar';
 
   @override
-  String get fullBreakdownFeature => 'Tablas completas año por año';
+  String get fullBreakdownFeature =>
+      'Ayuda a financiar contenido y actualizaciones nuevas';
 
   @override
   String get generalSettings => 'Ajustes generales';
