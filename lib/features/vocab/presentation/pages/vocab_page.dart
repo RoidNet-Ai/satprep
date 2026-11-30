@@ -3,7 +3,6 @@ import 'package:satprep/l10n/app_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../../quiz/data/sat_bank.dart';
-import '../../../quiz/data/sat_model.dart';
 
 class VocabPage extends StatefulWidget {
   const VocabPage({super.key});
