@@ -1,4 +1,4 @@
-package com.roidnet.compoundinterest.fire
+package com.roidnet.satprep
 
 import io.flutter.embedding.android.FlutterActivity
 
