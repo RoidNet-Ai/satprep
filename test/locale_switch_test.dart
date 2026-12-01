@@ -13,34 +13,45 @@ import 'package:satprep/l10n/app_localizations.dart';
 const _sameInBoth = <int>{};
 
 List<String> _texts(WidgetTester tester) => tester
-    .widgetList<Text>(find.descendant(
-        of: find.byType(IndexedStack), matching: find.byType(Text)))
+    .widgetList<Text>(
+      find.descendant(
+        of: find.byType(IndexedStack),
+        matching: find.byType(Text),
+      ),
+    )
     .map((t) => t.data ?? t.textSpan?.toPlainText() ?? '')
     .toList();
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('every tab re-renders in the new language after a switch',
-      (tester) async {
+  testWidgets('every tab re-renders in the new language after a switch', (
+    tester,
+  ) async {
     SharedPreferences.setMockInitialValues({});
     tester.view.physicalSize = const Size(1080, 2400);
     tester.view.devicePixelRatio = 3.0;
     addTearDown(tester.view.reset);
 
-    await tester.pumpWidget(ProviderScope(child: Consumer(builder: (c, ref, _) {
-      return MaterialApp(
-        locale: ref.watch(localeStateProvider) ?? const Locale('en'),
-        supportedLocales: AppLocalizations.supportedLocales,
-        localizationsDelegates: const [
-          AppLocalizations.delegate,
-          GlobalMaterialLocalizations.delegate,
-          GlobalWidgetsLocalizations.delegate,
-          GlobalCupertinoLocalizations.delegate,
-        ],
-        home: const HomePage(),
-      );
-    })));
+    await tester.pumpWidget(
+      ProviderScope(
+        child: Consumer(
+          builder: (c, ref, _) {
+            return MaterialApp(
+              locale: ref.watch(localeStateProvider) ?? const Locale('en'),
+              supportedLocales: AppLocalizations.supportedLocales,
+              localizationsDelegates: const [
+                AppLocalizations.delegate,
+                GlobalMaterialLocalizations.delegate,
+                GlobalWidgetsLocalizations.delegate,
+                GlobalCupertinoLocalizations.delegate,
+              ],
+              home: const HomePage(),
+            );
+          },
+        ),
+      ),
+    );
     await tester.pump(const Duration(milliseconds: 300));
     final tabs = find.byType(NavigationDestination).evaluate().length;
     expect(tabs, greaterThan(1));
@@ -53,8 +64,9 @@ void main() {
       before.add(_texts(tester));
     }
 
-    final container =
-        ProviderScope.containerOf(tester.element(find.byType(HomePage)));
+    final container = ProviderScope.containerOf(
+      tester.element(find.byType(HomePage)),
+    );
     await container
         .read(localeStateProvider.notifier)
         .setLocale(const Locale('ar'));
@@ -70,7 +82,10 @@ void main() {
     tester.takeException();
     // ignore: avoid_print
     print('SAME_TABS $same');
-    expect(same, _sameInBoth,
-        reason: 'tabs that did not re-render after the language switch');
+    expect(
+      same,
+      _sameInBoth,
+      reason: 'tabs that did not re-render after the language switch',
+    );
   });
 }

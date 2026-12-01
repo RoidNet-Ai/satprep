@@ -33,5 +33,6 @@ class LocaleState extends Notifier<Locale?> {
   }
 }
 
-final localeStateProvider =
-    NotifierProvider<LocaleState, Locale?>(LocaleState.new);
+final localeStateProvider = NotifierProvider<LocaleState, Locale?>(
+  LocaleState.new,
+);

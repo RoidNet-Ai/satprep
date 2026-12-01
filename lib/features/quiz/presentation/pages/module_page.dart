@@ -59,20 +59,30 @@ class _ModulePageState extends State<ModulePage> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.emoji_events_outlined,
-                    size: 72, color: theme.colorScheme.primary),
+                Icon(
+                  Icons.emoji_events_outlined,
+                  size: 72,
+                  color: theme.colorScheme.primary,
+                ),
                 const SizedBox(height: 16),
-                Text('${_score1! + _score2!}/18',
-                    style: theme.textTheme.displaySmall
-                        ?.copyWith(fontWeight: FontWeight.bold)),
+                Text(
+                  '${_score1! + _score2!}/18',
+                  style: theme.textTheme.displaySmall?.copyWith(
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
                 const SizedBox(height: 8),
-                Text('${l10n.scoreEstimate}: $band',
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.titleMedium),
+                Text(
+                  '${l10n.scoreEstimate}: $band',
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleMedium,
+                ),
                 const SizedBox(height: 8),
-                Text(l10n.scoreDisclaimer,
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.bodySmall),
+                Text(
+                  l10n.scoreDisclaimer,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodySmall,
+                ),
                 const SizedBox(height: 24),
                 FilledButton.icon(
                   onPressed: () => setState(() {
@@ -96,17 +106,21 @@ class _ModulePageState extends State<ModulePage> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Icon(Icons.alt_route,
-                  size: 72, color: theme.colorScheme.primary),
+              Icon(Icons.alt_route, size: 72, color: theme.colorScheme.primary),
               const SizedBox(height: 16),
-              Text(l10n.moduleTitle,
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.titleLarge
-                      ?.copyWith(fontWeight: FontWeight.bold)),
+              Text(
+                l10n.moduleTitle,
+                textAlign: TextAlign.center,
+                style: theme.textTheme.titleLarge?.copyWith(
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
               const SizedBox(height: 8),
-              Text(l10n.moduleSub,
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.bodyMedium),
+              Text(
+                l10n.moduleSub,
+                textAlign: TextAlign.center,
+                style: theme.textTheme.bodyMedium,
+              ),
               const SizedBox(height: 24),
               FilledButton.icon(
                 onPressed: () =>

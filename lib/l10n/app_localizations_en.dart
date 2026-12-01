@@ -184,6 +184,9 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get skillAdvanced => 'Advanced Math';
+
+  @override
   String get skillAlgebra => 'Algebra';
 
   @override

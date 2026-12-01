@@ -33,6 +33,8 @@ class _DrillsPageState extends State<DrillsPage> {
     switch (s) {
       case SatSkill.algebra:
         return l10n.skillAlgebra;
+      case SatSkill.advanced:
+        return l10n.skillAdvanced;
       case SatSkill.data:
         return l10n.skillData;
       case SatSkill.geometry:
@@ -44,6 +46,8 @@ class _DrillsPageState extends State<DrillsPage> {
     switch (s) {
       case SatSkill.algebra:
         return Icons.functions_outlined;
+      case SatSkill.advanced:
+        return Icons.superscript_outlined;
       case SatSkill.data:
         return Icons.bar_chart_outlined;
       case SatSkill.geometry:
@@ -72,20 +76,25 @@ class _DrillsPageState extends State<DrillsPage> {
       child: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Text(l10n.pickSkill,
-              style: theme.textTheme.titleMedium
-                  ?.copyWith(fontWeight: FontWeight.bold)),
+          Text(
+            l10n.pickSkill,
+            style: theme.textTheme.titleMedium?.copyWith(
+              fontWeight: FontWeight.bold,
+            ),
+          ),
           const SizedBox(height: 12),
           Card(
             child: ListTile(
-              leading: Icon(Icons.replay_outlined,
-                  color: theme.colorScheme.primary),
+              leading: Icon(
+                Icons.replay_outlined,
+                color: theme.colorScheme.primary,
+              ),
               title: Text(l10n.reviewMistakes),
               subtitle: Text('${_mistakes.length} ${l10n.questionsCount}'),
               trailing: const Icon(Icons.chevron_right),
               enabled: _mistakes.isNotEmpty,
-              onTap: () => setState(
-                  () => _round = _mistakes.reversed.take(10).toList()),
+              onTap: () =>
+                  setState(() => _round = _mistakes.reversed.take(10).toList()),
             ),
           ),
           for (final s in SatSkill.values)
@@ -94,7 +103,8 @@ class _DrillsPageState extends State<DrillsPage> {
                 leading: Icon(_icon(s), color: theme.colorScheme.primary),
                 title: Text(skillLabel(l10n, s)),
                 subtitle: Text(
-                    '${satBySkill(s).length} ${l10n.questionsCount}'),
+                  '${satBySkill(s).length} ${l10n.questionsCount}',
+                ),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => setState(() => _round = SatEngine.drill(s)),
               ),

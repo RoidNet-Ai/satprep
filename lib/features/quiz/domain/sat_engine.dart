@@ -13,17 +13,17 @@ class SatEngine {
 
   /// Module stage 1: mixed standard questions, like a first module.
   static List<SatQuestion> moduleStage1({int size = 9, int? seed}) {
-    final pool =
-        satBank.where((q) => !q.hard).toList()..shuffle(Random(seed));
+    final pool = satBank.where((q) => !q.hard).toList()..shuffle(Random(seed));
     return pool.take(size).toList();
   }
 
   /// Module stage 2: routed harder or standard by stage-1 accuracy.
-  static List<SatQuestion> moduleStage2(bool routedHard,
-      {int size = 9, int? seed}) {
-    final pool = satBank
-        .where((q) => routedHard ? q.hard : !q.hard)
-        .toList()
+  static List<SatQuestion> moduleStage2(
+    bool routedHard, {
+    int size = 9,
+    int? seed,
+  }) {
+    final pool = satBank.where((q) => routedHard ? q.hard : !q.hard).toList()
       ..shuffle(Random(seed));
     return pool.take(size).toList();
   }

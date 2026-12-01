@@ -5,16 +5,14 @@ class AppTypography {
   AppTypography._();
 
   static TextStyle resultHero(BuildContext context) =>
-      Theme.of(context).textTheme.headlineMedium!.copyWith(
-            fontSize: 34,
-            fontWeight: FontWeight.w800,
-          );
+      Theme.of(context).textTheme.headlineMedium!
+          .copyWith(fontSize: 34, fontWeight: FontWeight.w800);
 
   static TextStyle resultLabel(BuildContext context) =>
       Theme.of(context).textTheme.bodyMedium!.copyWith(
-            fontSize: 13,
-            color: Theme.of(context).brightness == Brightness.dark
-                ? Colors.white70
-                : Colors.black54,
-          );
+        fontSize: 13,
+        color: Theme.of(context).brightness == Brightness.dark
+            ? Colors.white70
+            : Colors.black54,
+      );
 }

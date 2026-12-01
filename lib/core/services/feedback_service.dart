@@ -22,12 +22,12 @@ class FeedbackService {
       await FirebaseFirestore.instance
           .collection(AppConfig.feedbackCollection)
           .add({
-        'message': message,
-        'timestamp': FieldValue.serverTimestamp(),
-        'appVersion': '${packageInfo.version} (${packageInfo.buildNumber})',
-        'platform': Platform.isAndroid ? 'Android' : 'iOS',
-        'language': Intl.getCurrentLocale(),
-      });
+            'message': message,
+            'timestamp': FieldValue.serverTimestamp(),
+            'appVersion': '${packageInfo.version} (${packageInfo.buildNumber})',
+            'platform': Platform.isAndroid ? 'Android' : 'iOS',
+            'language': Intl.getCurrentLocale(),
+          });
     } catch (e) {
       debugPrint('Feedback submit failed: $e');
     }

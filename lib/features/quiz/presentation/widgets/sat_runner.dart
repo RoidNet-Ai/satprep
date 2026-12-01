@@ -94,37 +94,43 @@ class _SatRunnerState extends State<SatRunner> {
                   child: Chip(
                     avatar: const Icon(Icons.timer_outlined, size: 18),
                     label: Text(
-                        '${_seconds ~/ 60}:${(_seconds % 60).toString().padLeft(2, '0')}'),
+                      '${_seconds ~/ 60}:${(_seconds % 60).toString().padLeft(2, '0')}',
+                    ),
                   ),
                 ),
-              Text('${_index + 1}/${widget.questions.length}',
-                  style: theme.textTheme.titleSmall),
+              Text(
+                '${_index + 1}/${widget.questions.length}',
+                style: theme.textTheme.titleSmall,
+              ),
               const Spacer(),
-              Text('${l10n.correct}: $_score/${_correctness.length}',
-                  style: theme.textTheme.titleSmall),
+              Text(
+                '${l10n.correct}: $_score/${_correctness.length}',
+                style: theme.textTheme.titleSmall,
+              ),
             ],
           ),
         ),
-        LinearProgressIndicator(
-          value: (_index + 1) / widget.questions.length,
-        ),
+        LinearProgressIndicator(value: (_index + 1) / widget.questions.length),
         Expanded(
           child: ListView(
             padding: const EdgeInsets.all(16),
             children: [
-              Text(q.question,
-                  style: theme.textTheme.titleMedium
-                      ?.copyWith(fontWeight: FontWeight.bold)),
+              Text(
+                q.question,
+                style: theme.textTheme.titleMedium?.copyWith(
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
               const SizedBox(height: 16),
               for (var i = 0; i < q.options.length; i++)
                 Card(
                   color: !answered
                       ? null
                       : i == q.answerIndex
-                          ? Colors.green.shade100
-                          : i == _picked
-                              ? Colors.red.shade100
-                              : null,
+                      ? Colors.green.shade100
+                      : i == _picked
+                      ? Colors.red.shade100
+                      : null,
                   child: ListTile(
                     title: Text(q.options[i]),
                     onTap: () => _pick(q, i),
@@ -149,9 +155,11 @@ class _SatRunnerState extends State<SatRunner> {
             child: FilledButton.icon(
               onPressed: _next,
               icon: const Icon(Icons.arrow_forward),
-              label: Text(_index < widget.questions.length - 1
-                  ? l10n.nextQuestion
-                  : l10n.finishQuiz),
+              label: Text(
+                _index < widget.questions.length - 1
+                    ? l10n.nextQuestion
+                    : l10n.finishQuiz,
+              ),
             ),
           ),
       ],

@@ -13,14 +13,15 @@ class AppTheme {
 
   static ThemeData _base(Brightness brightness) {
     final isDark = brightness == Brightness.dark;
-    final scheme = ColorScheme.fromSeed(
-      seedColor: AppColors.primary,
-      brightness: brightness,
-    ).copyWith(
-      primary: isDark ? AppColors.primaryDark : AppColors.primary,
-      secondary: AppColors.secondary,
-      surface: isDark ? AppColors.surfaceDark : Colors.white,
-    );
+    final scheme =
+        ColorScheme.fromSeed(
+          seedColor: AppColors.primary,
+          brightness: brightness,
+        ).copyWith(
+          primary: isDark ? AppColors.primaryDark : AppColors.primary,
+          secondary: AppColors.secondary,
+          surface: isDark ? AppColors.surfaceDark : Colors.white,
+        );
 
     return ThemeData(
       useMaterial3: true,
@@ -30,8 +31,9 @@ class AppTheme {
       // Glyphs missing from Almarai (e.g. the rupee sign) fall back to the
       // platform font; DejaVuSans covers them in golden tests.
       fontFamilyFallback: const ['Roboto', 'Noto Sans', 'DejaVuSans'],
-      scaffoldBackgroundColor:
-          isDark ? AppColors.backgroundDark : AppColors.background,
+      scaffoldBackgroundColor: isDark
+          ? AppColors.backgroundDark
+          : AppColors.background,
       appBarTheme: AppBarTheme(
         backgroundColor: Colors.transparent,
         elevation: 0,
@@ -53,8 +55,10 @@ class AppTheme {
           borderRadius: BorderRadius.circular(14),
           borderSide: BorderSide.none,
         ),
-        contentPadding:
-            const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+        contentPadding: const EdgeInsets.symmetric(
+          horizontal: 16,
+          vertical: 14,
+        ),
       ),
       cardTheme: CardThemeData(
         color: isDark ? AppColors.surfaceDark : Colors.white,
@@ -64,10 +68,14 @@ class AppTheme {
       ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: isDark ? AppColors.surfaceDark : Colors.white,
-        indicatorColor:
-            (isDark ? AppColors.primaryDark : AppColors.primary).withValues(alpha: 0.15),
+        indicatorColor: (isDark ? AppColors.primaryDark : AppColors.primary)
+            .withValues(alpha: 0.15),
         labelTextStyle: WidgetStateProperty.all(
-          const TextStyle(fontFamily: fontFamily, fontSize: 12, fontWeight: FontWeight.w600),
+          const TextStyle(
+            fontFamily: fontFamily,
+            fontSize: 12,
+            fontWeight: FontWeight.w600,
+          ),
         ),
       ),
       textTheme: TextTheme(

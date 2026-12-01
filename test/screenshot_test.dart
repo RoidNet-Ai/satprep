@@ -18,21 +18,25 @@ import 'package:satprep/l10n/app_localizations.dart';
 Future<void> _loadFonts() async {
   final icons = FontLoader('MaterialIcons')
     ..addFont(
-      File('/tmp/fl/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf')
-          .readAsBytes()
-          .then((b) => ByteData.view(b.buffer)),
+      File(
+        '/tmp/fl/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
+      ).readAsBytes().then((b) => ByteData.view(b.buffer)),
     );
   await icons.load();
   final dv = FontLoader('DejaVuSans')
-    ..addFont(File('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
-        .readAsBytes()
-        .then((b) => ByteData.view(b.buffer)));
+    ..addFont(
+      File('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
+          .readAsBytes()
+          .then((b) => ByteData.view(b.buffer)),
+    );
   await dv.load();
   for (final w in ['Regular', 'Bold', 'ExtraBold', 'Light']) {
     final loader = FontLoader('Almarai')
-      ..addFont(File('assets/fonts/almarai/Almarai-$w.ttf')
-          .readAsBytes()
-          .then((b) => ByteData.view(b.buffer)));
+      ..addFont(
+        File('assets/fonts/almarai/Almarai-$w.ttf')
+            .readAsBytes()
+            .then((b) => ByteData.view(b.buffer)),
+      );
     await loader.load();
   }
 }
@@ -73,9 +77,7 @@ void main() {
 
   setUpAll(() async {
     SharedPreferences.setMockInitialValues({
-      'upsc_acc': [
-        'algebra|1', 'algebra|1', 'data|0', 'geometry|1'
-      ]
+      'upsc_acc': ['algebra|1', 'algebra|1', 'data|0', 'geometry|1'],
     });
     await _loadFonts();
   });
@@ -93,7 +95,11 @@ void main() {
   });
 
   testWidgets('screenshot: Drills AR', (tester) async {
-    await _shoot(tester, const DrillsPage(), 'drills_ar.png',
-        locale: const Locale('ar'));
+    await _shoot(
+      tester,
+      const DrillsPage(),
+      'drills_ar.png',
+      locale: const Locale('ar'),
+    );
   });
 }

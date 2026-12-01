@@ -14,8 +14,9 @@ class ShareUtils {
     await Share.share(
       text,
       subject: subject,
-      sharePositionOrigin:
-          box != null ? box.localToGlobal(Offset.zero) & box.size : null,
+      sharePositionOrigin: box != null
+          ? box.localToGlobal(Offset.zero) & box.size
+          : null,
     );
   }
 }

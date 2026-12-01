@@ -6,6 +6,7 @@
 // ────────────────────────────────────────
 
 import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:package_info_plus/package_info_plus.dart';
@@ -83,10 +84,7 @@ class SettingsPage extends ConsumerWidget {
             const SizedBox(height: 12),
             Text(
               l10n.submitFeedback,
-              style: const TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.bold,
-              ),
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 16),
             TextField(
@@ -418,7 +416,10 @@ class SettingsPage extends ConsumerWidget {
                   'assets/icons/whatsapp.svg',
                   width: 24,
                   height: 24,
-                  colorFilter: const ColorFilter.mode(Color(0xFF25D366), BlendMode.srcIn),
+                  colorFilter: const ColorFilter.mode(
+                    Color(0xFF25D366),
+                    BlendMode.srcIn,
+                  ),
                 ),
                 title: Text(l10n.ourAppsChannel),
                 onTap: () => _launchUrl(AppConfig.whatsappChannelUrl),
@@ -474,7 +475,8 @@ class SettingsPage extends ConsumerWidget {
                             color: Colors.grey,
                           ),
                           title: Text(l10n.privacySettings), // ensure "privacySettings" is defined in localizations
-                          onTap: () => AdService.showConsentRevocationForm(context),
+                          onTap: () =>
+                              AdService.showConsentRevocationForm(context),
                         ),
                       ],
                     );
@@ -509,7 +511,9 @@ class SettingsPage extends ConsumerWidget {
         color: isDark ? const Color(0xFF1E293B) : Colors.white,
         borderRadius: BorderRadius.circular(20),
         border: Border.all(
-          color: isDark ? Colors.white.withValues(alpha: 0.05) : Colors.grey[200]!,
+          color: isDark
+              ? Colors.white.withValues(alpha: 0.05)
+              : Colors.grey[200]!,
         ),
         boxShadow: isDark
             ? []

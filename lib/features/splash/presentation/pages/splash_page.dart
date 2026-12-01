@@ -3,6 +3,7 @@
 // when AppConfig.firebaseEnabled is true (config files land via /info).
 
 import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -41,8 +42,9 @@ class _SplashPageState extends State<SplashPage> {
 
       setState(() {
         _loadProgress = 0.15;
-        _statusText =
-            isAr ? 'تهيئة الخدمات الأساسية...' : 'Initializing core services...';
+        _statusText = isAr
+            ? 'تهيئة الخدمات الأساسية...'
+            : 'Initializing core services...';
       });
 
       // 1. Initialize Firebase (only when config files are ingested)
@@ -109,27 +111,29 @@ class _SplashPageState extends State<SplashPage> {
           children: [
             // Logo container with animated premium glow
             Container(
-              width: 140,
-              height: 140,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                boxShadow: [
-                  BoxShadow(
-                    color: AppColors.primary.withValues(alpha: 0.2),
-                    blurRadius: 30,
-                    spreadRadius: 5,
+                  width: 140,
+                  height: 140,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    boxShadow: [
+                      BoxShadow(
+                        color: AppColors.primary.withValues(alpha: 0.2),
+                        blurRadius: 30,
+                        spreadRadius: 5,
+                      ),
+                    ],
                   ),
-                ],
-              ),
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(70),
-                child: Image.asset(
-                  'assets/icons/icon.webp',
-                  fit: BoxFit.cover,
-                ),
-              ),
-            )
-                .animate(onPlay: (controller) => controller.repeat(reverse: true))
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(70),
+                    child: Image.asset(
+                      'assets/icons/icon.webp',
+                      fit: BoxFit.cover,
+                    ),
+                  ),
+                )
+                .animate(
+                  onPlay: (controller) => controller.repeat(reverse: true),
+                )
                 .scale(
                   begin: const Offset(0.95, 0.95),
                   end: const Offset(1.05, 1.05),
@@ -140,17 +144,22 @@ class _SplashPageState extends State<SplashPage> {
 
             // App name
             Text(
-              appName,
-              style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+                  appName,
+                  style: Theme.of(context).textTheme.headlineMedium?.copyWith(
                     color: AppColors.primary,
                     fontWeight: FontWeight.bold,
                     letterSpacing: 0.5,
                   ),
-              textAlign: TextAlign.center,
-            )
+                  textAlign: TextAlign.center,
+                )
                 .animate()
                 .fadeIn(duration: 800.ms)
-                .slideY(begin: 0.2, end: 0, duration: 800.ms, curve: Curves.easeOutQuad),
+                .slideY(
+                  begin: 0.2,
+                  end: 0,
+                  duration: 800.ms,
+                  curve: Curves.easeOutQuad,
+                ),
             const SizedBox(height: 48),
 
             // Progress loading indicator & status text
@@ -163,8 +172,9 @@ class _SplashPageState extends State<SplashPage> {
                     child: LinearProgressIndicator(
                       value: _loadProgress,
                       backgroundColor: Colors.white10,
-                      valueColor:
-                          const AlwaysStoppedAnimation<Color>(AppColors.primary),
+                      valueColor: const AlwaysStoppedAnimation<Color>(
+                        AppColors.primary,
+                      ),
                       minHeight: 4,
                     ),
                   ),

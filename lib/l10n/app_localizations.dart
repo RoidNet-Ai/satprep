@@ -430,6 +430,12 @@ abstract class AppLocalizations {
   /// **'I recommend you download the {appName} app from the following link:\n{storeLink}'**
   String shareMessage(String appName, String storeLink);
 
+  /// No description provided for @skillAdvanced.
+  ///
+  /// In en, this message translates to:
+  /// **'Advanced Math'**
+  String get skillAdvanced;
+
   /// No description provided for @skillAlgebra.
   ///
   /// In en, this message translates to:

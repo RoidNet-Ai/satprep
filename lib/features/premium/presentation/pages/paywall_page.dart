@@ -85,8 +85,10 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.upgradeToPremium,
-            style: const TextStyle(fontWeight: FontWeight.bold)),
+        title: Text(
+          l10n.upgradeToPremium,
+          style: const TextStyle(fontWeight: FontWeight.bold),
+        ),
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),
@@ -98,8 +100,11 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
               color: theme.colorScheme.primary.withValues(alpha: 0.1),
               shape: BoxShape.circle,
             ),
-            child: Icon(Icons.workspace_premium_rounded,
-                size: 56, color: theme.colorScheme.primary),
+            child: Icon(
+              Icons.workspace_premium_rounded,
+              size: 56,
+              color: theme.colorScheme.primary,
+            ),
           ),
           const SizedBox(height: 16),
           Text(
@@ -109,8 +114,14 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
           ),
           const SizedBox(height: 16),
           _FeatureRow(icon: Icons.workspace_premium, text: l10n.adFree),
-          _FeatureRow(icon: Icons.table_chart_outlined, text: l10n.fullBreakdownFeature),
-          _FeatureRow(icon: Icons.favorite_outline, text: l10n.supportDevFeature),
+          _FeatureRow(
+            icon: Icons.table_chart_outlined,
+            text: l10n.fullBreakdownFeature,
+          ),
+          _FeatureRow(
+            icon: Icons.favorite_outline,
+            text: l10n.supportDevFeature,
+          ),
           const SizedBox(height: 24),
           if (isPremium)
             Card(
@@ -120,9 +131,10 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                   l10n.premiumActive,
                   textAlign: TextAlign.center,
                   style: const TextStyle(
-                      fontWeight: FontWeight.bold,
-                      color: AppColors.positive,
-                      fontSize: 16),
+                    fontWeight: FontWeight.bold,
+                    color: AppColors.positive,
+                    fontSize: 16,
+                  ),
                 ),
               ),
             )
@@ -139,8 +151,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
               title: l10n.premiumMonthly,
               price: _find(IAPConfig.monthlyId)?.priceString ?? r'$2.99',
               selected: _selectedId == IAPConfig.monthlyId,
-              onTap: () =>
-                  setState(() => _selectedId = IAPConfig.monthlyId),
+              onTap: () => setState(() => _selectedId = IAPConfig.monthlyId),
             ),
             _PlanCard(
               id: IAPConfig.yearlyId,
@@ -155,8 +166,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
               title: l10n.premiumLifetime,
               price: _find(IAPConfig.lifetimeId)?.priceString ?? r'$39.99',
               selected: _selectedId == IAPConfig.lifetimeId,
-              onTap: () =>
-                  setState(() => _selectedId = IAPConfig.lifetimeId),
+              onTap: () => setState(() => _selectedId = IAPConfig.lifetimeId),
             ),
             const SizedBox(height: 20),
             SizedBox(
@@ -168,17 +178,22 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                   foregroundColor: Colors.white,
                   padding: const EdgeInsets.symmetric(vertical: 16),
                   shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(14)),
+                    borderRadius: BorderRadius.circular(14),
+                  ),
                 ),
                 child: _busy
                     ? const SizedBox(
                         width: 20,
                         height: 20,
                         child: CircularProgressIndicator(
-                            strokeWidth: 2, color: Colors.white),
+                          strokeWidth: 2,
+                          color: Colors.white,
+                        ),
                       )
-                    : Text(l10n.subscribe,
-                        style: const TextStyle(fontWeight: FontWeight.bold)),
+                    : Text(
+                        l10n.subscribe,
+                        style: const TextStyle(fontWeight: FontWeight.bold),
+                      ),
               ),
             ),
             const SizedBox(height: 8),
@@ -251,9 +266,7 @@ class _PlanCard extends StatelessWidget {
         child: Row(
           children: [
             Icon(
-              selected
-                  ? Icons.radio_button_checked
-                  : Icons.radio_button_off,
+              selected ? Icons.radio_button_checked : Icons.radio_button_off,
               color: selected ? theme.colorScheme.primary : Colors.grey,
             ),
             const SizedBox(width: 12),
@@ -261,15 +274,21 @@ class _PlanCard extends StatelessWidget {
               child: Row(
                 children: [
                   Flexible(
-                    child: Text(title,
-                        style: const TextStyle(
-                            fontWeight: FontWeight.bold, fontSize: 15)),
+                    child: Text(
+                      title,
+                      style: const TextStyle(
+                        fontWeight: FontWeight.bold,
+                        fontSize: 15,
+                      ),
+                    ),
                   ),
                   if (badge != null) ...[
                     const SizedBox(width: 8),
                     Container(
                       padding: const EdgeInsets.symmetric(
-                          horizontal: 8, vertical: 3),
+                        horizontal: 8,
+                        vertical: 3,
+                      ),
                       decoration: BoxDecoration(
                         color: AppColors.secondary,
                         borderRadius: BorderRadius.circular(8),
@@ -277,20 +296,24 @@ class _PlanCard extends StatelessWidget {
                       child: Text(
                         badge!,
                         style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 10,
-                            fontWeight: FontWeight.bold),
+                          color: Colors.white,
+                          fontSize: 10,
+                          fontWeight: FontWeight.bold,
+                        ),
                       ),
                     ),
                   ],
                 ],
               ),
             ),
-            Text(price,
-                style: TextStyle(
-                    fontWeight: FontWeight.w800,
-                    fontSize: 16,
-                    color: theme.colorScheme.primary)),
+            Text(
+              price,
+              style: TextStyle(
+                fontWeight: FontWeight.w800,
+                fontSize: 16,
+                color: theme.colorScheme.primary,
+              ),
+            ),
           ],
         ),
       ),

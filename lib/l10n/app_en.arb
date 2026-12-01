@@ -114,6 +114,7 @@
   "settings": "Settings",
   "shareAppWithFriends": "Share App with Friends",
   "shareMessage": "I recommend you download the {appName} app from the following link:\n{storeLink}",
+  "skillAdvanced": "Advanced Math",
   "skillAlgebra": "Algebra",
   "skillData": "Problem Solving & Data",
   "skillGeometry": "Geometry",

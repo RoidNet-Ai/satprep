@@ -13,12 +13,13 @@ Set<String> _placeholders(String s) =>
 
 void main() {
   final dir = Directory('lib/l10n');
-  final files = dir
-      .listSync()
-      .whereType<File>()
-      .where((f) => f.path.endsWith('.arb'))
-      .toList()
-    ..sort((a, b) => a.path.compareTo(b.path));
+  final files =
+      dir
+          .listSync()
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.arb'))
+          .toList()
+        ..sort((a, b) => a.path.compareTo(b.path));
   final en = _load(files.firstWhere((f) => f.path.endsWith('app_en.arb')));
   final keys = en.keys.where((k) => !k.startsWith('@')).toList();
 
@@ -35,7 +36,8 @@ void main() {
         final v = m[k];
         if (v is! String || v.trim().isEmpty) {
           missing.add(k);
-        } else if (!_placeholders(v).containsAll(_placeholders(en[k] as String)) ||
+        } else if (!_placeholders(v)
+                .containsAll(_placeholders(en[k] as String)) ||
             !_placeholders(en[k] as String).containsAll(_placeholders(v))) {
           bad.add(k);
         }
@@ -50,20 +52,39 @@ void main() {
         .firstMatch(File('lib/core/config/app_config.dart').readAsStringSync())!
         .group(1)!
         .toLowerCase();
-    final banned = <String>[
-      'CDL', 'FMCSA', 'DMV', 'Hanuman', 'Bhagavad', 'Quran',
-      'SAT Prep', 'UPSC Prelims Prep', 'NEET MCQ Practice', 'SSC CGL Maths',
-      'NCERT Notes', 'Tes IQ', 'Speed Reading Trainer', 'Chess Puzzles',
-      'GK Quiz', 'Mortgage & Loan', 'SIP EMI FD', 'English Urdu', 'Bahasa Inggris',
-    ].where((b) {
-      final l = b.toLowerCase();
-      return !own.contains(l) && !l.contains(own);
-    }).toList();
+    final banned =
+        <String>[
+          'CDL',
+          'FMCSA',
+          'DMV',
+          'Hanuman',
+          'Bhagavad',
+          'Quran',
+          'SAT Prep',
+          'UPSC Prelims Prep',
+          'NEET MCQ Practice',
+          'SSC CGL Maths',
+          'NCERT Notes',
+          'Tes IQ',
+          'Speed Reading Trainer',
+          'Chess Puzzles',
+          'GK Quiz',
+          'Mortgage & Loan',
+          'SIP EMI FD',
+          'English Urdu',
+          'Bahasa Inggris',
+        ].where((b) {
+          final l = b.toLowerCase();
+          return !own.contains(l) && !l.contains(own);
+        }).toList();
     final hits = <String>[];
     for (final f in files) {
       final text = f.readAsStringSync();
       for (final b in banned) {
-        final re = RegExp(r'\b' + RegExp.escape(b) + r'\b', caseSensitive: true);
+        final re = RegExp(
+          r'\b' + RegExp.escape(b) + r'\b',
+          caseSensitive: true,
+        );
         if (re.hasMatch(text)) hits.add('${f.path.split('/').last}: $b');
       }
     }

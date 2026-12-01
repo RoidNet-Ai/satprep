@@ -16,8 +16,10 @@ class AnalyticsService {
     }
   }
 
-  static Future<void> logEvent(String name,
-      [Map<String, Object>? params]) async {
+  static Future<void> logEvent(
+    String name, [
+    Map<String, Object>? params,
+  ]) async {
     if (!AppConfig.firebaseEnabled) return;
     try {
       // FirebaseAnalytics.instance.logEvent(name: name, parameters: params)

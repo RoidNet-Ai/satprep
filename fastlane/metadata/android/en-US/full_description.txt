@@ -1,7 +1,7 @@
 SAT practice test and prep for the digital SAT, with original practice content.
 
 <b>Math drills by skill</b>
-177 original SAT-style math questions across algebra (61), problem solving & data (55) and geometry (61), each with a worked solution.
+190 original SAT-style math questions across algebra (61), advanced math (13), problem solving & data (55) and geometry (61), each with a worked solution.
 
 <b>Vocabulary deck</b>
 60 high-frequency SAT words with original definitions and context sentences. Flip cards, mark words as known or still learning, and watch your mastery percentage grow.

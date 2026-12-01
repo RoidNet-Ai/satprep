@@ -20,8 +20,7 @@ class _VocabPageState extends State<VocabPage> {
   void initState() {
     super.initState();
     SharedPreferences.getInstance().then((p) {
-      setState(
-          () => _known = (p.getStringList('sat_known') ?? []).toSet());
+      setState(() => _known = (p.getStringList('sat_known') ?? []).toSet());
     });
   }
 
@@ -56,7 +55,8 @@ class _VocabPageState extends State<VocabPage> {
               children: [
                 Expanded(
                   child: LinearProgressIndicator(
-                      value: _known.length / satWords.length),
+                    value: _known.length / satWords.length,
+                  ),
                 ),
                 const SizedBox(width: 12),
                 Text('$knownPct%'),
@@ -75,33 +75,42 @@ class _VocabPageState extends State<VocabPage> {
                           ? Column(
                               mainAxisSize: MainAxisSize.min,
                               children: [
-                                Text('${w.word} (${w.pos})',
-                                    style: theme.textTheme.titleLarge),
+                                Text(
+                                  '${w.word} (${w.pos})',
+                                  style: theme.textTheme.titleLarge,
+                                ),
                                 const SizedBox(height: 12),
-                                Text(w.definition,
-                                    textAlign: TextAlign.center,
-                                    style: theme.textTheme.bodyLarge),
+                                Text(
+                                  w.definition,
+                                  textAlign: TextAlign.center,
+                                  style: theme.textTheme.bodyLarge,
+                                ),
                                 const SizedBox(height: 12),
-                                Text('"${w.sentence}"',
-                                    textAlign: TextAlign.center,
-                                    style: theme.textTheme.bodyMedium
-                                        ?.copyWith(
-                                            fontStyle: FontStyle.italic)),
+                                Text(
+                                  '"${w.sentence}"',
+                                  textAlign: TextAlign.center,
+                                  style: theme.textTheme.bodyMedium?.copyWith(
+                                    fontStyle: FontStyle.italic,
+                                  ),
+                                ),
                               ],
                             )
                           : Column(
                               mainAxisSize: MainAxisSize.min,
                               children: [
-                                Text(w.word,
-                                    style: theme.textTheme.displaySmall
-                                        ?.copyWith(
-                                            fontWeight: FontWeight.bold)),
+                                Text(
+                                  w.word,
+                                  style: theme.textTheme.displaySmall?.copyWith(
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
                                 const SizedBox(height: 8),
-                                Text(w.pos,
-                                    style: theme.textTheme.bodyMedium),
+                                Text(w.pos, style: theme.textTheme.bodyMedium),
                                 const SizedBox(height: 16),
-                                Text(l10n.tapToFlip,
-                                    style: theme.textTheme.bodySmall),
+                                Text(
+                                  l10n.tapToFlip,
+                                  style: theme.textTheme.bodySmall,
+                                ),
                               ],
                             ),
                     ),

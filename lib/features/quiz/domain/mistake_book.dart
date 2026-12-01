@@ -25,6 +25,9 @@ class MistakeBook {
     final prefs = await SharedPreferences.getInstance();
     final ids = prefs.getStringList(_key) ?? <String>[];
     final byId = {for (final q in satBank) q.id: q};
-    return [for (final id in ids) if (byId[id] != null) byId[id]!];
+    return [
+      for (final id in ids)
+        if (byId[id] != null) byId[id]!,
+    ];
   }
 }

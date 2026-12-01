@@ -51,12 +51,16 @@ class _PlanPageState extends State<PlanPage> {
         children: [
           Card(
             child: ListTile(
-              leading: Icon(Icons.event_outlined,
-                  color: theme.colorScheme.primary),
+              leading: Icon(
+                Icons.event_outlined,
+                color: theme.colorScheme.primary,
+              ),
               title: Text(l10n.testDate),
-              subtitle: Text(_date == null
-                  ? l10n.noTestDate
-                  : '${_date!.year}-${_date!.month.toString().padLeft(2, '0')}-${_date!.day.toString().padLeft(2, '0')} · $weeks ${l10n.weeksLeftLabel}'),
+              subtitle: Text(
+                _date == null
+                    ? l10n.noTestDate
+                    : '${_date!.year}-${_date!.month.toString().padLeft(2, '0')}-${_date!.day.toString().padLeft(2, '0')} · $weeks ${l10n.weeksLeftLabel}',
+              ),
               trailing: TextButton(
                 onPressed: _pickDate,
                 child: Text(l10n.setDate),
@@ -65,9 +69,12 @@ class _PlanPageState extends State<PlanPage> {
           ),
           const SizedBox(height: 8),
           if (_date != null) ...[
-            Text(l10n.weeklyFocus,
-                style: theme.textTheme.titleMedium
-                    ?.copyWith(fontWeight: FontWeight.bold)),
+            Text(
+              l10n.weeklyFocus,
+              style: theme.textTheme.titleMedium?.copyWith(
+                fontWeight: FontWeight.bold,
+              ),
+            ),
             const SizedBox(height: 8),
             for (final (i, focus) in [
               l10n.planMath,
@@ -84,8 +91,7 @@ class _PlanPageState extends State<PlanPage> {
           ] else
             Padding(
               padding: const EdgeInsets.all(16),
-              child: Text(l10n.planHint,
-                  style: theme.textTheme.bodyMedium),
+              child: Text(l10n.planHint, style: theme.textTheme.bodyMedium),
             ),
         ],
       ),

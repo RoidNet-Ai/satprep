@@ -31,7 +31,8 @@ class AdConfig {
   static bool get hasIds =>
       (Platform.isAndroid ? bannerAndroid : bannerIos).isNotEmpty;
 
-  static String get bannerAdUnitId => Platform.isAndroid ? bannerAndroid : bannerIos;
+  static String get bannerAdUnitId =>
+      Platform.isAndroid ? bannerAndroid : bannerIos;
   static String get interstitialAdUnitId =>
       Platform.isAndroid ? interstitialAndroid : interstitialIos;
   static String get rewardedAdUnitId =>
