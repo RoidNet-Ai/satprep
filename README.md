@@ -29,3 +29,6 @@ English, Spanish, Arabic (full RTL).
     flutter gen-l10n
     flutter analyze   # 0 errors
     flutter test      # 10 tests
+
+## December 2 2026 dedup
+Rewrote 25 redundant math questions: 7 exact duplicate stems (sat062, sat076, sat077, sat086, sat090, sat124, sat145 second copies) and 18 members of same-template groups (8x one-step linear, 7x right-triangle legs, 6x plain percent-of, 5x slope from two points, 5x rectangle perimeter) into distinct originals (median of even set, sine to cosine, triangle area, cylinder volume, hexagon interior angle, two-step linear, inequality, system, function eval, slope-intercept forms, absolute value, circle area to circumference, isosceles right hypotenuse, similar triangles, percent change, ratio, probability, average-to-total, y-intercept, point-slope, parallel line, square perimeter, parallelogram area, rectangle word problem). All answers recomputed and verified by script; answer-balance and longest-option guards pass. Bank stays 177. Known gap vs the digital SAT (satsuite.collegeboard.org): no Advanced Math skill (about 35 percent of the real Math section) and no Reading and Writing questions; adding SatSkill.advanced touches code, needs approval.
