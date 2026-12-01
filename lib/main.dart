@@ -14,8 +14,7 @@ Future<void> main() async {
   // google-services.json / GoogleService-Info.plist for this app.
   if (AppConfig.firebaseEnabled) {
     await Firebase.initializeApp();
-    FlutterError.onError =
-        FirebaseCrashlytics.instance.recordFlutterError;
+    FlutterError.onError = FirebaseCrashlytics.instance.recordFlutterError;
     PlatformDispatcher.instance.onError = (error, stack) {
       FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
       return true;

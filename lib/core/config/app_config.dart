@@ -5,7 +5,8 @@ class AppConfig {
   static const String appNameAr = 'تحضير SAT';
   static const String packageName = 'com.roidnet.satprep';
 
-  static String get packageSuffix => packageName.replaceFirst('com.roidnet.', '');
+  static String get packageSuffix =>
+      packageName.replaceFirst('com.roidnet.', '');
 
   // Feature flags
   static const bool supportsHuawei = false;
@@ -13,7 +14,7 @@ class AppConfig {
 
   /// Firebase stays disabled until `google-services.json` /
   /// `GoogleService-Info.plist` are ingested through the /info pipeline.
-  static const bool firebaseEnabled = false;
+  static const bool firebaseEnabled = true; // project roidnet-ai-4
 
   // Firebase Firestore config
   static const String feedbackCollection = 'feedback';
