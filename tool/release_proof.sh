@@ -20,7 +20,8 @@ dump_ui() {
   [ -s "$OUT/ui.xml" ]
 }
 tap_text() {
-  local needle="$1" xy
+  local needle="$1" xy i
+  for i in 1 2 3; do
   dump_ui
   xy=$(python3 - "$needle" <<'PY'
 import re,sys
@@ -31,11 +32,13 @@ for m in re.finditer(r'(?:text|content-desc)="([^"]*)"[^>]*bounds="\[(\d+),(\d+)
         print((int(m.group(2))+int(m.group(4)))//2,(int(m.group(3))+int(m.group(5)))//2); break
 PY
 )
+  [ -n "$xy" ] && break; sleep 2; done
   if [ -z "$xy" ]; then echo "::error::tap_text MISS: $needle"; FAIL=1; return 1; fi
   echo "tap '$needle' at $xy"; adb shell input tap $xy; sleep 3; return 0
 }
 see_text() {
-  dump_ui
+  local i
+  for i in 1 2 3; do dump_ui; grep -qi "$1" "$OUT/ui.xml" && break; sleep 2; done
   if grep -qi "$1" "$OUT/ui.xml"; then echo "OK: sees '$1'"; else echo "::error::missing on screen: $1"; FAIL=1; fi
 }
 

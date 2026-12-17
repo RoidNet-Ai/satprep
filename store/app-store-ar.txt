@@ -1,19 +1,17 @@
 === APP STORE — AR (copy-paste ready) ===
 Remember: iOS ranking comes from Name + Subtitle + the 100-char keyword field.
 
-App Name (23/30): تحضير SAT: مهمة النتيجة
-Subtitle (21/30): خريطة رياضيات ومفردات
+App Name (9/30): تحضير SAT
+Subtitle (21/30): تدريبات ومفردات ووحدة
 
-Keyword Field (84/100, commas only):
-اختبار,رقمي,جبر,هندسة,بطاقات,كلمات,دراسة,خطة,أسئلة,وحدة,مؤقتة,حلول,جامعة,قبول,ثانوية
+Keyword Field (62/100, commas only):
+sat prep,sat practice test,sat math,sat vocabulary,digital sat
 
-Promotional Text (72/170):
-اتبع خريطة مهمة النتيجة: 202 تدريب رياضيات و60 بطاقة مفردات ووحدة مؤقتة.
+Promotional Text (54/170):
+202 تدريبًا بحلول مفصلة و60 بطاقة مفردات ووحدة تكيفية.
 
 Description:
 استعد لاختبار SAT الرقمي بمحتوى أصلي.
-
-اتبع خريطة مهمة النتيجة من محطة مهارة إلى أخرى في دفتر طالب بنفسجي وأصفر.
 
 تدريبات الرياضيات
 202 سؤالًا أصليًا مع حلول مفصلة في الجبر والبيانات والهندسة.
@@ -33,11 +31,7 @@ Description:
 بريميوم
 اشتراك اختياري: أسبوعي أو شهري أو سنوي أو مدى الحياة.
 
-تطبيق مستقل. غير تابع لـ College Board وغير معتمد أو مدعوم منه. SAT علامة تجارية لـ College Board. كل الأسئلة والحلول والتعريفات والجمل في هذا التطبيق أصلية. لا نستخدم شعار College Board ولا أسئلة اختبار رسمية.
-
-شروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html
-سياسة الخصوصية: https://roidnet.com/links/app-privacy.html
-للدعم والاستفسارات: info@roidnet.com
+غير تابع لـ College Board.
 
 Support: info@roidnet.com
 

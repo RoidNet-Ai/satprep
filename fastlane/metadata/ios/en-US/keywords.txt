@@ -1,1 +1,1 @@
-digital,practice,test,vocabulary,words,algebra,geometry,flashcards,adaptive,study,plan,quiz,exam
+digital,math,vocabulary,words,algebra,geometry,flashcards,adaptive,study,plan,quiz,exam

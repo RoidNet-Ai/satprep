@@ -13,16 +13,6 @@ onboarding, the paywall, settings, the home map and the listing. SAT
 is a trademark of the College Board. The score band is labeled an
 estimate from the short practice set, not an official prediction.
 
-Distinctness: SAT Prep: Score Quest has its own identity, not a reskin
-of another exam app. The home screen is a winding campus quest map of
-skill stations in a violet-and-yellow student-notebook style with
-sticker cards; the icon is an original graduation cap and pencil on
-notebook paper, and the store screenshots show this map, the worked
-solutions and the vocabulary cards. The content is specific to this
-app: 202 original SAT-style math questions with worked solutions, 60
-original vocabulary cards, and a timed two-stage practice module with
-an estimated score band. No official test questions are used.
-
 Access: no account or login. On first launch: 3 onboarding pages,
 then one paywall (close it to see the student-discount offer, close
 that to reach the home map). Free tier: 35% of every section is open
