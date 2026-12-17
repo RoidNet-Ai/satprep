@@ -27,9 +27,14 @@ tap_text() {
 import re,sys
 needle=sys.argv[1].lower()
 xml=open('release-shots/ui.xml',encoding='utf8',errors='replace').read()
-for m in re.finditer(r'(?:text|content-desc)="([^"]*)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',xml):
-    if needle in m.group(1).lower():
-        print((int(m.group(2))+int(m.group(4)))//2,(int(m.group(3))+int(m.group(5)))//2); break
+for node in re.findall(r'<node[^>]*?/>',xml):
+    label=''
+    for attr in ('text','content-desc'):
+        m=re.search(attr+r'="([^"]*)"',node)
+        if m: label+=' '+m.group(1)
+    b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',node)
+    if b and needle in label.lower():
+        print((int(b.group(1))+int(b.group(3)))//2,(int(b.group(2))+int(b.group(4)))//2); break
 PY
 )
   [ -n "$xy" ] && break; sleep 2; done
