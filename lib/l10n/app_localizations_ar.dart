@@ -256,4 +256,121 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get reviewMistakes => 'مراجعة الأخطاء';
+
+  @override
+  String get questTitle => 'مهمة رفع النتيجة';
+
+  @override
+  String get questSub => 'اتبع طريق الحرم الجامعي. أنهِ محطة، اكسب نجمة، وارفع نتيجتك.';
+
+  @override
+  String get todaysMission => 'مهمة اليوم';
+
+  @override
+  String get missionSub => '10 أسئلة في محطة واحدة. خطوات صغيرة كل يوم.';
+
+  @override
+  String get tabMap => 'الخريطة';
+
+  @override
+  String freeOfTotal(int open, int total) => '$open مجاني من $total';
+
+  @override
+  String lockedCount(int count) => '$count مقفل';
+
+  @override
+  String get watchAdPlus10 => 'شاهد فيديو وافتح +10';
+
+  @override
+  String get watchAdSub => 'مجاني لهذه المحطة. بلا دفع.';
+
+  @override
+  String get adNotReady => 'الفيديو غير جاهز بعد. جرّب بعد قليل.';
+
+  @override
+  String get unlockedPlus10 => 'فتحنا +10 إضافية. بالتوفيق!';
+
+  @override
+  String get proUnlockAll => 'برو يفتح كل شيء';
+
+  @override
+  String get startStation => 'ابدأ';
+
+  @override
+  String get onboard1Title => 'مهمة نتيجتك تبدأ هنا';
+
+  @override
+  String get onboard1Body => 'تدريبات رياضيات قصيرة وبطاقات كلمات للطلاب. كلمات بسيطة وأزرار كبيرة.';
+
+  @override
+  String get onboard2Title => 'اتبع خريطة الحرم';
+
+  @override
+  String get onboard2Body => 'كل محطة مهارة واحدة. 35% من كل محطة مجاني، وكل الحلول مجانية.';
+
+  @override
+  String get onboard3Title => 'تغلّب على نتيجتك السابقة';
+
+  @override
+  String get onboard3Body => 'جرّب الوحدة المؤقتة، شاهد نطاق نتيجتك، ثم أصلح أخطاءك خطوة بخطوة.';
+
+  @override
+  String get nextStep => 'التالي';
+
+  @override
+  String get skipStep => 'تخطي';
+
+  @override
+  String get getStarted => 'ابدأ المهمة';
+
+  @override
+  String get disclaimer => 'تطبيق دراسة مستقل. لا ينتمي إلى College Board ولا يحظى بتأييدها. SAT علامة تجارية لـ College Board.';
+
+  @override
+  String get paywallTitle => 'اشترك في برو وأنهِ المهمة';
+
+  @override
+  String get paywallSub => 'افتح كل الأسئلة وبطاقات الكلمات. دراسة هادئة بلا مقاطعات. الحلول تبقى مجانية للجميع.';
+
+  @override
+  String get discountTitle => 'انتظر — خصم الطلاب';
+
+  @override
+  String get discountSub => 'سعر أقل لنفس برو. هذا العرض يظهر مرة واحدة، الآن.';
+
+  @override
+  String get plansUnavailable => 'الخطط غير متاحة الآن. المحطات المجانية ما زالت تعمل.';
+
+  @override
+  String get perWeek => 'أسبوعيًا';
+
+  @override
+  String get perMonth => 'شهريًا';
+
+  @override
+  String get perYear => 'سنويًا';
+
+  @override
+  String get oneTime => 'مرة واحدة';
+
+  @override
+  String get noAdsPro => 'دراسة هادئة مع برو';
+
+  @override
+  String get allOpenPro => 'كل الأسئلة 202 وبطاقات الكلمات 60 مفتوحة';
+
+  @override
+  String get freeSolutions => 'كل الحلول مجانية دائمًا';
+
+  @override
+  String get vocabLockedTitle => 'بطاقة الكلمة هذه مقفلة';
+
+  @override
+  String get mistakesEmpty => 'لا أخطاء بعد. أجب عن بعض الأسئلة أولًا.';
+
+  @override
+  String get modulePoolNote => 'الخطة المجانية: الأسئلة من محطاتك المفتوحة.';
+
+  @override
+  String get closeOffer => 'لا، شكرًا';
 }

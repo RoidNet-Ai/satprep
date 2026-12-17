@@ -1,34 +1,46 @@
-# SAT Prep: Math + Vocab
+# SAT Prep: Score Quest
 
-Digital SAT practice app by RoidNet: original math drills, a vocabulary
-deck, an adaptive two-stage module and a study plan.
+Independent SAT study app by RoidNet. Not affiliated with or endorsed
+by the College Board; SAT is a trademark of the College Board. No
+College Board logo is used.
+
+## Identity (2026-12-17)
+
+Student notebook on a campus quest: vivid violet + sunny yellow on
+white notebook paper, sticker cards with ink outlines and hard offset
+shadows, a winding Score Quest map of skill stations, original
+graduation-cap + pencil icon and programmatic star/path drawing.
+Deliberately unlike the sibling exam apps in layout, cards and
+navigation.
 
 ## Content (all original)
 
-- 150 SAT-style math questions with worked solutions:
-  algebra 50, problem solving & data 50, geometry 50.
-- 60 high-frequency SAT words with original definitions and context
-  sentences; flip-card deck with known/learning tracking.
-- Adaptive module: 18 timed questions in two stages, stage-2 routed by
-  stage-1 score, with a rough score band labeled as an estimate.
-- Study plan: set a test date, get a weekly focus plan.
-- Not affiliated with the College Board; SAT is its trademark.
+- 202 math questions with worked solutions: algebra 61, advanced
+  math 25, problem solving & data 55, geometry 61.
+- 60 vocabulary cards with original definitions and sentences.
+- Timed two-stage module (18 questions) with an estimated score band.
+- Study plan by test date. English / Spanish / Arabic (RTL).
 
-## Monetisation
+## Monetization (owner rules)
 
-AdMob banners (test IDs) and RevenueCat placeholders:
-`pro_weekly`, `pro_monthly`, `pro_yearly`, `pro_lifetime`.
+- Free: 35% of every section, capped at 100 open per section
+  (21+8+19+21 questions, 21/60 word cards). Every solution is free.
+- Rewarded video opens +10 in a section, entry visible before the
+  free quota runs out.
+- Five ad formats wired (banner above the slim bottom bar, collapsing
+  when unfilled; interstitial at natural breaks; app-open on return;
+  native labeled in the list with a real MediaView; rewarded on tap).
+  Pro removes all ads. AdMob ids are empty until the owner creates
+  the satprep AdMob record (API create blocked, 403); the app then
+  runs quietly with no empty banner box. See
+  `lib/core/config/ad_config.dart`.
+- Paywall once after onboarding; closing it shows the student
+  discount offer (real discount products); closing that goes home.
+- Prices US: weekly $2.99, monthly $6.99, yearly $24.99, lifetime
+  $34.99, discount yearly $17.99, discount lifetime $24.99
+  (docs/competitor-study.md). The app shows only store prices.
 
-## Locales
+## Build / proof (CI only)
 
-English, Spanish, Arabic (full RTL).
-
-## Build
-
-    flutter pub get
-    flutter gen-l10n
-    flutter analyze   # 0 errors
-    flutter test      # 10 tests
-
-## December 2 2026 dedup
-Rewrote 25 redundant math questions: 7 exact duplicate stems (sat062, sat076, sat077, sat086, sat090, sat124, sat145 second copies) and 18 members of same-template groups (8x one-step linear, 7x right-triangle legs, 6x plain percent-of, 5x slope from two points, 5x rectangle perimeter) into distinct originals (median of even set, sine to cosine, triangle area, cylinder volume, hexagon interior angle, two-step linear, inequality, system, function eval, slope-intercept forms, absolute value, circle area to circumference, isosceles right hypotenuse, similar triangles, percent change, ratio, probability, average-to-total, y-intercept, point-slope, parallel line, square perimeter, parallelogram area, rectangle word problem). All answers recomputed and verified by script; answer-balance and longest-option guards pass. Bank stays 177. Known gap vs the digital SAT (satsuite.collegeboard.org): no Advanced Math skill (about 35 percent of the real Math section) and no Reading and Writing questions; SatSkill.advanced approved and batch 1 shipped same day: 13 original computed questions (quadratics/factoring, exponentials, radical equations, vertex form, exponent rules, doubling growth, inverse variation, Vieta sum, rational-undefined, exponential equation, parabola roots, absolute value), bank 202 (advanced 25) after batch 2: nonlinear systems, composition, completing the square, discriminant, exponential decay, polynomial simplification, radical simplification, 7-24-25 hypotenuse, (x-2)^2-9, inverse function value, power-of-power, perfect-square double root.
+GitHub Actions: `ci.yml` (analyze, tests, release APK),
+`release_proof.yml` (exact release APK on an emulator, then Telegram

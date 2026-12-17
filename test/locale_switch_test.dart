@@ -53,13 +53,15 @@ void main() {
       ),
     );
     await tester.pump(const Duration(milliseconds: 300));
-    final tabs = find.byType(NavigationDestination).evaluate().length;
+    const enLabels = ['Map', 'Vocab', 'Module', 'Plan'];
+    const arLabels = ['الخريطة', 'مفردات', 'وحدة', 'خطة'];
+    final tabs = enLabels.length;
     expect(tabs, greaterThan(1));
 
     // Visit every tab first so each page has been built in English.
     final before = <List<String>>[];
     for (var i = 0; i < tabs; i++) {
-      await tester.tap(find.byType(NavigationDestination).at(i));
+      await tester.tap(find.text(enLabels[i]).last);
       await tester.pump(const Duration(milliseconds: 300));
       before.add(_texts(tester));
     }
@@ -74,7 +76,7 @@ void main() {
 
     final same = <int>{};
     for (var i = 0; i < tabs; i++) {
-      await tester.tap(find.byType(NavigationDestination).at(i));
+      await tester.tap(find.text(arLabels[i]).last);
       await tester.pump(const Duration(milliseconds: 300));
       if (_texts(tester).join('|') == before[i].join('|')) same.add(i);
     }

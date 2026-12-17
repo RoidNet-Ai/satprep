@@ -1,0 +1,44 @@
+name: CI (analyze, test, release build)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - run: flutter pub get
+      - run: flutter gen-l10n
+      - run: flutter analyze --no-fatal-infos
+      - name: Tests (owner rules, free tier, question tap, paywall discount)
+        run: >
+          flutter test test/owner_rules_guard_test.dart
+          test/free_tier_test.dart test/widget_test.dart
+          test/l10n_complete_test.dart test/no_adfree_claims_test.dart
+          test/sat_engine_test.dart test/answer_balance_test.dart
+          test/mistake_book_test.dart test/locale_switch_test.dart
+      - name: Build release APK (arm64)
+        env:
+          RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}
+        run: |
+          flutter build apk --release --target-platform android-arm64 --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY"
+          ls -la build/app/outputs/flutter-apk/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: satprep-ci-apk
+          path: build/app/outputs/flutter-apk/app-release.apk

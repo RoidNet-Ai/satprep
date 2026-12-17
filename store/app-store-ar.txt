@@ -8,13 +8,13 @@ Keyword Field (62/100, commas only):
 sat prep,sat practice test,sat math,sat vocabulary,digital sat
 
 Promotional Text (54/170):
-177 تدريبًا بحلول مفصلة و60 بطاقة مفردات ووحدة تكيفية.
+202 تدريبًا بحلول مفصلة و60 بطاقة مفردات ووحدة تكيفية.
 
 Description:
 استعد لاختبار SAT الرقمي بمحتوى أصلي.
 
 تدريبات الرياضيات
-177 سؤالًا أصليًا مع حلول مفصلة في الجبر والبيانات والهندسة.
+202 سؤالًا أصليًا مع حلول مفصلة في الجبر والبيانات والهندسة.
 
 المفردات
 60 كلمة شائعة مع تعريفات وسياقات أصلية.
@@ -37,8 +37,8 @@ Support: info@roidnet.com
 
 Primary Category: Education
 
-What's New (v1.0.0):
-الإصدار الأول: 177 تدريبًا، 60 بطاقة، وحدة تكيفية، خطة دراسة.
+What's New (v1.1.0):
+الإصدار الأول: 202 تدريبًا، 60 بطاقة، وحدة تكيفية، خطة دراسة.
 
 App Store Connect Products (one subscription group, auto-renewable + non-consumable lifetime):
 - Product ID: pro_weekly | Name: Pro Weekly | (auto-renewing)
@@ -46,3 +46,6 @@ App Store Connect Products (one subscription group, auto-renewable + non-consuma
 - Product ID: pro_yearly | Name: Pro Yearly | (auto-renewing)
 - Product ID: pro_lifetime | Name: Pro Lifetime (one-time, non-consumable)
 Display name: Pro | Description: Supports ongoing development and unlocks Pro features.
+
+Products (US): pro_weekly $2.99, pro_monthly $6.99, pro_yearly $24.99, pro_lifetime $34.99, pro_yearly_discount $17.99, pro_lifetime_discount $24.99.
+Free: 35% of every section, solutions free, rewarded video opens +10.

@@ -8,7 +8,7 @@ Keyword Field (87/100, commas only):
 digital,math,vocabulary,words,algebra,geometry,flashcards,adaptive,study,plan,quiz,exam
 
 Promotional Text (77/170):
-177 math drills with worked solutions, 60 vocab cards and an adaptive module.
+202 math drills with worked solutions, 60 vocab cards and an adaptive module.
 
 Description:
 SAT practice test and prep for the digital SAT, with original practice content.
@@ -37,8 +37,8 @@ Support: info@roidnet.com
 
 Primary Category: Education
 
-What's New (v1.0.0):
-First release: 177 math drills, 60 vocab cards, adaptive module, study plan, English/Spanish/Arabic.
+What's New (v1.1.0):
+First release: 202 math drills, 60 vocab cards, adaptive module, study plan, English/Spanish/Arabic.
 
 App Store Connect Products (one subscription group, auto-renewable + non-consumable lifetime):
 - Product ID: pro_weekly | Name: Pro Weekly | (auto-renewing)
@@ -46,3 +46,6 @@ App Store Connect Products (one subscription group, auto-renewable + non-consuma
 - Product ID: pro_yearly | Name: Pro Yearly | (auto-renewing)
 - Product ID: pro_lifetime | Name: Pro Lifetime (one-time, non-consumable)
 Display name: Pro | Description: Supports ongoing development and unlocks Pro features.
+
+Products (US): pro_weekly $2.99, pro_monthly $6.99, pro_yearly $24.99, pro_lifetime $34.99, pro_yearly_discount $17.99, pro_lifetime_discount $24.99.
+Free: 35% of every section, solutions free, rewarded video opens +10.

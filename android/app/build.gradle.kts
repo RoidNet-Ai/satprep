@@ -23,10 +23,20 @@ if (keystorePropertiesFile.exists()) {
     keystorePropertiesFile.inputStream().use { keystoreProperties.load(it) }
 }
 
+// AdMob app id from gradle.properties; empty until the owner creates
+// the satprep AdMob record (see lib/core/config/ad_config.dart).
+val admobAppId: String = (project.findProperty("admobAppId") as String?) ?: ""
+
 android {
     namespace = "com.roidnet.satprep"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
+
+    lint {
+        // lintVital crashes on Java 17 in webview_flutter_android
+        // (List.removeLast); release lint is not a ship gate here.
+        checkReleaseBuilds = false
+    }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -39,6 +49,7 @@ android {
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        manifestPlaceholders["admobAppId"] = admobAppId
     }
 
     signingConfigs {
