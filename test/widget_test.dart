@@ -19,9 +19,13 @@ Widget _app(Widget home, {String initial = '/home'}) {
       GoRoute(path: '/start', builder: (_, __) => home),
       GoRoute(
         path: AppRoutes.paywall,
-        builder: (_, state) => PaywallPage(
-          discount: state.uri.queryParameters['offer'] == 'discount',
-        ),
+        builder: (_, state) {
+          final discount = state.uri.queryParameters['offer'] == 'discount';
+          return PaywallPage(
+            key: ValueKey('paywall-$discount'),
+            discount: discount,
+          );
+        },
       ),
       GoRoute(path: AppRoutes.settings, builder: (_, __) => const Scaffold()),
     ],

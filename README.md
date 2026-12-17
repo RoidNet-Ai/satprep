@@ -32,7 +32,7 @@ navigation.
   native labeled in the list with a real MediaView; rewarded on tap).
   Pro removes all ads. AdMob ids are empty until the owner creates
   the satprep AdMob record (API create blocked, 403); the app then
-  runs ad-free with no empty banner box. See
+  runs quietly with no empty banner box. See
   `lib/core/config/ad_config.dart`.
 - Paywall once after onboarding; closing it shows the student
   discount offer (real discount products); closing that goes home.

@@ -153,12 +153,16 @@ class StickerChip extends StatelessWidget {
               Icon(icon, size: 15, color: AppColors.ink),
               const SizedBox(width: 4),
             ],
-            Text(
+            Flexible(
+              child: Text(
               text,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
               style: const TextStyle(
                 color: AppColors.ink,
                 fontWeight: FontWeight.w900,
                 fontSize: 13,
+              ),
               ),
             ),
           ],

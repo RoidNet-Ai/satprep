@@ -42,9 +42,14 @@ class MyApp extends ConsumerWidget {
         ),
         GoRoute(
           path: AppRoutes.paywall,
-          builder: (context, state) => PaywallPage(
-            discount: state.uri.queryParameters['offer'] == 'discount',
-          ),
+          builder: (context, state) {
+            final discount =
+                state.uri.queryParameters['offer'] == 'discount';
+            return PaywallPage(
+              key: ValueKey('paywall-$discount'),
+              discount: discount,
+            );
+          },
         ),
       ],
     );
