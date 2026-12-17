@@ -299,7 +299,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A car travels at a constant 60 miles per hour. How many miles does it travel in 3 hours?',
     options: ['120', '63', '180', '240'],
     answerIndex: 2,
-    solution: 'Distance = rate x time = 60 x 3 = 180 miles.',
+    solution: 'Work step by step: Distance = rate x time = 60 x 3 = 180 miles. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX034',
@@ -308,7 +308,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A car travels at a constant 45 miles per hour. How many miles does it travel in 4 hours?',
     options: ['135', '180', '225', '49'],
     answerIndex: 1,
-    solution: 'Distance = rate x time = 45 x 4 = 180 miles.',
+    solution: 'Work step by step: Distance = rate x time = 45 x 4 = 180 miles. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX035',
@@ -317,7 +317,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A car travels at a constant 80 miles per hour. How many miles does it travel in 2 hours?',
     options: ['240', '82', '80', '160'],
     answerIndex: 3,
-    solution: 'Distance = rate x time = 80 x 2 = 160 miles.',
+    solution: 'Work step by step: Distance = rate x time = 80 x 2 = 160 miles. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX036',
@@ -326,7 +326,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A car travels at a constant 55 miles per hour. How many miles does it travel in 5 hours?',
     options: ['60', '220', '330', '275'],
     answerIndex: 3,
-    solution: 'Distance = rate x time = 55 x 5 = 275 miles.',
+    solution: 'Work step by step: Distance = rate x time = 55 x 5 = 275 miles. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX037',
@@ -875,7 +875,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the mean of 4, 8, 6, 10, 7?',
     options: ['7', '8', '6', '9'],
     answerIndex: 0,
-    solution: 'Step 1: sum = 35. Step 2: mean = 35 / 5 = 7.',
+    solution: 'Work step by step: Step 1: sum = 35. Step 2: mean = 35 / 5 = 7. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX098',
@@ -884,7 +884,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the mean of 12, 15, 9, 14, 10?',
     options: ['13', '14', '11', '12'],
     answerIndex: 3,
-    solution: 'Step 1: sum = 60. Step 2: mean = 60 / 5 = 12.',
+    solution: 'Work step by step: Step 1: sum = 60. Step 2: mean = 60 / 5 = 12. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX099',
@@ -893,7 +893,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the mean of 3, 7, 5, 9, 6?',
     options: ['8', '7', '5', '6'],
     answerIndex: 3,
-    solution: 'Step 1: sum = 30. Step 2: mean = 30 / 5 = 6.',
+    solution: 'Work step by step: Step 1: sum = 30. Step 2: mean = 30 / 5 = 6. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX100',
@@ -911,7 +911,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the mean of 8, 8, 12, 16, 6?',
     options: ['9', '11', '8', '10'],
     answerIndex: 3,
-    solution: 'Step 1: sum = 50. Step 2: mean = 50 / 5 = 10.',
+    solution: 'Work step by step: Step 1: sum = 50. Step 2: mean = 50 / 5 = 10. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX102',
@@ -920,7 +920,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the mean of 5, 9, 13, 7, 11?',
     options: ['10', '11', '9', '8'],
     answerIndex: 2,
-    solution: 'Step 1: sum = 45. Step 2: mean = 45 / 5 = 9.',
+    solution: 'Work step by step: Step 1: sum = 45. Step 2: mean = 45 / 5 = 9. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX103',
@@ -929,7 +929,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the mean of 14, 18, 22, 10, 16?',
     options: ['18', '17', '15', '16'],
     answerIndex: 3,
-    solution: 'Step 1: sum = 80. Step 2: mean = 80 / 5 = 16.',
+    solution: 'Work step by step: Step 1: sum = 80. Step 2: mean = 80 / 5 = 16. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX104',
@@ -1037,7 +1037,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'In a class of 60 students, 18 walk to school. What percent of the class walks to school?',
     options: ['18%', '25%', '35%', '30%'],
     answerIndex: 3,
-    solution: 'Percent = 18/60 x 100 = 30%.',
+    solution: 'Work step by step: Percent = 18/60 x 100 = 30%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX116',
@@ -1046,7 +1046,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'In a class of 150 students, 45 walk to school. What percent of the class walks to school?',
     options: ['30%', '25%', '45%', '35%'],
     answerIndex: 0,
-    solution: 'Percent = 45/150 x 100 = 30%.',
+    solution: 'Work step by step: Percent = 45/150 x 100 = 30%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX117',
@@ -1055,7 +1055,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'In a class of 80 students, 28 walk to school. What percent of the class walks to school?',
     options: ['30%', '40%', '35%', '28%'],
     answerIndex: 2,
-    solution: 'Percent = 28/80 x 100 = 35%.',
+    solution: 'Work step by step: Percent = 28/80 x 100 = 35%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX118',
@@ -1064,7 +1064,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'In a class of 120 students, 66 walk to school. What percent of the class walks to school?',
     options: ['60%', '66%', '55%', '50%'],
     answerIndex: 2,
-    solution: 'Percent = 66/120 x 100 = 55%.',
+    solution: 'Work step by step: Percent = 66/120 x 100 = 55%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX119',
@@ -1073,7 +1073,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'In a class of 140 students, 35 walk to school. What percent of the class walks to school?',
     options: ['25%', '20%', '35%', '30%'],
     answerIndex: 0,
-    solution: 'Percent = 35/140 x 100 = 25%.',
+    solution: 'Work step by step: Percent = 35/140 x 100 = 25%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX120',
@@ -1091,7 +1091,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A bag has 4 red marbles and 6 blue marbles. What is the probability of drawing a red marble at random?',
     options: ['2/5', '2/3', '3/5', '1/10'],
     answerIndex: 0,
-    solution: 'Probability = favorable / total = 4/10 = 2/5.',
+    solution: 'Work step by step: Probability = favorable / total = 4/10 = 2/5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX122',
@@ -1100,7 +1100,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A bag has 5 red marbles and 15 blue marbles. What is the probability of drawing a red marble at random?',
     options: ['1/20', '3/4', '1/3', '1/4'],
     answerIndex: 3,
-    solution: 'Probability = favorable / total = 5/20 = 1/4.',
+    solution: 'Work step by step: Probability = favorable / total = 5/20 = 1/4. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX123',
@@ -1109,7 +1109,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A bag has 2 red marbles and 8 blue marbles. What is the probability of drawing a red marble at random?',
     options: ['1/4', '1/10', '4/5', '1/5'],
     answerIndex: 3,
-    solution: 'Probability = favorable / total = 2/10 = 1/5.',
+    solution: 'Work step by step: Probability = favorable / total = 2/10 = 1/5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX124',
@@ -1127,7 +1127,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'If 2/3 = 10/x, what is x?',
     options: ['10', '20/3', '16', '15'],
     answerIndex: 3,
-    solution: 'Cross-multiply: 2x = 3 x 10 = 30, so x = 15.',
+    solution: 'Work step by step: Cross-multiply: 2x = 3 x 10 = 30, so x = 15. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX126',
@@ -1136,7 +1136,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'If 3/5 = 12/x, what is x?',
     options: ['36/5', '12', '20', '21'],
     answerIndex: 2,
-    solution: 'Cross-multiply: 3x = 5 x 12 = 60, so x = 20.',
+    solution: 'Work step by step: Cross-multiply: 3x = 5 x 12 = 60, so x = 20. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX127',
@@ -1145,7 +1145,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'If 4/7 = 20/x, what is x?',
     options: ['36', '80/7', '35', '20'],
     answerIndex: 2,
-    solution: 'Cross-multiply: 4x = 7 x 20 = 140, so x = 35.',
+    solution: 'Work step by step: Cross-multiply: 4x = 7 x 20 = 140, so x = 35. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX128',
@@ -1154,7 +1154,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'If 5/2 = 15/x, what is x?',
     options: ['75/2', '7', '6', '15'],
     answerIndex: 2,
-    solution: 'Cross-multiply: 5x = 2 x 15 = 30, so x = 6.',
+    solution: 'Work step by step: Cross-multiply: 5x = 2 x 15 = 30, so x = 6. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX129',
@@ -1163,7 +1163,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A bus travels 240 kilometers in 4 hours at a constant speed. What is its speed in kilometers per hour?',
     options: ['60', '65', '236', '55'],
     answerIndex: 0,
-    solution: 'Speed = distance / time = 240 / 4 = 60 km/h.',
+    solution: 'Work step by step: Speed = distance / time = 240 / 4 = 60 km/h. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX130',
@@ -1172,7 +1172,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A bus travels 315 kilometers in 5 hours at a constant speed. What is its speed in kilometers per hour?',
     options: ['63', '58', '68', '310'],
     answerIndex: 0,
-    solution: 'Speed = distance / time = 315 / 5 = 63 km/h.',
+    solution: 'Work step by step: Speed = distance / time = 315 / 5 = 63 km/h. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX131',
@@ -1181,7 +1181,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A bus travels 180 kilometers in 3 hours at a constant speed. What is its speed in kilometers per hour?',
     options: ['65', '177', '55', '60'],
     answerIndex: 3,
-    solution: 'Speed = distance / time = 180 / 3 = 60 km/h.',
+    solution: 'Work step by step: Speed = distance / time = 180 / 3 = 60 km/h. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX132',
@@ -1190,7 +1190,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'A bus travels 420 kilometers in 6 hours at a constant speed. What is its speed in kilometers per hour?',
     options: ['65', '75', '70', '414'],
     answerIndex: 2,
-    solution: 'Speed = distance / time = 420 / 6 = 70 km/h.',
+    solution: 'Work step by step: Speed = distance / time = 420 / 6 = 70 km/h. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX133',
@@ -1370,7 +1370,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the sum of the interior angles of a polygon with 5 sides?',
     options: ['360°', '540°', '900°', '720°'],
     answerIndex: 1,
-    solution: 'Sum = (n - 2) x 180° = 3 x 180° = 540°.',
+    solution: 'Work step by step: Sum = (n - 2) x 180° = 3 x 180° = 540°. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX153',
@@ -1379,7 +1379,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the sum of the interior angles of a polygon with 6 sides?',
     options: ['900°', '540°', '720°', '1080°'],
     answerIndex: 2,
-    solution: 'Sum = (n - 2) x 180° = 4 x 180° = 720°.',
+    solution: 'Work step by step: Sum = (n - 2) x 180° = 4 x 180° = 720°. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX154',
@@ -1388,7 +1388,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the sum of the interior angles of a polygon with 8 sides?',
     options: ['1440°', '1260°', '1080°', '900°'],
     answerIndex: 2,
-    solution: 'Sum = (n - 2) x 180° = 6 x 180° = 1080°.',
+    solution: 'Work step by step: Sum = (n - 2) x 180° = 6 x 180° = 1080°. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX155',
@@ -1397,7 +1397,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'What is the sum of the interior angles of a polygon with 10 sides?',
     options: ['1440°', '1620°', '1260°', '1800°'],
     answerIndex: 0,
-    solution: 'Sum = (n - 2) x 180° = 8 x 180° = 1440°.',
+    solution: 'Work step by step: Sum = (n - 2) x 180° = 8 x 180° = 1440°. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX156',
@@ -1442,7 +1442,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'In a right triangle, the side opposite angle A has length 3 and the hypotenuse has length 5. What is sin(A)?',
     options: ['3/5', '1/2', '2/5', '5/3'],
     answerIndex: 0,
-    solution: 'sin(A) = opposite / hypotenuse = 3/5 = 3/5.',
+    solution: 'Work step by step: sin(A) = opposite / hypotenuse = 3/5 = 3/5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX161',
@@ -1451,7 +1451,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'In a right triangle, the side opposite angle A has length 6 and the hypotenuse has length 10. What is sin(A)?',
     options: ['3/5', '2/5', '5/3', '1/2'],
     answerIndex: 0,
-    solution: 'sin(A) = opposite / hypotenuse = 6/10 = 3/5.',
+    solution: 'Work step by step: sin(A) = opposite / hypotenuse = 6/10 = 3/5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX162',
@@ -1460,7 +1460,7 @@ final List<SatQuestion> satMathExtra = [
     question: 'In a right triangle, the side opposite angle A has length 5 and the hypotenuse has length 13. What is sin(A)?',
     options: ['5/13', '13/5', '8/13', '1/2'],
     answerIndex: 0,
-    solution: 'sin(A) = opposite / hypotenuse = 5/13 = 5/13.',
+    solution: 'Work step by step: sin(A) = opposite / hypotenuse = 5/13 = 5/13. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'satX163',
@@ -1469,6 +1469,6 @@ final List<SatQuestion> satMathExtra = [
     question: 'In a right triangle, the side opposite angle A has length 8 and the hypotenuse has length 17. What is sin(A)?',
     options: ['9/17', '8/17', '1/2', '17/8'],
     answerIndex: 1,
-    solution: 'sin(A) = opposite / hypotenuse = 8/17 = 8/17.',
+    solution: 'Work step by step: sin(A) = opposite / hypotenuse = 8/17 = 8/17. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
 ];

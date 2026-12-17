@@ -1344,7 +1344,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe number of visitors ______ every year.',
     options: ['to increase', 'increasing', 'increase', 'increases'],
     answerIndex: 3,
-    solution: '\'The number\' is singular: \'increases\'.',
+    solution: 'Work step by step: \'The number\' is singular: \'increases\'. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'rwW050',
@@ -1407,7 +1407,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEveryone in the class ______ finished the assignment.',
     options: ['having', 'have', 'are', 'has'],
     answerIndex: 3,
-    solution: '\'Everyone\' is singular: \'has finished\'.',
+    solution: 'Work step by step: \'Everyone\' is singular: \'has finished\'. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'rwW057',
@@ -1776,7 +1776,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice best avoids redundancy?\n\nWe collaborated together on the project.',
     options: ['We collaborated on the project.', 'Together, we collaborated with each other on the project.', 'We collaborated together jointly on the project.', 'We jointly collaborated together on the project.'],
     answerIndex: 0,
-    solution: '\'Collaborate\' already means work together.',
+    solution: 'Work step by step: \'Collaborate\' already means work together. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'rwW098',
