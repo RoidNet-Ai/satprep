@@ -76,8 +76,9 @@ adb shell input swipe 540 800 540 1800 400; sleep 2
 tap_text "Start" || true
 sleep 3
 shot 06_question
-# Answer option A area (first sticker option below the question card).
-tap_text "A" || adb shell input tap 540 1250
+# First sticker option below the question card (fixed spot; a text
+# search for "A" matches the question header first).
+adb shell input tap 540 650
 sleep 3
 shot 07_solution
 see_text "Worked solution"
