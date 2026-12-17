@@ -58,7 +58,7 @@ jobs:
           RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}
         run: |
           if [ -z "$RC_ANDROID_KEY" ]; then echo "::warning::RC_ANDROID_KEY empty; paywall will show plans-unavailable (fail-closed)"; fi
-          flutter build apk --release --target-platform android-arm64,android-x64 --no-pub --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY"
+          for attempt in 1 2 3; do flutter build apk --release --target-platform android-arm64,android-x64 --no-pub --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY" && break; echo "build attempt $attempt failed (network?), retrying"; sleep 20; [ "$attempt" = 3 ] && exit 1; done
           ls -la build/app/outputs/flutter-apk/
           grep '^version:' pubspec.yaml
       - name: APK contents check (icon inside, no test ad unit ids)

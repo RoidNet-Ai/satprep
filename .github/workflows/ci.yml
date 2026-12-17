@@ -36,7 +36,7 @@ jobs:
         env:
           RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}
         run: |
-          flutter build apk --release --target-platform android-arm64 --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY"
+          for attempt in 1 2 3; do flutter build apk --release --target-platform android-arm64 --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY" && break; echo "build attempt $attempt failed (network?), retrying"; sleep 20; [ "$attempt" = 3 ] && exit 1; done
           ls -la build/app/outputs/flutter-apk/
       - uses: actions/upload-artifact@v4
         with:
