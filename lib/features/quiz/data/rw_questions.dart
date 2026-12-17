@@ -1110,7 +1110,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students finished the exam; ______ they left the hall quietly.',
     options: ['then,', 'and then,', 'then;', 'then'],
     answerIndex: 3,
-    solution: 'A semicolon joins two complete clauses; \'then they left...\' is complete with no extra punctuation needed after \'then\'.',
+    solution: 'A semicolon joins two complete clauses; \'then they left etc.\' is complete with no extra punctuation needed after \'then\'.',
   ),
   SatQuestion(
     id: 'rwW024',
@@ -1263,7 +1263,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the teacher nor the students ______ in the classroom yet.',
     options: ['was', 'were', 'be', 'is'],
     answerIndex: 1,
-    solution: 'With \'neither...nor\', the verb agrees with the nearer subject, \'students\' (plural): \'were\'.',
+    solution: 'With \'neither etc.nor\', the verb agrees with the nearer subject, \'students\' (plural): \'were\'.',
   ),
   SatQuestion(
     id: 'rwW041',
@@ -1443,7 +1443,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nHardly ______ the door when the phone rang.',
     options: ['she had closed', 'closed she', 'had she closed', 'she closes'],
     answerIndex: 2,
-    solution: 'After \'hardly\' at the start, inversion is required: \'Hardly had she closed...\'',
+    solution: 'After \'hardly\' at the start, inversion is required: \'Hardly had she closed etc.\'',
   ),
   SatQuestion(
     id: 'rwW061',
@@ -1515,7 +1515,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\n______ the oldest building in the city, the tower attracts many visitors.',
     options: ['Be', 'Being', 'Been', 'To be being'],
     answerIndex: 1,
-    solution: 'An opening participial phrase \'Being the oldest building...\' correctly describes the tower.',
+    solution: 'An opening participial phrase \'Being the oldest building etc.\' correctly describes the tower.',
   ),
   SatQuestion(
     id: 'rwW069',
@@ -1542,7 +1542,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nShe is one of those people who ______ always on time.',
     options: ['are', 'was yesterday', 'be', 'is'],
     answerIndex: 0,
-    solution: '\'Who\' refers to \'people\' (plural) in \'one of those people who are...\'',
+    solution: '\'Who\' refers to \'people\' (plural) in \'one of those people who are etc.\'',
   ),
   SatQuestion(
     id: 'rwW072',
@@ -1551,7 +1551,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe reason he left is ______ he was tired.',
     options: ['because', 'why because', 'due to', 'that'],
     answerIndex: 3,
-    solution: '\'The reason is that...\' is standard; \'reason is because\' is redundant.',
+    solution: '\'The reason is that etc.\' is standard; \'reason is because\' is redundant.',
   ),
   SatQuestion(
     id: 'rwW073',
@@ -1560,7 +1560,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nHe not only sings ______ dances.',
     options: ['but also', 'and also but', 'also and', 'but'],
     answerIndex: 0,
-    solution: 'The correlative pair is \'not only...but also\'.',
+    solution: 'The correlative pair is \'not only etc.but also\'.',
   ),
   SatQuestion(
     id: 'rwW074',
@@ -1569,7 +1569,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the manager or the assistants ______ responsible.',
     options: ['be', 'was', 'are', 'is'],
     answerIndex: 2,
-    solution: 'With \'either...or\', agree with the nearer subject \'assistants\' (plural): \'are\'.',
+    solution: 'With \'either etc.or\', agree with the nearer subject \'assistants\' (plural): \'are\'.',
   ),
   SatQuestion(
     id: 'rwW075',
@@ -1578,7 +1578,7 @@ final List<SatQuestion> satReadingWriting = [
     question: 'Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe instructions were ______ clear that everyone understood.',
     options: ['so', 'very much', 'such', 'too much'],
     answerIndex: 0,
-    solution: '\'So clear that...\' is the result structure. \'Such\' needs a noun phrase.',
+    solution: '\'So clear that etc.\' is the result structure. \'Such\' needs a noun phrase.',
   ),
   SatQuestion(
     id: 'rwW076',
