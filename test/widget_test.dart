@@ -91,10 +91,10 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     expect(find.textContaining('Go Pro'), findsOneWidget);
     await tester.tap(find.byKey(const Key('paywall-close')));
-    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pumpAndSettle();
     expect(find.textContaining('student discount'), findsOneWidget);
     await tester.tap(find.byKey(const Key('paywall-close')));
-    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pumpAndSettle();
     expect(find.text('Score Quest'), findsOneWidget);
   });
 }
