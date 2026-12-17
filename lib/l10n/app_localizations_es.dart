@@ -262,4 +262,121 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get reviewMistakes => 'Repasar errores';
+
+  @override
+  String get questTitle => 'Misión de puntaje';
+
+  @override
+  String get questSub => 'Sigue el camino del campus. Termina una estación, gana una estrella y sube tu puntaje.';
+
+  @override
+  String get todaysMission => 'Misión de hoy';
+
+  @override
+  String get missionSub => '10 preguntas, una estación. Pasos pequeños cada día.';
+
+  @override
+  String get tabMap => 'Mapa';
+
+  @override
+  String freeOfTotal(int open, int total) => '$open gratis de $total';
+
+  @override
+  String lockedCount(int count) => '$count bloqueadas';
+
+  @override
+  String get watchAdPlus10 => 'Mira un video y abre +10';
+
+  @override
+  String get watchAdSub => 'Gratis para esta estación. Sin pago.';
+
+  @override
+  String get adNotReady => 'El video aún no está listo. Inténtalo pronto.';
+
+  @override
+  String get unlockedPlus10 => 'Abrimos +10 más. ¡Buena suerte!';
+
+  @override
+  String get proUnlockAll => 'Pro abre todo';
+
+  @override
+  String get startStation => 'Empezar';
+
+  @override
+  String get onboard1Title => 'Tu misión de puntaje empieza aquí';
+
+  @override
+  String get onboard1Body => 'Ejercicios cortos de matemáticas y tarjetas de palabras para estudiantes. Palabras simples y botones grandes.';
+
+  @override
+  String get onboard2Title => 'Sigue el mapa del campus';
+
+  @override
+  String get onboard2Body => 'Cada estación es una habilidad. El 35% de cada estación es gratis y todas las soluciones son gratis.';
+
+  @override
+  String get onboard3Title => 'Supera tu puntaje anterior';
+
+  @override
+  String get onboard3Body => 'Prueba el módulo con tiempo, mira tu banda de puntaje y corrige tus errores paso a paso.';
+
+  @override
+  String get nextStep => 'Siguiente';
+
+  @override
+  String get skipStep => 'Saltar';
+
+  @override
+  String get getStarted => 'Empezar la misión';
+
+  @override
+  String get disclaimer => 'Aplicación de estudio independiente. No está afiliada ni respaldada por College Board. SAT es una marca de College Board.';
+
+  @override
+  String get paywallTitle => 'Hazte Pro y termina la misión';
+
+  @override
+  String get paywallSub => 'Abre todas las preguntas y tarjetas. Estudio tranquilo, sin interrupciones. Las soluciones siguen gratis para todos.';
+
+  @override
+  String get discountTitle => 'Espera: descuento para estudiantes';
+
+  @override
+  String get discountSub => 'Un precio menor por el mismo Pro. Esta oferta se muestra una vez, ahora.';
+
+  @override
+  String get plansUnavailable => 'Los planes no están disponibles ahora. Las estaciones gratis siguen funcionando.';
+
+  @override
+  String get perWeek => 'por semana';
+
+  @override
+  String get perMonth => 'por mes';
+
+  @override
+  String get perYear => 'por año';
+
+  @override
+  String get oneTime => 'una sola vez';
+
+  @override
+  String get noAdsPro => 'Estudio tranquilo con Pro';
+
+  @override
+  String get allOpenPro => 'Las 202 preguntas y 60 tarjetas abiertas';
+
+  @override
+  String get freeSolutions => 'Todas las soluciones son gratis, siempre';
+
+  @override
+  String get vocabLockedTitle => 'Esta tarjeta está bloqueada';
+
+  @override
+  String get mistakesEmpty => 'Aún no hay errores. Responde algunas preguntas primero.';
+
+  @override
+  String get modulePoolNote => 'Plan gratis: las preguntas vienen de tus estaciones abiertas.';
+
+  @override
+  String get closeOffer => 'No, gracias';
 }

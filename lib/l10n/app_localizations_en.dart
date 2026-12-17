@@ -19,7 +19,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appLanguage => 'App Language';
 
   @override
-  String get appName => 'SAT Prep: Math + Vocab';
+  String get appName => 'SAT Prep: Score Quest';
 
   @override
   String get bestValue => 'BEST VALUE';
@@ -259,4 +259,121 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reviewMistakes => 'Review mistakes';
+
+  @override
+  String get questTitle => 'Score Quest';
+
+  @override
+  String get questSub => 'Follow the campus path. Finish a station, earn a star, raise your score.';
+
+  @override
+  String get todaysMission => 'Today\'s mission';
+
+  @override
+  String get missionSub => '10 questions, one station. Small steps every day.';
+
+  @override
+  String get tabMap => 'Map';
+
+  @override
+  String freeOfTotal(int open, int total) => '$open free of $total';
+
+  @override
+  String lockedCount(int count) => '$count locked';
+
+  @override
+  String get watchAdPlus10 => 'Watch a video, open +10';
+
+  @override
+  String get watchAdSub => 'Free for this station. No payment.';
+
+  @override
+  String get adNotReady => 'Video is not ready yet. Try again soon.';
+
+  @override
+  String get unlockedPlus10 => 'Opened +10 more. Good luck!';
+
+  @override
+  String get proUnlockAll => 'Pro opens everything';
+
+  @override
+  String get startStation => 'Start';
+
+  @override
+  String get onboard1Title => 'Your score quest starts here';
+
+  @override
+  String get onboard1Body => 'Short math drills and word cards, made for students. Simple words, big buttons.';
+
+  @override
+  String get onboard2Title => 'Follow the campus map';
+
+  @override
+  String get onboard2Body => 'Each station is one skill. 35% of every station is free, and every solution is free.';
+
+  @override
+  String get onboard3Title => 'Beat your last score';
+
+  @override
+  String get onboard3Body => 'Try the timed module, see your score band, then fix your mistakes step by step.';
+
+  @override
+  String get nextStep => 'Next';
+
+  @override
+  String get skipStep => 'Skip';
+
+  @override
+  String get getStarted => 'Start the quest';
+
+  @override
+  String get disclaimer => 'Independent study app. Not affiliated with or endorsed by the College Board. SAT is a trademark of the College Board.';
+
+  @override
+  String get paywallTitle => 'Go Pro, finish the quest';
+
+  @override
+  String get paywallSub => 'Open every question and word card. Quiet study, no interruptions. Solutions stay free for everyone.';
+
+  @override
+  String get discountTitle => 'Wait — student discount';
+
+  @override
+  String get discountSub => 'A lower price for the same Pro. This offer shows once, right now.';
+
+  @override
+  String get plansUnavailable => 'Plans are not available right now. The free stations still work.';
+
+  @override
+  String get perWeek => 'per week';
+
+  @override
+  String get perMonth => 'per month';
+
+  @override
+  String get perYear => 'per year';
+
+  @override
+  String get oneTime => 'one time';
+
+  @override
+  String get noAdsPro => 'Quiet study with Pro';
+
+  @override
+  String get allOpenPro => 'All 202 questions and 60 word cards open';
+
+  @override
+  String get freeSolutions => 'Every solution is free, always';
+
+  @override
+  String get vocabLockedTitle => 'This word card is locked';
+
+  @override
+  String get mistakesEmpty => 'No mistakes yet. Answer a few questions first.';
+
+  @override
+  String get modulePoolNote => 'Free plan: questions come from your open stations.';
+
+  @override
+  String get closeOffer => 'No thanks';
 }

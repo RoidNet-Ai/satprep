@@ -30,8 +30,8 @@ Support development with an optional subscription: weekly, monthly, yearly or li
 
 Not affiliated with the College Board. SAT is a registered trademark of the College Board.
 
-What's New (v1.0.0):
-First release: 177 math drills, 60 vocab cards, adaptive module, study plan, English/Spanish/Arabic.
+What's New (v1.1.0):
+First release: 202 math drills, 60 vocab cards, adaptive module, study plan, English/Spanish/Arabic.
 
 In-App Products (Play Console):
 - Product ID: pro_weekly | Name: Pro Weekly | Base plan ID: weekly-auto (auto-renewing)
@@ -39,3 +39,6 @@ In-App Products (Play Console):
 - Product ID: pro_yearly | Name: Pro Yearly | Base plan ID: yearly-auto (auto-renewing)
 - Product ID: pro_lifetime | Name: Pro Lifetime (one-time, non-consumable)
 Benefits: Supports ongoing development and unlocks Pro features.
+
+Products (US): pro_weekly $2.99, pro_monthly $6.99, pro_yearly $24.99, pro_lifetime $34.99, pro_yearly_discount $17.99, pro_lifetime_discount $24.99.
+Free: 35% of every section, solutions free, rewarded video opens +10.

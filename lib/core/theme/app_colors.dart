@@ -1,24 +1,35 @@
 import 'package:flutter/material.dart';
 
-/// Clean, functional palette for a finance utility: neutral base with a
-/// single confident green accent (growth) and an amber secondary (interest).
+/// satprep identity (2026-12-17): a student's notebook on a campus quest.
+/// Vivid violet + sunny yellow on white notebook paper, ink outlines and
+/// sticker cards. Deliberately unlike the sibling exam apps.
 class AppColors {
   AppColors._();
 
-  static const Color primary = Color(0xFF1D4ED8);
-  static const Color primaryDark = Color(0xFF60A5FA);
-  static const Color secondary = Color(0xFFDC2626);
-  static const Color contributions = Color(0xFF3B82F6);
+  static const Color violet = Color(0xFF6D28D9);
+  static const Color violetDeep = Color(0xFF4C1D95);
+  static const Color violetSoft = Color(0xFFEDE9FE);
+  static const Color sunny = Color(0xFFFFC531);
+  static const Color sunnySoft = Color(0xFFFFF3D6);
+  static const Color paper = Color(0xFFFFFBF2);
+  static const Color ink = Color(0xFF241B3A);
+  static const Color inkSoft = Color(0xFF5B5470);
+  static const Color coral = Color(0xFFFF6B5E);
+  static const Color mint = Color(0xFF2FBF9B);
+  static const Color sky = Color(0xFF38BDF8);
 
-  static const Color background = Color(0xFFF6F8F7);
-  static const Color backgroundDark = Color(0xFF0B1220);
-  static const Color surfaceDark = Color(0xFF1E293B);
-
-  static const Color textPrimary = Color(0xFF0F172A);
-  static const Color textSecondary = Color(0xFF64748B);
-  static const Color textPrimaryDark = Color(0xFFF1F5F9);
-  static const Color textSecondaryDark = Color(0xFF94A3B8);
-
-  static const Color positive = Color(0xFF16A34A);
-  static const Color negative = Color(0xFFDC2626);
+  // Legacy names kept so untouched screens compile on the new palette.
+  static const Color primary = violet;
+  static const Color primaryDark = Color(0xFFA78BFA);
+  static const Color secondary = sunny;
+  static const Color contributions = sky;
+  static const Color background = paper;
+  static const Color backgroundDark = Color(0xFF1B1230);
+  static const Color surfaceDark = Color(0xFF2A1D4A);
+  static const Color textPrimary = ink;
+  static const Color textSecondary = inkSoft;
+  static const Color textPrimaryDark = Color(0xFFF5F0FF);
+  static const Color textSecondaryDark = Color(0xFFC4B5FD);
+  static const Color positive = mint;
+  static const Color negative = coral;
 }

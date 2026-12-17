@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 
 import 'app_colors.dart';
 
-/// Material 3 theme, light + dark, Almarai as the brand font everywhere.
+/// Notebook-sticker theme: paper background, ink-outlined cards with a hard
+/// offset shadow feel, big bold type. Light first; dark is deep violet.
 class AppTheme {
   AppTheme._();
 
@@ -13,85 +14,117 @@ class AppTheme {
 
   static ThemeData _base(Brightness brightness) {
     final isDark = brightness == Brightness.dark;
-    final scheme =
-        ColorScheme.fromSeed(
-          seedColor: AppColors.primary,
-          brightness: brightness,
-        ).copyWith(
-          primary: isDark ? AppColors.primaryDark : AppColors.primary,
-          secondary: AppColors.secondary,
-          surface: isDark ? AppColors.surfaceDark : Colors.white,
-        );
-
+    final scheme = ColorScheme.fromSeed(
+      seedColor: AppColors.violet,
+      brightness: brightness,
+    ).copyWith(
+      primary: isDark ? AppColors.primaryDark : AppColors.violet,
+      onPrimary: Colors.white,
+      secondary: AppColors.sunny,
+      onSecondary: AppColors.ink,
+      surface: isDark ? AppColors.surfaceDark : Colors.white,
+      onSurface: isDark ? AppColors.textPrimaryDark : AppColors.ink,
+    );
+    final inkLine = isDark ? AppColors.primaryDark : AppColors.ink;
     return ThemeData(
       useMaterial3: true,
       brightness: brightness,
       colorScheme: scheme,
       fontFamily: fontFamily,
-      // Glyphs missing from Almarai (e.g. the rupee sign) fall back to the
-      // platform font; DejaVuSans covers them in golden tests.
       fontFamilyFallback: const ['Roboto', 'Noto Sans', 'DejaVuSans'],
-      scaffoldBackgroundColor: isDark
-          ? AppColors.backgroundDark
-          : AppColors.background,
+      scaffoldBackgroundColor:
+          isDark ? AppColors.backgroundDark : AppColors.paper,
       appBarTheme: AppBarTheme(
         backgroundColor: Colors.transparent,
         elevation: 0,
-        centerTitle: true,
+        centerTitle: false,
         titleTextStyle: TextStyle(
           fontFamily: fontFamily,
-          fontSize: 18,
-          fontWeight: FontWeight.bold,
-          color: isDark ? AppColors.textPrimaryDark : AppColors.textPrimary,
+          fontSize: 22,
+          fontWeight: FontWeight.w900,
+          color: isDark ? AppColors.textPrimaryDark : AppColors.ink,
         ),
         iconTheme: IconThemeData(
-          color: isDark ? AppColors.textPrimaryDark : AppColors.textPrimary,
-        ),
-      ),
-      inputDecorationTheme: InputDecorationTheme(
-        filled: true,
-        fillColor: isDark ? const Color(0xFF0F172A) : Colors.grey[100],
-        border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(14),
-          borderSide: BorderSide.none,
-        ),
-        contentPadding: const EdgeInsets.symmetric(
-          horizontal: 16,
-          vertical: 14,
+          color: isDark ? AppColors.textPrimaryDark : AppColors.ink,
         ),
       ),
       cardTheme: CardThemeData(
         color: isDark ? AppColors.surfaceDark : Colors.white,
-        elevation: isDark ? 0 : 1,
-        shadowColor: Colors.black12,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+        elevation: 0,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(18),
+          side: BorderSide(color: inkLine, width: 2),
+        ),
       ),
-      navigationBarTheme: NavigationBarThemeData(
-        backgroundColor: isDark ? AppColors.surfaceDark : Colors.white,
-        indicatorColor: (isDark ? AppColors.primaryDark : AppColors.primary)
-            .withValues(alpha: 0.15),
-        labelTextStyle: WidgetStateProperty.all(
-          const TextStyle(
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          backgroundColor: AppColors.violet,
+          foregroundColor: Colors.white,
+          textStyle: const TextStyle(
             fontFamily: fontFamily,
-            fontSize: 12,
-            fontWeight: FontWeight.w600,
+            fontSize: 17,
+            fontWeight: FontWeight.w900,
+          ),
+          padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 15),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+            side: BorderSide(color: inkLine, width: 2),
           ),
         ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: isDark ? AppColors.textPrimaryDark : AppColors.ink,
+          textStyle: const TextStyle(
+            fontFamily: fontFamily,
+            fontSize: 16,
+            fontWeight: FontWeight.bold,
+          ),
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+          ),
+          side: BorderSide(color: inkLine, width: 2),
+        ),
+      ),
+      inputDecorationTheme: InputDecorationTheme(
+        filled: true,
+        fillColor: isDark ? AppColors.backgroundDark : Colors.white,
+        border: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(14),
+          borderSide: BorderSide(color: inkLine, width: 2),
+        ),
+        contentPadding:
+            const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
       ),
       textTheme: TextTheme(
         headlineMedium: TextStyle(
           fontFamily: fontFamily,
-          fontWeight: FontWeight.bold,
-          color: isDark ? AppColors.textPrimaryDark : AppColors.textPrimary,
+          fontSize: 28,
+          fontWeight: FontWeight.w900,
+          color: isDark ? AppColors.textPrimaryDark : AppColors.ink,
         ),
         titleLarge: TextStyle(
           fontFamily: fontFamily,
+          fontSize: 22,
+          fontWeight: FontWeight.w900,
+          color: isDark ? AppColors.textPrimaryDark : AppColors.ink,
+        ),
+        titleMedium: TextStyle(
+          fontFamily: fontFamily,
+          fontSize: 18,
           fontWeight: FontWeight.bold,
-          color: isDark ? AppColors.textPrimaryDark : AppColors.textPrimary,
+          color: isDark ? AppColors.textPrimaryDark : AppColors.ink,
+        ),
+        bodyLarge: TextStyle(
+          fontFamily: fontFamily,
+          fontSize: 17,
+          color: isDark ? AppColors.textPrimaryDark : AppColors.ink,
         ),
         bodyMedium: TextStyle(
           fontFamily: fontFamily,
-          color: isDark ? AppColors.textPrimaryDark : AppColors.textPrimary,
+          fontSize: 15,
+          color: isDark ? AppColors.textPrimaryDark : AppColors.ink,
         ),
       ),
     );

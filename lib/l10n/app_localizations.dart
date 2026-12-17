@@ -121,7 +121,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'SAT Prep: Math + Vocab'**
+  /// **'SAT Prep: Score Quest'**
   String get appName;
 
   /// No description provided for @bestValue.
@@ -579,6 +579,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Review mistakes'**
   String get reviewMistakes;
+
+  String get questTitle;
+
+  String get questSub;
+
+  String get todaysMission;
+
+  String get missionSub;
+
+  String get tabMap;
+
+  String freeOfTotal(int open, int total);
+
+  String lockedCount(int count);
+
+  String get watchAdPlus10;
+
+  String get watchAdSub;
+
+  String get adNotReady;
+
+  String get unlockedPlus10;
+
+  String get proUnlockAll;
+
+  String get startStation;
+
+  String get onboard1Title;
+
+  String get onboard1Body;
+
+  String get onboard2Title;
+
+  String get onboard2Body;
+
+  String get onboard3Title;
+
+  String get onboard3Body;
+
+  String get nextStep;
+
+  String get skipStep;
+
+  String get getStarted;
+
+  String get disclaimer;
+
+  String get paywallTitle;
+
+  String get paywallSub;
+
+  String get discountTitle;
+
+  String get discountSub;
+
+  String get plansUnavailable;
+
+  String get perWeek;
+
+  String get perMonth;
+
+  String get perYear;
+
+  String get oneTime;
+
+  String get noAdsPro;
+
+  String get allOpenPro;
+
+  String get freeSolutions;
+
+  String get vocabLockedTitle;
+
+  String get mistakesEmpty;
+
+  String get modulePoolNote;
+
+  String get closeOffer;
 }
 
 class _AppLocalizationsDelegate

@@ -1,0 +1,38 @@
+App Review Notes — SAT Prep: Score Quest (com.roidnet.satprep)
+
+Purpose and audience: independent SAT study app for students. Short
+math drills by skill (algebra, advanced math, problem solving & data,
+geometry), vocabulary flip cards, a timed two-stage practice module
+with an estimated score band, and a study-date plan. All questions,
+solutions, definitions and sentences are original content written for
+this app.
+
+Non-affiliation: this app is not affiliated with or endorsed by the
+College Board, uses no College Board logo, and states this in
+onboarding, the paywall, settings, the home map and the listing. SAT
+is a trademark of the College Board. The score band is labeled an
+estimate from the short practice set, not an official prediction.
+
+Access: no account or login. On first launch: 3 onboarding pages,
+then one paywall (close it to see the student-discount offer, close
+that to reach the home map). Free tier: 35% of every section is open
+(21/61 algebra, 8/25 advanced, 19/55 data, 21/61 geometry, 21/60 word
+cards), every worked solution is free, and a rewarded video opens 10
+more items in a section. Locked items show a lock and lead to the
+paywall.
+
+Paid content: Pro (weekly/monthly/yearly subscriptions or lifetime,
+plus discount yearly/lifetime on the one-time offer after closing the
+first paywall) opens all 202 questions and 60 word cards and removes
+ads. Purchases and restore are in the paywall; subscription management
+stays with Apple/Google.
+
+External services: RevenueCat (purchases), Google AdMob (banner,
+interstitial at natural breaks, app-open on return, native labeled in
+the list, rewarded on tap; Pro removes all), Firebase Analytics/
+Crashlytics/Firestore (feedback), App Tracking Transparency on iOS
+before ads; non-personalized ads when tracking is not authorized.
+
+Regional differences: interface in English, Spanish and Arabic (RTL).
+Content questions are in English, as the exam is. Same features in
+all regions.

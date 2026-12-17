@@ -17,6 +17,8 @@ class PremiumService {
 
   static bool _configured = false;
 
+  static bool get isConfigured => _configured;
+
   static Future<void> init() async {
     if (!IAPConfig.iapEnabled || _configured) return;
     try {
@@ -45,6 +47,7 @@ class PremiumService {
   }
 
   static Future<List<StoreProduct>> loadProducts() async {
+    await init();
     if (!_configured) return [];
     try {
       return await Purchases.getProducts(IAPConfig.allProductIds.toList());
@@ -102,6 +105,11 @@ class PremiumState extends Notifier<bool> {
     final prefs = await SharedPreferences.getInstance();
     final local = prefs.getBool(IAPConfig.premiumStatusKey) ?? false;
     state = local;
+    // Fail-closed but cache-safe: with no RevenueCat key (or a failed
+    // configure) a cached Pro entitlement is never cleared, and paid
+    // content stays locked for everyone else.
+    await PremiumService.init();
+    if (!PremiumService.isConfigured) return;
     final remote = await PremiumService.checkEntitlement();
     if (remote != local) {
       state = remote;

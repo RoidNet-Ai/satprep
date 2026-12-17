@@ -23,6 +23,10 @@ if (keystorePropertiesFile.exists()) {
     keystorePropertiesFile.inputStream().use { keystoreProperties.load(it) }
 }
 
+// AdMob app id from gradle.properties; empty until the owner creates
+// the satprep AdMob record (see lib/core/config/ad_config.dart).
+val admobAppId: String = (project.findProperty("admobAppId") as String?) ?: ""
+
 android {
     namespace = "com.roidnet.satprep"
     compileSdk = flutter.compileSdkVersion
@@ -39,6 +43,7 @@ android {
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        manifestPlaceholders["admobAppId"] = admobAppId
     }
 
     signingConfigs {

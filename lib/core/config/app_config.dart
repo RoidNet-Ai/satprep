@@ -1,7 +1,7 @@
 /// Unified RoidNet AppConfig. All app-specific metadata and external links
 /// flow through this class. Never hardcode these values elsewhere.
 class AppConfig {
-  static const String appNameEn = 'SAT Prep: Math + Vocab';
+  static const String appNameEn = 'SAT Prep: Score Quest';
   static const String appNameAr = 'تحضير SAT';
   static const String packageName = 'com.roidnet.satprep';
 
@@ -36,7 +36,6 @@ class AppConfig {
   static const String supportEmail = 'info@roidnet.com';
   static const String developerName = 'RoidNet';
   static const String whatsappNumber = '+963933025098';
-  static const String contactPhone = '+963 933 025 098';
 
   static String getWhatsappUrl(String languageCode) {
     final isArabic = languageCode == 'ar';

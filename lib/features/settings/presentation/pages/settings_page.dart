@@ -1,9 +1,5 @@
-// ─── STRICT BRAND COMPLIANCE NOTICE ───
-// This file is a strict master copy of the unified RoidNet Settings Page design.
-// DO NOT modify any of the visual structures, cards, padding, decoration, colors,
-// or layouts. Keep all UI components exactly as-is to preserve brand identity.
-// Only adapt package imports and feature config flags if necessary.
-// ────────────────────────────────────────
+// Settings in satprep's notebook-sticker identity (violet/sunny/paper).
+// Contact is a WhatsApp button only: no phone number is ever shown.
 
 import 'dart:io';
 
@@ -19,7 +15,9 @@ import 'package:go_router/go_router.dart';
 
 import '../../../../core/config/app_config.dart';
 import '../../../../core/config/app_routes.dart';
-import '../../../../core/services/ad_service.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
+
+import '../../../../core/theme/app_colors.dart';
 import '../../../../core/services/feedback_service.dart';
 import '../providers/settings_provider.dart';
 
@@ -462,7 +460,7 @@ class SettingsPage extends ConsumerWidget {
                 onTap: () => _launchUrl(AppConfig.termsOfUseUrl),
               ),
               FutureBuilder<bool>(
-                future: AdService.isConsentPrivacySettingsRequired,
+                future: ConsentInformation.instance.getPrivacyOptionsRequirementStatus().then((v) => v == PrivacyOptionsRequirementStatus.required),
                 builder: (context, snapshot) {
                   if (snapshot.data == true) {
                     return Column(
@@ -476,7 +474,7 @@ class SettingsPage extends ConsumerWidget {
                           ),
                           title: Text(l10n.privacySettings), // ensure "privacySettings" is defined in localizations
                           onTap: () =>
-                              AdService.showConsentRevocationForm(context),
+                              ConsentForm.showPrivacyOptionsForm((_) {}),
                         ),
                       ],
                     );
@@ -486,6 +484,15 @@ class SettingsPage extends ConsumerWidget {
               ),
             ],
             isDark: isDark,
+          ),
+          const SizedBox(height: 12),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 8),
+            child: Text(
+              l10n.disclaimer,
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 12, color: AppColors.inkSoft),
+            ),
           ),
           const SizedBox(height: 24),
 
@@ -508,12 +515,11 @@ class SettingsPage extends ConsumerWidget {
   Widget _buildCard({required List<Widget> children, required bool isDark}) {
     return Container(
       decoration: BoxDecoration(
-        color: isDark ? const Color(0xFF1E293B) : Colors.white,
+        color: isDark ? AppColors.surfaceDark : Colors.white,
         borderRadius: BorderRadius.circular(20),
         border: Border.all(
-          color: isDark
-              ? Colors.white.withValues(alpha: 0.05)
-              : Colors.grey[200]!,
+          color: isDark ? AppColors.primaryDark : AppColors.ink,
+          width: 2,
         ),
         boxShadow: isDark
             ? []
@@ -653,34 +659,6 @@ class SettingsPage extends ConsumerWidget {
                   ],
                 ),
               ),
-              const SizedBox(width: 20),
-              InkWell(
-                onTap: () => _launchUrl(
-                  'tel:${AppConfig.contactPhone.replaceAll(' ', '')}',
-                ),
-                child: Row(
-                  children: [
-                    Icon(
-                      Icons.phone_android_outlined,
-                      size: 16,
-                      color: isDark
-                          ? Colors.cyanAccent
-                          : theme.colorScheme.primary,
-                    ),
-                    const SizedBox(width: 4),
-                    Directionality(
-                      textDirection: TextDirection.ltr,
-                      child: Text(
-                        AppConfig.contactPhone,
-                        style: const TextStyle(
-                          fontSize: 12,
-                          decoration: TextDecoration.underline,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
             ],
           ),
         ],
@@ -772,7 +750,7 @@ class _VersionInfoWidgetState extends State<_VersionInfoWidget> {
               _tapCount = 0;
               // Open Google Mobile Ads Ad Inspector
               try {
-                AdService.openAdInspector();
+                MobileAds.instance.openAdInspector((_) {});
               } catch (e) {
                 debugPrint('Ad Inspector Error: $e');
               }
