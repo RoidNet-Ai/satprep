@@ -1,7 +1,7 @@
 name: satprep
 description: "SAT Prep: Score Quest - original math drills, vocabulary cards and a timed module on a campus quest map, by RoidNet."
 publish_to: 'none'
-version: 1.2.0+3
+version: 1.2.1+4
 
 environment:
   sdk: ^3.14.0
@@ -52,8 +52,8 @@ flutter_launcher_icons:
   ios: true
   remove_alpha_ios: true
   image_path: "assets/icons/icon.png"
-  adaptive_icon_background: "#6D28D9"
-  adaptive_icon_foreground: "assets/icons/icon.png"
+  adaptive_icon_background: "#FFF4CF"
+  adaptive_icon_foreground: "assets/icons/icon_foreground.png"
   min_sdk_android: 21
 
 flutter:
