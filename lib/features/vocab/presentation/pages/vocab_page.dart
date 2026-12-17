@@ -4,14 +4,14 @@ import 'package:go_router/go_router.dart';
 import 'package:satprep/l10n/app_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../../../core/config/app_routes.dart';
-import '../../../core/monetization/free_tier.dart';
-import '../../../core/services/premium_service.dart';
-import '../../../core/state/app_state.dart';
-import '../../../core/theme/app_colors.dart';
-import '../../../core/widgets/notebook.dart';
-import '../../../core/widgets/rewarded_button.dart';
-import '../../quiz/data/sat_bank.dart';
+import '../../../../core/config/app_routes.dart';
+import '../../../../core/monetization/free_tier.dart';
+import '../../../../core/services/premium_service.dart';
+import '../../../../core/state/app_state.dart';
+import '../../../../core/theme/app_colors.dart';
+import '../../../../core/widgets/notebook.dart';
+import '../../../../core/widgets/rewarded_button.dart';
+import '../../../quiz/data/sat_bank.dart';
 
 /// Word-card deck as notebook stickers. 35% of the deck is free
 /// (21 of 60); locked cards show a lock, a rewarded +10 entry and the
