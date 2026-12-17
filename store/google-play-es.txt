@@ -1,0 +1,50 @@
+=== GOOGLE PLAY — ES (copy-paste ready) ===
+Keywords used: digital,practica,examen,ejercicios,palabras,algebra,geometria,tarjetas,adaptativo,estudio,plan
+
+App Title (24/30):
+Prep SAT: Misión Puntaje
+
+Short Description (64/80):
+Mapa Misión Puntaje: mate SAT, vocabulario y módulo cronometrado
+
+Full Description (1,452/4,000):
+Prepárate para el SAT digital con contenido de práctica original.
+
+Sigue el mapa de Misión Puntaje de estación en estación en un cuaderno violeta y amarillo.
+
+<b>Ejercicios de matemáticas</b>
+202 preguntas originales estilo SAT en álgebra (61), análisis de datos (55) y geometría (61), cada una con solución paso a paso.
+
+<b>Mazo de vocabulario</b>
+60 palabras frecuentes del SAT con definiciones y oraciones de contexto originales. Voltea tarjetas y marca tu dominio.
+
+<b>Módulo adaptativo</b>
+Un módulo cronometrado de 18 preguntas en dos etapas: tu puntaje de la etapa 1 dirige la etapa 2 a preguntas más difíciles o estándar, como el SAT digital. Termina con una banda aproximada de puntaje, claramente marcada como estimación, no una predicción oficial del College Board.
+
+<b>Plan de estudio</b>
+Fija la fecha de tu examen y obtén un plan semanal de enfoque.
+
+<b>Idiomas</b>
+Inglés, español y árabe.
+
+<b>Premium</b>
+Suscripción opcional: semanal, mensual, anual o de por vida.
+
+Aplicación independiente. No está afiliada al College Board ni cuenta con su respaldo o patrocinio. SAT es una marca comercial del College Board. Todas las preguntas, soluciones, definiciones y frases de esta aplicación son originales. No se usa el logotipo del College Board ni preguntas oficiales del examen.
+
+Términos de uso (EULA): https://roidnet.com/links/app-terms.html
+Política de privacidad: https://roidnet.com/links/app-privacy.html
+Soporte: info@roidnet.com
+
+What's New (v1.1.0):
+Primera versión: 202 ejercicios, 60 tarjetas, módulo adaptativo, plan de estudio.
+
+In-App Products (Play Console):
+- Product ID: pro_weekly | Name: Pro Weekly | Base plan ID: weekly-auto (auto-renewing)
+- Product ID: pro_monthly | Name: Pro Monthly | Base plan ID: monthly-auto (auto-renewing)
+- Product ID: pro_yearly | Name: Pro Yearly | Base plan ID: yearly-auto (auto-renewing)
+- Product ID: pro_lifetime | Name: Pro Lifetime (one-time, non-consumable)
+Benefits: Supports ongoing development and unlocks Pro features.
+
+Products (US): pro_weekly $2.99, pro_monthly $6.99, pro_yearly $24.99, pro_lifetime $34.99, pro_yearly_discount $17.99, pro_lifetime_discount $24.99.
+Free: 35% of every section, solutions free, rewarded video opens +10.

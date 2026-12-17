@@ -1,5 +1,7 @@
 SAT practice test and prep for the digital SAT, with original practice content.
 
+Follow the Score Quest campus map from skill station to skill station in a violet-and-yellow student notebook.
+
 <b>Math drills by skill</b>
 202 original SAT-style math questions across algebra (61), advanced math (25), problem solving & data (55) and geometry (61), each with a worked solution.
 
@@ -18,4 +20,8 @@ Full interface in English, Spanish and Arabic.
 <b>Premium</b>
 Support development with an optional subscription: weekly, monthly, yearly or lifetime.
 
-Not affiliated with the College Board. SAT is a registered trademark of the College Board.
+Independent app. Not affiliated with, endorsed by, or sponsored by the College Board. SAT is a trademark of the College Board. All questions, solutions, definitions and sentences in this app are original. No College Board logo or official test questions are used.
+
+Terms of Use (EULA): https://roidnet.com/links/app-terms.html
+Privacy Policy: https://roidnet.com/links/app-privacy.html
+For support and inquiries: info@roidnet.com
