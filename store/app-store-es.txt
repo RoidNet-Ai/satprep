@@ -8,7 +8,7 @@ Keyword Field (94/100, commas only):
 digital,practica,examen,ejercicios,palabras,algebra,geometria,tarjetas,adaptativo,estudio,plan
 
 Promotional Text (94/170):
-Sigue el mapa de Misión Puntaje: 202 ejercicios de mate, 60 tarjetas y un módulo cronometrado.
+Sigue el mapa de Misión Puntaje: 565 preguntas de lectura, escritura y mate, 120 tarjetas y un módulo cronometrado.
 
 Description:
 Prepárate para el SAT digital con contenido original.
@@ -16,7 +16,7 @@ Prepárate para el SAT digital con contenido original.
 Sigue el mapa de Misión Puntaje de estación en estación en un cuaderno violeta y amarillo.
 
 EJERCICIOS DE MATEMÁTICAS
-202 preguntas originales con solución paso a paso en álgebra, datos y geometría.
+565 preguntas originales con solución paso a paso: lectura 100, escritura 100, álgebra 100, mate avanzada 82, datos 91, geometría 92.
 
 VOCABULARIO
 60 palabras frecuentes con definiciones y contextos originales.
@@ -43,8 +43,8 @@ Support: info@roidnet.com
 
 Primary Category: Education
 
-What's New (v1.1.0):
-Primera versión: 202 ejercicios, 60 tarjetas, módulo adaptativo, plan.
+What's New (v1.2.0):
+Banco más grande: 565 preguntas originales con nuevas estaciones de lectura y escritura, 120 tarjetas.
 
 App Store Connect Products (one subscription group, auto-renewable + non-consumable lifetime):
 - Product ID: pro_weekly | Name: Pro Weekly | (auto-renewing)

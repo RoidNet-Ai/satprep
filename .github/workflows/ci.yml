@@ -32,6 +32,7 @@ jobs:
           test/l10n_complete_test.dart test/no_adfree_claims_test.dart
           test/sat_engine_test.dart test/answer_balance_test.dart
           test/mistake_book_test.dart test/locale_switch_test.dart
+          test/bank_quality_test.dart
       - name: Build release APK (arm64)
         env:
           RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}

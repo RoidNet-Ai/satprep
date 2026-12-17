@@ -5,7 +5,7 @@ App Title (21/30):
 SAT Prep: Score Quest
 
 Short Description (60/80):
-Score Quest map: SAT math drills, vocab cards & timed module
+Score Quest map: Reading, Writing, Math drills & timed module
 
 Full Description (1,593/4,000):
 SAT practice test and prep for the digital SAT, with original practice content.
@@ -13,10 +13,10 @@ SAT practice test and prep for the digital SAT, with original practice content.
 Follow the Score Quest campus map from skill station to skill station in a violet-and-yellow student notebook.
 
 <b>Math drills by skill</b>
-202 original SAT-style math questions across algebra (61), advanced math (25), problem solving & data (55) and geometry (61), each with a worked solution.
+565 original SAT-style questions: Reading (100), Writing (100), algebra (100), advanced math (82), problem solving & data (91) and geometry (92), each with a step-by-step solution that also explains why the other choices fail.
 
 <b>Vocabulary deck</b>
-60 high-frequency SAT words with original definitions and context sentences. Flip cards, mark words as known or still learning, and watch your mastery percentage grow.
+120 high-frequency SAT words with original definitions and context sentences. Flip cards, mark words as known or still learning, and watch your mastery percentage grow.
 
 <b>Adaptive practice module</b>
 A two-stage, 18-question timed module: your stage-1 score routes stage 2 to harder or standard questions, like the digital SAT's adaptive design. Finish with a rough score band, clearly labeled as an estimate and not an official College Board prediction.
@@ -36,8 +36,8 @@ Terms of Use (EULA): https://roidnet.com/links/app-terms.html
 Privacy Policy: https://roidnet.com/links/app-privacy.html
 For support and inquiries: info@roidnet.com
 
-What's New (v1.1.0):
-First release: 202 math drills, 60 vocab cards, adaptive module, study plan, English/Spanish/Arabic.
+What's New (v1.2.0):
+First release: 565 questions (Reading, Writing, Math), 120 vocab cards, adaptive module, study plan, English/Spanish/Arabic.
 
 In-App Products (Play Console):
 - Product ID: pro_weekly | Name: Pro Weekly | Base plan ID: weekly-auto (auto-renewing)

@@ -8,7 +8,7 @@ Keyword Field (96/100, commas only):
 digital,practice,test,vocabulary,words,algebra,geometry,flashcards,adaptive,study,plan,quiz,exam
 
 Promotional Text (86/170):
-Follow the Score Quest campus map: 202 math drills, 60 vocab cards and a timed module.
+Follow the Score Quest campus map: 565 questions (Reading, Writing, Math), 120 vocab cards and a timed module.
 
 Description:
 SAT practice test and prep for the digital SAT, with original practice content.
@@ -16,10 +16,10 @@ SAT practice test and prep for the digital SAT, with original practice content.
 Follow the Score Quest campus map from skill station to skill station in a violet-and-yellow student notebook.
 
 MATH DRILLS BY SKILL
-202 original SAT-style questions across algebra, advanced math, problem solving & data, and geometry, each with a worked solution.
+565 original SAT-style questions across Reading (100), Writing (100), algebra (100), advanced math (82), problem solving & data (91) and geometry (92), each with a step-by-step solution.
 
 VOCABULARY DECK
-60 high-frequency SAT words with original definitions and context sentences.
+120 high-frequency SAT words with original definitions and context sentences.
 
 ADAPTIVE PRACTICE MODULE
 A two-stage, 18-question timed module that routes stage 2 by your stage-1 score, like the digital SAT. Ends with a rough score band, labeled as an estimate - not an official College Board prediction.
@@ -43,8 +43,8 @@ Support: info@roidnet.com
 
 Primary Category: Education
 
-What's New (v1.1.0):
-First release: 202 math drills, 60 vocab cards, adaptive module, study plan, English/Spanish/Arabic.
+What's New (v1.2.0):
+Bigger bank: 565 original questions with new Reading and Writing stations, 120 vocab cards, free solutions.
 
 App Store Connect Products (one subscription group, auto-renewable + non-consumable lifetime):
 - Product ID: pro_weekly | Name: Pro Weekly | (auto-renewing)

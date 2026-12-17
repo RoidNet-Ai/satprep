@@ -221,7 +221,7 @@
   "@oneTime": {},
   "noAdsPro": "Estudio tranquilo con Pro",
   "@noAdsPro": {},
-  "allOpenPro": "Las 202 preguntas y 60 tarjetas abiertas",
+  "allOpenPro": "Las 565 preguntas y 120 tarjetas abiertas",
   "@allOpenPro": {},
   "freeSolutions": "Todas las soluciones son gratis, siempre",
   "@freeSolutions": {},
@@ -232,5 +232,7 @@
   "modulePoolNote": "Plan gratis: las preguntas vienen de tus estaciones abiertas.",
   "@modulePoolNote": {},
   "closeOffer": "No, gracias",
-  "@closeOffer": {}
+  "@closeOffer": {},
+  "skillReading": "Lectura",
+  "skillWriting": "Escritura"
 }

@@ -13,7 +13,7 @@ Prepárate para el SAT digital con contenido de práctica original.
 Sigue el mapa de Misión Puntaje de estación en estación en un cuaderno violeta y amarillo.
 
 <b>Ejercicios de matemáticas</b>
-202 preguntas originales estilo SAT en álgebra (61), análisis de datos (55) y geometría (61), cada una con solución paso a paso.
+565 preguntas originales estilo SAT: lectura (100), escritura (100), álgebra (100), mate avanzada (82), análisis de datos (91) y geometría (92), cada una con solución paso a paso.
 
 <b>Mazo de vocabulario</b>
 60 palabras frecuentes del SAT con definiciones y oraciones de contexto originales. Voltea tarjetas y marca tu dominio.
@@ -36,8 +36,8 @@ Términos de uso (EULA): https://roidnet.com/links/app-terms.html
 Política de privacidad: https://roidnet.com/links/app-privacy.html
 Soporte: info@roidnet.com
 
-What's New (v1.1.0):
-Primera versión: 202 ejercicios, 60 tarjetas, módulo adaptativo, plan de estudio.
+What's New (v1.2.0):
+Banco más grande: 565 preguntas originales con nuevas estaciones de lectura y escritura, 120 tarjetas.
 
 In-App Products (Play Console):
 - Product ID: pro_weekly | Name: Pro Weekly | Base plan ID: weekly-auto (auto-renewing)

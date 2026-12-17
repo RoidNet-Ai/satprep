@@ -19,21 +19,21 @@ skill stations in a violet-and-yellow student-notebook style with
 sticker cards; the icon is an original graduation cap and pencil on
 notebook paper, and the store screenshots show this map, the worked
 solutions and the vocabulary cards. The content is specific to this
-app: 202 original SAT-style math questions with worked solutions, 60
-original vocabulary cards, and a timed two-stage practice module with
+app: 565 original SAT-style questions (Reading 100, Writing 100,
+Math 365) with step-by-step solutions, 120 original vocabulary cards, and a timed two-stage practice module with
 an estimated score band. No official test questions are used.
 
 Access: no account or login. On first launch: 3 onboarding pages,
 then one paywall (close it to see the student-discount offer, close
 that to reach the home map). Free tier: 35% of every section is open
-(21/61 algebra, 8/25 advanced, 19/55 data, 21/61 geometry, 21/60 word
-cards), every worked solution is free, and a rewarded video opens 10
+(35/100 reading, 35/100 writing, 35/100 algebra, 28/82 advanced,
+31/91 data, 32/92 geometry, 42/120 word cards), every worked solution is free, and a rewarded video opens 10
 more items in a section. Locked items show a lock and lead to the
 paywall.
 
 Paid content: Pro (weekly/monthly/yearly subscriptions or lifetime,
 plus discount yearly/lifetime on the one-time offer after closing the
-first paywall) opens all 202 questions and 60 word cards and removes
+first paywall) opens all 565 questions and 120 word cards and removes
 ads. Purchases and restore are in the paywall; subscription management
 stays with Apple/Google.
 

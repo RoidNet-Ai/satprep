@@ -193,6 +193,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get skillGeometry => 'الهندسة';
 
   @override
+  String get skillReading => 'القراءة';
+
+  @override
+  String get skillWriting => 'الكتابة';
+
+  @override
   String get solution => 'الحل المفصل';
 
   @override
@@ -357,7 +363,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get noAdsPro => 'دراسة هادئة مع برو';
 
   @override
-  String get allOpenPro => 'كل الأسئلة 202 وبطاقات الكلمات 60 مفتوحة';
+  String get allOpenPro => 'كل الأسئلة 565 وبطاقات الكلمات 120 مفتوحة';
 
   @override
   String get freeSolutions => 'كل الحلول مجانية دائمًا';

@@ -454,6 +454,18 @@ abstract class AppLocalizations {
   /// **'Geometry'**
   String get skillGeometry;
 
+  /// No description provided for @skillReading.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading'**
+  String get skillReading;
+
+  /// No description provided for @skillWriting.
+  ///
+  /// In en, this message translates to:
+  /// **'Writing'**
+  String get skillWriting;
+
   /// No description provided for @solution.
   ///
   /// In en, this message translates to:

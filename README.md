@@ -15,16 +15,18 @@ navigation.
 
 ## Content (all original)
 
-- 202 math questions with worked solutions: algebra 61, advanced
-  math 25, problem solving & data 55, geometry 61.
-- 60 vocabulary cards with original definitions and sentences.
+- 565 questions with step-by-step solutions: Reading 100, Writing
+  100, algebra 100, advanced math 82, problem solving & data 91,
+  geometry 92. Balanced like the digital SAT (54 Reading/Writing vs
+  44 Math per test) instead of the old math-only bank.
+- 120 vocabulary cards with original definitions and sentences.
 - Timed two-stage module (18 questions) with an estimated score band.
 - Study plan by test date. English / Spanish / Arabic (RTL).
 
 ## Monetization (owner rules)
 
 - Free: 35% of every section, capped at 100 open per section
-  (21+8+19+21 questions, 21/60 word cards). Every solution is free.
+  (35+35+35+28+31+32 questions, 42/120 word cards). Every solution is free.
 - Rewarded video opens +10 in a section, entry visible before the
   free quota runs out.
 - Five ad formats wired (banner above the slim bottom bar, collapsing

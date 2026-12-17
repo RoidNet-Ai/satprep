@@ -196,6 +196,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get skillGeometry => 'Geometry';
 
   @override
+  String get skillReading => 'Reading';
+
+  @override
+  String get skillWriting => 'Writing';
+
+  @override
   String get solution => 'Worked solution';
 
   @override
@@ -360,7 +366,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noAdsPro => 'Quiet study with Pro';
 
   @override
-  String get allOpenPro => 'All 202 questions and 60 word cards open';
+  String get allOpenPro => 'All 565 questions and 120 word cards open';
 
   @override
   String get freeSolutions => 'Every solution is free, always';
