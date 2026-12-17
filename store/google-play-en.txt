@@ -1,14 +1,16 @@
 === GOOGLE PLAY — EN (copy-paste ready) ===
-Keywords used: digital,math,vocabulary,words,algebra,geometry,flashcards,adaptive,study,plan,quiz,exam
+Keywords used: digital,practice,test,vocabulary,words,algebra,geometry,flashcards,adaptive,study,plan,quiz,exam
 
-App Title (24/30):
-SAT Practice Test & Prep
+App Title (21/30):
+SAT Prep: Score Quest
 
-Short Description (59/80):
-SAT prep: math drills, SAT vocabulary cards & practice test
+Short Description (60/80):
+Score Quest map: SAT math drills, vocab cards & timed module
 
-Full Description (1122/4,000):
+Full Description (1,593/4,000):
 SAT practice test and prep for the digital SAT, with original practice content.
+
+Follow the Score Quest campus map from skill station to skill station in a violet-and-yellow student notebook.
 
 <b>Math drills by skill</b>
 202 original SAT-style math questions across algebra (61), advanced math (25), problem solving & data (55) and geometry (61), each with a worked solution.
@@ -28,7 +30,11 @@ Full interface in English, Spanish and Arabic.
 <b>Premium</b>
 Support development with an optional subscription: weekly, monthly, yearly or lifetime.
 
-Not affiliated with the College Board. SAT is a registered trademark of the College Board.
+Independent app. Not affiliated with, endorsed by, or sponsored by the College Board. SAT is a trademark of the College Board. All questions, solutions, definitions and sentences in this app are original. No College Board logo or official test questions are used.
+
+Terms of Use (EULA): https://roidnet.com/links/app-terms.html
+Privacy Policy: https://roidnet.com/links/app-privacy.html
+For support and inquiries: info@roidnet.com
 
 What's New (v1.1.0):
 First release: 202 math drills, 60 vocab cards, adaptive module, study plan, English/Spanish/Arabic.
