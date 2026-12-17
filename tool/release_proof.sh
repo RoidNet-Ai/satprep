@@ -78,10 +78,15 @@ adb shell input swipe 540 800 540 1800 400; sleep 2
 tap_text "Start" || true
 sleep 3
 shot 06_question
-# First sticker option below the question card (fixed spot; a text
-# search for "A" matches the question header first).
-adb shell input tap 540 650
-sleep 3
+# Tap an option sticker: Reading passages are longer than math stems,
+# so options sit lower. Try spots down the list, scrolling between
+# tries, and stop as soon as the worked solution appears.
+for y in 900 1150 1400 1650 1900; do
+  adb shell input tap 540 $y; sleep 2
+  dump_ui
+  if grep -qi "Worked solution" "$OUT/ui.xml"; then break; fi
+  adb shell input swipe 540 1700 540 900 350; sleep 2
+done
 shot 07_solution
 see_text "Worked solution"
 adb shell input keyevent KEYCODE_BACK; sleep 3
