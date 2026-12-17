@@ -85,6 +85,10 @@ sleep 5
 shot 10_resumed
 echo "--- AdsInit/Billing log lines ---"
 adb logcat -d 2>/dev/null | grep -E 'AdsInit|Billing' | tail -20 || true
+echo "--- FATAL context ---"
+adb logcat -d 2>/dev/null | grep -A 30 'FATAL EXCEPTION' | head -60 || true
+echo "--- flutter log lines ---"
+adb logcat -d 2>/dev/null | grep -iE 'flutter|satprep' | tail -40 || true
 if adb logcat -d 2>/dev/null | grep -E 'FATAL EXCEPTION|ANR in com.roidnet.satprep' >/dev/null; then
   echo "::error::FATAL or ANR in logcat"; FAIL=1
 else
