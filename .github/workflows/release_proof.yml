@@ -107,4 +107,4 @@ jobs:
           VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}')
           SEND_PATH="satprep-v${VERSION}.apk"
           cp build/app/outputs/flutter-apk/app-release.apk "$SEND_PATH"
-          python .github/scripts/send_to_telegram.py "$SEND_PATH" "🚀 satprep v${VERSION} — هوية جديدة: خريطة Score Quest بنفسجي/أصفر، محطات ملصقات دفتر، أيقونة قبعة تخرج وقلم، مجاني 35% لكل قسم، حلول مجانية، نافذة شراء + خصم. جرّب كبسة السؤال."
+          python .github/scripts/send_to_telegram.py "$SEND_PATH" "🚀 satprep v${VERSION} — بنك أكبر: 565 سؤالًا أصليًا (قراءة 100 + كتابة 100 جديدتين + رياضيات 365) و120 بطاقة مفردات، حلول خطوة بخطوة مجانية، مجاني 35% لكل قسم (196 سؤالًا)، نافذة شراء + خصم. جرّب محطتي القراءة والكتابة وكبسة السؤال."

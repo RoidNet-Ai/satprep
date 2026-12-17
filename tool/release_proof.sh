@@ -67,7 +67,9 @@ see_text "student discount"
 adb shell input tap 80 170; sleep 4
 shot 04_quest_map
 see_text "Score Quest"
-see_text "free of"
+see_text "Reading"
+see_text "Writing"
+see_text "35 free of 100"
 see_text "locked"
 adb shell input swipe 540 1800 540 800 400; sleep 2
 shot 05_stations
