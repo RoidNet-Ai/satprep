@@ -59,8 +59,10 @@ void main() {
     await tester.pumpWidget(_app(const HomePage()));
     await tester.pump(const Duration(milliseconds: 300));
     expect(find.text('Score Quest'), findsOneWidget);
-    expect(find.textContaining('21 free of 61'), findsWidgets);
-    expect(find.textContaining('40 locked'), findsWidgets);
+    expect(find.text('Reading'), findsOneWidget);
+    expect(find.text('Writing'), findsOneWidget);
+    expect(find.textContaining('35 free of 100'), findsWidgets);
+    expect(find.textContaining('65 locked'), findsWidgets);
     // Rewarded entry visible before free exhaustion.
     expect(find.textContaining('Watch a video, open +10'), findsWidgets);
   });

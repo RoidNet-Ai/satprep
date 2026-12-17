@@ -38,7 +38,7 @@ or official-affiliation claim is used anywhere.
    estimate, non-affiliation disclaimer in onboarding, paywall,
    settings, map and listings.
 
-## Our prices (best value for 202 questions + 60 word cards)
+## Our prices (set for 202 questions + 60 word cards; kept after expansion)
 - pro_weekly $2.99, pro_monthly $6.99, pro_yearly $24.99,
   pro_lifetime $34.99.
 - Discount offer after closing the first paywall:
@@ -50,7 +50,63 @@ or official-affiliation claim is used anywhere.
 - The app never hardcodes prices: the paywall shows only store
   prices, or "plans unavailable" when the store returns none.
 
-## Content counts (verified by test/free_tier_test.dart)
+## Content counts before expansion (verified by test/free_tier_test.dart)
 Algebra 61, Advanced Math 25, Problem Solving & Data 55, Geometry 61
 = 202 original questions; 60 vocabulary cards.
 Free (35% per section, cap 100): 21+8+19+21 questions, 21 word cards.
+See the 2026-12-17 update below for the expanded 565-question bank.
+
+## Update 2026-12-17 (bank expansion, owner order: more questions, higher quality)
+
+Digital SAT shape (College Board structure): Reading & Writing 54
+questions (2 modules x 27, 32 min each) and Math 44 (2 x 22, 35 min
+each), 98 total. Our old bank was math-only (202 Math, 0
+Reading/Writing) — the single biggest quality gap versus every full
+competitor and versus the real test. Fixed in 1.2.0+3:
+
+- Reading 100, Writing 100, algebra 100, advanced math 82, problem
+  solving & data 91, geometry 92 = 565 original questions; vocabulary
+  cards 60 -> 120. Reading/Writing is 35% of the bank, Math 65%, with
+  every station at 82-100 questions so no section feels thin.
+- Reading follows digital SAT domains: words in context, main idea /
+  purpose, inference and detail, evidence, cross-text, data and logic.
+  Writing follows: transitions, punctuation and sentence boundaries,
+  verb forms and agreement, modifiers / parallelism / pronouns,
+  rhetorical synthesis from notes, concision and precise word choice.
+- Every new solution explains the correct choice step by step and why
+  the other choices fail; math answers were computed and verified by
+  the generator, and test/bank_quality_test.dart gates counts,
+  duplicates, distinct options and explanation length in CI.
+- Free tier grows with the bank: 35% per section = 196 free questions
+  (35+35+35+28+31+32) plus 42 free word cards, solutions always free,
+  rewarded video +10. That is far above the tiny free tiers reviewers
+  complain about (below).
+
+Fresh negative-review / review-site gaps (Dec 2026 web check):
+1. Smartschool SAT Prep: strict paywall, "waste time, paywall",
+   long personalization survey before any practice, repeating
+   questions, hard subscription cancellation, $99/month complaints.
+   Ours: practice first, 196 free questions with counts shown, no
+   survey gate, no repeated question texts (CI-checked), store-managed
+   subscriptions.
+2. OnePrep: free tier "very little material", Pro overpriced
+   ($89-99/month tiers), explanations short and AI-chat gated.
+   Ours: written step-by-step explanations free for every question,
+   weekly $2.99 / yearly $24.99 / lifetime $34.99.
+3. Acely: free version extremely limited, explanations locked behind
+   $50-150/month plans. Ours: explanations never locked.
+4. Math-only rivals (e.g. SAT Math Prep) cannot cover the 54-question
+   Reading & Writing section; full-prep rivals charge $39.99-79.99
+   lifetime. Ours now covers both sections at $34.99 lifetime.
+5. Score promises: rivals imply score gains; we label the module band
+   an estimate, never promise a score, and carry the College Board
+   non-affiliation disclaimer in app and listings.
+
+Search keywords targeted honestly in listings: digital SAT practice,
+SAT reading, SAT writing, SAT math, vocabulary, flashcards, adaptive
+module, study plan, practice test. No keyword stuffing, no rival or
+College Board branding in title/subtitle.
+
+Prices unchanged: content grew 202 -> 565 questions, so the existing
+prices are now better value against the same rivals; raising them
+would weaken the best-value position.

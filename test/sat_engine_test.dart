@@ -5,8 +5,8 @@ import 'package:satprep/features/quiz/domain/sat_engine.dart';
 
 void main() {
   group('bank', () {
-    test('has 202 well formed math questions', () {
-      expect(satBank.length, 202);
+    test('has 565 well formed questions', () {
+      expect(satBank.length, 565);
       for (final q in satBank) {
         expect(q.options.length, 4, reason: q.id);
         expect(q.answerIndex, inInclusiveRange(0, 3), reason: q.id);
@@ -16,8 +16,8 @@ void main() {
       expect(satBank.map((q) => q.id).toSet().length, satBank.length);
     });
 
-    test('has 60 vocab words with contexts', () {
-      expect(satWords.length, 60);
+    test('has 120 vocab words with contexts', () {
+      expect(satWords.length, 120);
       for (final w in satWords) {
         expect(w.definition.trim().isNotEmpty, isTrue, reason: w.word);
         expect(w.sentence.trim().isNotEmpty, isTrue, reason: w.word);
@@ -26,10 +26,12 @@ void main() {
     });
 
     test('skill counts', () {
-      expect(satBySkill(SatSkill.algebra).length, greaterThanOrEqualTo(50));
-      expect(satBySkill(SatSkill.data).length, greaterThanOrEqualTo(50));
-      expect(satBySkill(SatSkill.geometry).length, greaterThanOrEqualTo(50));
-      expect(satBySkill(SatSkill.advanced).length, greaterThanOrEqualTo(10));
+      expect(satBySkill(SatSkill.reading).length, 100);
+      expect(satBySkill(SatSkill.writing).length, 100);
+      expect(satBySkill(SatSkill.algebra).length, 100);
+      expect(satBySkill(SatSkill.advanced).length, 82);
+      expect(satBySkill(SatSkill.data).length, 91);
+      expect(satBySkill(SatSkill.geometry).length, 92);
     });
   });
 

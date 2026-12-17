@@ -5,7 +5,7 @@ import '../../features/quiz/data/sat_model.dart';
 
 /// Free-tier rule (owner rule): 35% of every section is free, capped at
 /// 100 open items per section, whichever limit comes first. Sections are
-/// the four math skills plus the vocabulary deck. The free set is the
+/// Reading, Writing, the four math skills, and the vocabulary deck. The free set is the
 /// first items of the section in bank order, so it is deterministic.
 /// A rewarded ad unlocks 10 more in that section, stackable up to the
 /// section size. Pro unlocks everything. Explanations are always free.
@@ -18,6 +18,8 @@ class FreeTier {
 
   /// Section keys in quest-map order.
   static const List<String> sections = [
+    'reading',
+    'writing',
     'algebra',
     'advanced',
     'data',
@@ -26,6 +28,8 @@ class FreeTier {
   ];
 
   static SatSkill? skillOf(String section) => switch (section) {
+        'reading' => SatSkill.reading,
+        'writing' => SatSkill.writing,
         'algebra' => SatSkill.algebra,
         'advanced' => SatSkill.advanced,
         'data' => SatSkill.data,
@@ -52,7 +56,7 @@ class FreeTier {
   static int lockedCount(String section, int rewardedExtra, bool pro) =>
       totalOf(section) - openCount(section, rewardedExtra, pro);
 
-  /// Open questions of a math section, in bank order.
+  /// Open questions of a section, in bank order.
   static List<SatQuestion> openQuestions(
       String section, Map<String, int> rewarded, bool pro) {
     final skill = skillOf(section);
@@ -61,7 +65,7 @@ class FreeTier {
     return all.take(openCount(section, rewarded[section] ?? 0, pro)).toList();
   }
 
-  /// Every open question across math sections (module pool).
+  /// Every open question across sections (module pool).
   static List<SatQuestion> openPool(Map<String, int> rewarded, bool pro) => [
         for (final s in sections)
           if (skillOf(s) != null) ...openQuestions(s, rewarded, pro),

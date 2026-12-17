@@ -18,8 +18,9 @@ Apple Guideline 4.3 (spam). Metadata and docs only; no code change.
   plus feature graphic 1024x500 per locale): Score Quest campus map,
   worked solution, vocabulary card, all in the violet/yellow notebook
   style. Latin digits throughout.
-- Content is specific to this app: 202 original SAT-style math
-  questions with worked solutions, 60 original vocabulary cards, a
+- Content is specific to this app: 565 original SAT-style
+  questions (Reading/Writing/Math) with worked solutions, 120
+  original vocabulary cards, a
   timed two-stage module and a study-date plan.
 
 ## Trademark and originality disclaimer

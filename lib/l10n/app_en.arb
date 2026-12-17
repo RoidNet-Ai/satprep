@@ -221,7 +221,7 @@
   "@oneTime": {},
   "noAdsPro": "Quiet study with Pro",
   "@noAdsPro": {},
-  "allOpenPro": "All 202 questions and 60 word cards open",
+  "allOpenPro": "All 565 questions and 120 word cards open",
   "@allOpenPro": {},
   "freeSolutions": "Every solution is free, always",
   "@freeSolutions": {},
@@ -232,5 +232,7 @@
   "modulePoolNote": "Free plan: questions come from your open stations.",
   "@modulePoolNote": {},
   "closeOffer": "No thanks",
-  "@closeOffer": {}
+  "@closeOffer": {},
+  "skillReading": "Reading",
+  "skillWriting": "Writing"
 }

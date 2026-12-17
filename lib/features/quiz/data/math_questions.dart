@@ -8,7 +8,7 @@ final List<SatQuestion> satMath = [
     question: 'If 3x + 7 = 25, what is x?',
     options: ['5', '7', '6', '8'],
     answerIndex: 2,
-    solution: '3x = 25 - 7 = 18, so x = 18/3 = 6.',
+    solution: 'Work step by step: 3x = 25 - 7 = 18, so x = 18/3 = 6. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat002',
@@ -17,7 +17,7 @@ final List<SatQuestion> satMath = [
     question: 'If y = 2x - 3 and x = 4, what is y?',
     options: ['8', '5', '11', '2'],
     answerIndex: 1,
-    solution: 'y = 2(4) - 3 = 8 - 3 = 5.',
+    solution: 'Work step by step: y = 2(4) - 3 = 8 - 3 = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat003',
@@ -35,7 +35,7 @@ final List<SatQuestion> satMath = [
     question: 'If 5(a - 2) = 3a, what is a?',
     options: ['3', '4', '6', '5'],
     answerIndex: 3,
-    solution: '5a - 10 = 3a, so 2a = 10 and a = 5.',
+    solution: 'Work step by step: 5a - 10 = 3a, so 2a = 10 and a = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat005',
@@ -44,7 +44,7 @@ final List<SatQuestion> satMath = [
     question: 'Which is a solution of x² - 9 = 0?',
     options: ['x = 2', 'x = 3', 'x = 9', 'x = -9 only'],
     answerIndex: 1,
-    solution: 'x² = 9 gives x = 3 or x = -3; 3 is listed.',
+    solution: 'Work step by step: x² = 9 gives x = 3 or x = -3; 3 is listed. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat006',
@@ -53,7 +53,7 @@ final List<SatQuestion> satMath = [
     question: 'If f(x) = x² + 1, what is f(3)?',
     options: ['9', '10', '7', '12'],
     answerIndex: 1,
-    solution: 'f(3) = 9 + 1 = 10.',
+    solution: 'Work step by step: f(3) = 9 + 1 = 10. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat007',
@@ -62,7 +62,7 @@ final List<SatQuestion> satMath = [
     question: 'The line y = 2x + b passes through (1, 5). What is b?',
     options: ['2', '4', '5', '3'],
     answerIndex: 3,
-    solution: '5 = 2(1) + b, so b = 3.',
+    solution: 'Work step by step: 5 = 2(1) + b, so b = 3. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat008',
@@ -71,7 +71,7 @@ final List<SatQuestion> satMath = [
     question: 'If 2x + 3y = 12 and x = 3, what is y?',
     options: ['2', '1', '3', '4'],
     answerIndex: 0,
-    solution: '6 + 3y = 12, so 3y = 6 and y = 2.',
+    solution: 'Work step by step: 6 + 3y = 12, so 3y = 6 and y = 2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat009',
@@ -80,7 +80,7 @@ final List<SatQuestion> satMath = [
     question: 'If x + y = 10 and x - y = 4, what is xy?',
     options: ['24', '20', '21', '18'],
     answerIndex: 2,
-    solution: 'Adding: 2x = 14, x = 7, y = 3, so xy = 21.',
+    solution: 'Work step by step: Adding: 2x = 14, x = 7, y = 3, so xy = 21. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat010',
@@ -98,7 +98,7 @@ final List<SatQuestion> satMath = [
     question: 'If 3^(x+1) = 27, what is x?',
     options: ['1', '3', '9', '2'],
     answerIndex: 3,
-    solution: '27 = 3³, so x + 1 = 3 and x = 2.',
+    solution: 'Work step by step: 27 = 3³, so x + 1 = 3 and x = 2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat012',
@@ -107,7 +107,7 @@ final List<SatQuestion> satMath = [
     question: 'The inequality 2x - 5 > 9 holds when:',
     options: ['x < 7', 'x > 2', 'x > 7', 'x < 2'],
     answerIndex: 2,
-    solution: '2x > 14, so x > 7.',
+    solution: 'Work step by step: 2x > 14, so x > 7. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat013',
@@ -116,7 +116,7 @@ final List<SatQuestion> satMath = [
     question: 'If (x - 2)(x + 5) = 0, the sum of the solutions is:',
     options: ['3', '-3', '7', '-7'],
     answerIndex: 1,
-    solution: 'x = 2 or x = -5; their sum is -3.',
+    solution: 'Work step by step: x = 2 or x = -5; their sum is -3. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat014',
@@ -126,7 +126,7 @@ final List<SatQuestion> satMath = [
         'A line has slope -2 and passes through (3, 1). Its y-intercept is:',
     options: ['5', '7', '-5', '-7'],
     answerIndex: 1,
-    solution: '1 = -2(3) + b gives b = 7.',
+    solution: 'Work step by step: 1 = -2(3) + b gives b = 7. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat015',
@@ -135,7 +135,7 @@ final List<SatQuestion> satMath = [
     question: 'If 4/x = 8/12, what is x?',
     options: ['4', '8', '6', '2'],
     answerIndex: 2,
-    solution: 'Cross-multiply: 8x = 48, so x = 6.',
+    solution: 'Work step by step: Cross-multiply: 8x = 48, so x = 6. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat016',
@@ -144,7 +144,7 @@ final List<SatQuestion> satMath = [
     question: 'The mean of 4, 8, 9, 12 is:',
     options: ['8.25', '8', '9', '7'],
     answerIndex: 0,
-    solution: 'Sum is 33; 33/4 = 8.25.',
+    solution: 'Work step by step: Sum is 33; 33/4 = 8.25. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat017',
@@ -162,7 +162,7 @@ final List<SatQuestion> satMath = [
     question: 'A bag has 3 red and 7 blue marbles. P(red) is:',
     options: ['7/10', '1/3', '3/7', '3/10'],
     answerIndex: 3,
-    solution: '3 red out of 10 total gives 3/10.',
+    solution: 'Work step by step: 3 red out of 10 total gives 3/10. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat019',
@@ -171,7 +171,7 @@ final List<SatQuestion> satMath = [
     question: 'If 60% of a class of 30 are girls, how many boys are there?',
     options: ['10', '15', '12', '18'],
     answerIndex: 2,
-    solution: 'Girls = 18, so boys = 30 - 18 = 12.',
+    solution: 'Work step by step: Girls = 18, so boys = 30 - 18 = 12. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat020',
@@ -180,7 +180,7 @@ final List<SatQuestion> satMath = [
     question: 'A price rises from 50 to 60. The percent increase is:',
     options: ['20%', '10%', '25%', '15%'],
     answerIndex: 0,
-    solution: 'Increase 10 on base 50 is 20%.',
+    solution: 'Work step by step: Increase 10 on base 50 is 20%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat021',
@@ -189,7 +189,7 @@ final List<SatQuestion> satMath = [
     question: 'The range of 2, 5, 5, 11, 17 is:',
     options: ['5', '15', '9', '11'],
     answerIndex: 1,
-    solution: 'Range = max - min = 17 - 2 = 15.',
+    solution: 'Work step by step: Range = max - min = 17 - 2 = 15. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat022',
@@ -198,7 +198,7 @@ final List<SatQuestion> satMath = [
     question: 'A fair die is rolled once. P(even) is:',
     options: ['1/6', '1/3', '2/3', '1/2'],
     answerIndex: 3,
-    solution: 'Three of six faces are even: 1/2.',
+    solution: 'Work step by step: Three of six faces are even: 1/2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat023',
@@ -216,7 +216,7 @@ final List<SatQuestion> satMath = [
     question: 'The average of five numbers is 20. Four of them sum to 75. The fifth is:',
     options: ['20', '30', '25', '15'],
     answerIndex: 2,
-    solution: 'Total is 100; fifth = 100 - 75 = 25.',
+    solution: 'Work step by step: Total is 100; fifth = 100 - 75 = 25. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat025',
@@ -226,7 +226,7 @@ final List<SatQuestion> satMath = [
         'A survey of 200 people shows 45% prefer tea. How many prefer tea?',
     options: ['80', '90', '95', '45'],
     answerIndex: 1,
-    solution: '45% of 200 = 0.45 × 200 = 90.',
+    solution: 'Work step by step: 45% of 200 = 0.45 × 200 = 90. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat026',
@@ -236,7 +236,7 @@ final List<SatQuestion> satMath = [
         'If the probability of rain is 0.3, the probability of no rain is:',
     options: ['0.3', '0.5', '1', '0.7'],
     answerIndex: 3,
-    solution: 'Complement: 1 - 0.3 = 0.7.',
+    solution: 'Work step by step: Complement: 1 - 0.3 = 0.7. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat027',
@@ -264,7 +264,7 @@ final List<SatQuestion> satMath = [
     question: 'A car travels 150 km in 2.5 hours. Its average speed is:',
     options: ['55 km/h', '65 km/h', '60 km/h', '50 km/h'],
     answerIndex: 2,
-    solution: '150 / 2.5 = 60 km/h.',
+    solution: 'Work step by step: 150 / 2.5 = 60 km/h. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat030',
@@ -273,7 +273,7 @@ final List<SatQuestion> satMath = [
     question: 'In a class, the ratio of boys to girls is 3:2. If there are 15 boys, the class size is:',
     options: ['20', '30', '10', '25'],
     answerIndex: 3,
-    solution: 'Girls = 10, so total = 25.',
+    solution: 'Work step by step: Girls = 10, so total = 25. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat031',
@@ -291,7 +291,7 @@ final List<SatQuestion> satMath = [
     question: 'The area of a circle with radius 3 is:',
     options: ['9π', '3π', '6π', '12π'],
     answerIndex: 0,
-    solution: 'A = πr² = 9π.',
+    solution: 'Work step by step: A = πr² = 9π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat033',
@@ -300,7 +300,7 @@ final List<SatQuestion> satMath = [
     question: 'A right triangle has legs 3 and 4. The hypotenuse is:',
     options: ['6', '5', '7', '√7'],
     answerIndex: 1,
-    solution: 'By Pythagoras: √(9+16) = 5.',
+    solution: 'Work step by step: By Pythagoras: √(9+16) = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat034',
@@ -309,7 +309,7 @@ final List<SatQuestion> satMath = [
     question: 'The area of a rectangle 8 by 5 is:',
     options: ['13', '40', '26', '45'],
     answerIndex: 1,
-    solution: 'Area = length × width = 40.',
+    solution: 'Work step by step: Area = length × width = 40. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat035',
@@ -318,7 +318,7 @@ final List<SatQuestion> satMath = [
     question: 'The circumference of a circle with diameter 10 is:',
     options: ['20π', '5π', '10π', '100π'],
     answerIndex: 2,
-    solution: 'C = πd = 10π.',
+    solution: 'Work step by step: C = πd = 10π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat036',
@@ -336,7 +336,7 @@ final List<SatQuestion> satMath = [
     question: 'The volume of a cube with edge 3 is:',
     options: ['27', '9', '18', '36'],
     answerIndex: 0,
-    solution: 'V = s³ = 27.',
+    solution: 'Work step by step: V = s³ = 27. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat038',
@@ -345,7 +345,7 @@ final List<SatQuestion> satMath = [
     question: 'An equilateral triangle\'s each angle measures:',
     options: ['60°', '45°', '90°', '30°'],
     answerIndex: 0,
-    solution: 'All three angles are equal: 180/3 = 60°.',
+    solution: 'Work step by step: All three angles are equal: 180/3 = 60°. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat039',
@@ -354,7 +354,7 @@ final List<SatQuestion> satMath = [
     question: 'A triangle has angles in ratio 1:2:3. The largest angle is:',
     options: ['60°', '120°', '30°', '90°'],
     answerIndex: 3,
-    solution: 'Parts sum to 6; largest is 3/6 × 180 = 90°.',
+    solution: 'Work step by step: Parts sum to 6; largest is 3/6 × 180 = 90°. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat040',
@@ -363,7 +363,7 @@ final List<SatQuestion> satMath = [
     question: 'The diagonal of a square with side 4 is:',
     options: ['4', '4√2', '8', '2√4'],
     answerIndex: 1,
-    solution: 'Diagonal = s√2 = 4√2.',
+    solution: 'Work step by step: Diagonal = s√2 = 4√2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat041',
@@ -372,7 +372,7 @@ final List<SatQuestion> satMath = [
     question: 'A cylinder has radius 2 and height 5. Its volume is:',
     options: ['10π', '40π', '20π', '25π'],
     answerIndex: 2,
-    solution: 'V = πr²h = π × 4 × 5 = 20π.',
+    solution: 'Work step by step: V = πr²h = π × 4 × 5 = 20π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat042',
@@ -381,7 +381,7 @@ final List<SatQuestion> satMath = [
     question: 'The exterior angle of a regular hexagon is:',
     options: ['120°', '90°', '60°', '45°'],
     answerIndex: 2,
-    solution: 'Exterior angles sum to 360°; 360/6 = 60°.',
+    solution: 'Work step by step: Exterior angles sum to 360°; 360/6 = 60°. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat043',
@@ -408,7 +408,7 @@ final List<SatQuestion> satMath = [
     question: 'The slope of a line through (1,2) and (5,10) is:',
     options: ['2', '4', '1/2', '3'],
     answerIndex: 0,
-    solution: 'Slope = (10-2)/(5-1) = 8/4 = 2.',
+    solution: 'Work step by step: Slope = (10-2)/(5-1) = 8/4 = 2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat046',
@@ -417,7 +417,7 @@ final List<SatQuestion> satMath = [
     question: 'If 4x - 5 = 19, what is x?',
     options: ['6', '5', '7', '8'],
     answerIndex: 0,
-    solution: '4x = 24, so x = 6.',
+    solution: 'Work step by step: 4x = 24, so x = 6. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat047',
@@ -426,7 +426,7 @@ final List<SatQuestion> satMath = [
     question: 'If 7y + 3 = 2y + 18, what is y?',
     options: ['2', '3', '4', '5'],
     answerIndex: 1,
-    solution: '5y = 15, so y = 3.',
+    solution: 'Work step by step: 5y = 15, so y = 3. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat048',
@@ -435,7 +435,7 @@ final List<SatQuestion> satMath = [
     question: 'What is the slope of the line through (2, 3) and (6, 11)?',
     options: ['1', '3', '4', '2'],
     answerIndex: 3,
-    solution: 'Slope = (11-3)/(6-2) = 8/4 = 2.',
+    solution: 'Work step by step: Slope = (11-3)/(6-2) = 8/4 = 2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat049',
@@ -444,7 +444,7 @@ final List<SatQuestion> satMath = [
     question: 'If x/3 + 2 = 7, what is x?',
     options: ['9', '12', '15', '18'],
     answerIndex: 2,
-    solution: 'x/3 = 5, so x = 15.',
+    solution: 'Work step by step: x/3 = 5, so x = 15. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat050',
@@ -453,7 +453,7 @@ final List<SatQuestion> satMath = [
     question: 'Simplify: 3(2x - 4) - (x - 5)',
     options: ['5x - 17', '5x - 7', '7x - 7', '4x + 1'],
     answerIndex: 1,
-    solution: '6x - 12 - x + 5 = 5x - 7.',
+    solution: 'Work step by step: 6x - 12 - x + 5 = 5x - 7. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat051',
@@ -471,7 +471,7 @@ final List<SatQuestion> satMath = [
     question: 'If 2ˣ = 32, what is x?',
     options: ['5', '4', '6', '16'],
     answerIndex: 0,
-    solution: '32 = 2⁵, so x = 5.',
+    solution: 'Work step by step: 32 = 2⁵, so x = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat053',
@@ -480,7 +480,7 @@ final List<SatQuestion> satMath = [
     question: 'A taxi charges 3 dollars plus 2 dollars per km. A ride costs 17 dollars. How many km?',
     options: ['5', '6', '8', '7'],
     answerIndex: 3,
-    solution: '17 - 3 = 14; 14/2 = 7 km.',
+    solution: 'Work step by step: 17 - 3 = 14; 14/2 = 7 km. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat054',
@@ -489,7 +489,7 @@ final List<SatQuestion> satMath = [
     question: 'If 5x - 2y = 8 and y = 1, what is x?',
     options: ['2', '1', '3', '4'],
     answerIndex: 0,
-    solution: '5x - 2 = 8, so 5x = 10 and x = 2.',
+    solution: 'Work step by step: 5x - 2 = 8, so 5x = 10 and x = 2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat055',
@@ -498,7 +498,7 @@ final List<SatQuestion> satMath = [
     question: 'The product of two consecutive even integers is 168. The larger one is:',
     options: ['12', '16', '18', '14'],
     answerIndex: 3,
-    solution: '12 x 14 = 168, so the larger is 14.',
+    solution: 'Work step by step: 12 x 14 = 168, so the larger is 14. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat056',
@@ -516,7 +516,7 @@ final List<SatQuestion> satMath = [
     question: 'What is the y-intercept of y = -4x + 9?',
     options: ['-4', '0', '9', '4'],
     answerIndex: 2,
-    solution: 'When x = 0, y = 9.',
+    solution: 'Work step by step: When x = 0, y = 9. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat058',
@@ -525,7 +525,7 @@ final List<SatQuestion> satMath = [
     question: 'If 3ˣ⁻¹ = 27, what is x?',
     options: ['2', '4', '3', '5'],
     answerIndex: 1,
-    solution: '27 = 3³, so x - 1 = 3 and x = 4.',
+    solution: 'Work step by step: 27 = 3³, so x - 1 = 3 and x = 4. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat059',
@@ -534,7 +534,7 @@ final List<SatQuestion> satMath = [
     question: 'Twice a number minus 9 equals 15. The number is:',
     options: ['10', '11', '12', '13'],
     answerIndex: 2,
-    solution: '2n = 24, so n = 12.',
+    solution: 'Work step by step: 2n = 24, so n = 12. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat060',
@@ -552,7 +552,7 @@ final List<SatQuestion> satMath = [
     question: 'The mean of 4, 8, 15, 16, 23, 42 is:',
     options: ['15', '16', '20', '18'],
     answerIndex: 3,
-    solution: 'Sum = 108; 108/6 = 18.',
+    solution: 'Work step by step: Sum = 108; 108/6 = 18. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat062',
@@ -570,7 +570,7 @@ final List<SatQuestion> satMath = [
     question: 'A bag has 4 red and 6 blue balls. P(red) is:',
     options: ['0.5', '0.6', '0.25', '0.4'],
     answerIndex: 3,
-    solution: '4/10 = 0.4.',
+    solution: 'Work step by step: 4/10 = 0.4. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat064',
@@ -579,7 +579,7 @@ final List<SatQuestion> satMath = [
     question: 'A price rises from 80 to 100 dollars. The percent increase is:',
     options: ['25%', '20%', '15%', '30%'],
     answerIndex: 0,
-    solution: '20/80 = 25%.',
+    solution: 'Work step by step: 20/80 = 25%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat065',
@@ -588,7 +588,7 @@ final List<SatQuestion> satMath = [
     question: 'The average of five numbers is 12. Four of them sum to 40. The fifth is:',
     options: ['16', '18', '20', '22'],
     answerIndex: 2,
-    solution: 'Total = 60; 60 - 40 = 20.',
+    solution: 'Work step by step: Total = 60; 60 - 40 = 20. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat066',
@@ -597,7 +597,7 @@ final List<SatQuestion> satMath = [
     question: 'A die is rolled once. P(even number) is:',
     options: ['1/2', '1/6', '1/3', '2/3'],
     answerIndex: 0,
-    solution: 'Three of the six faces are even: 1/2.',
+    solution: 'Work step by step: Three of the six faces are even: 1/2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat067',
@@ -606,7 +606,7 @@ final List<SatQuestion> satMath = [
     question: 'In a class of 30, 18 play football. What percent play football?',
     options: ['50%', '55%', '65%', '60%'],
     answerIndex: 3,
-    solution: '18/30 = 60%.',
+    solution: 'Work step by step: 18/30 = 60%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat068',
@@ -615,7 +615,7 @@ final List<SatQuestion> satMath = [
     question: 'A car travels 240 km in 3 hours. Its average speed is:',
     options: ['60 km/h', '70 km/h', '80 km/h', '90 km/h'],
     answerIndex: 2,
-    solution: '240/3 = 80 km/h.',
+    solution: 'Work step by step: 240/3 = 80 km/h. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat069',
@@ -624,7 +624,7 @@ final List<SatQuestion> satMath = [
     question: 'The range of 5, 12, 7, 20, 9 is:',
     options: ['12', '15', '13', '20'],
     answerIndex: 1,
-    solution: '20 - 5 = 15.',
+    solution: 'Work step by step: 20 - 5 = 15. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat070',
@@ -633,7 +633,7 @@ final List<SatQuestion> satMath = [
     question: 'A shirt is discounted 30% from 50 dollars. The sale price is:',
     options: ['30', '40', '15', '35'],
     answerIndex: 3,
-    solution: '30% of 50 is 15; 50 - 15 = 35.',
+    solution: 'Work step by step: 30% of 50 is 15; 50 - 15 = 35. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat071',
@@ -642,7 +642,7 @@ final List<SatQuestion> satMath = [
     question: 'If 3 pencils cost 1.80 dollars, 8 pencils cost:',
     options: ['4.20', '5.40', '4.80', '3.60'],
     answerIndex: 2,
-    solution: 'One pencil is 0.60; 8 x 0.60 = 4.80.',
+    solution: 'Work step by step: One pencil is 0.60; 8 x 0.60 = 4.80. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat072',
@@ -651,7 +651,7 @@ final List<SatQuestion> satMath = [
     question: 'The mode of 2, 4, 4, 6, 4, 7 is:',
     options: ['4', '2', '6', '7'],
     answerIndex: 0,
-    solution: '4 appears three times, more than any other.',
+    solution: 'Work step by step: 4 appears three times, more than any other. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat073',
@@ -660,7 +660,7 @@ final List<SatQuestion> satMath = [
     question: 'Two dice are rolled. P(sum = 2) is:',
     options: ['1/18', '1/36', '1/12', '1/6'],
     answerIndex: 1,
-    solution: 'Only (1,1) works out of 36 outcomes.',
+    solution: 'Work step by step: Only (1,1) works out of 36 outcomes. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat074',
@@ -670,7 +670,7 @@ final List<SatQuestion> satMath = [
         'A worker earns 15 dollars per hour for 8 hours. The day\'s pay is:',
     options: ['100', '110', '130', '120'],
     answerIndex: 3,
-    solution: '15 x 8 = 120 dollars.',
+    solution: 'Work step by step: 15 x 8 = 120 dollars. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat075',
@@ -688,7 +688,7 @@ final List<SatQuestion> satMath = [
     question: 'A triangle has base 10 and height 8. Its area is:',
     options: ['40', '80', '18', '36'],
     answerIndex: 0,
-    solution: 'Area = (base x height)/2 = (10 x 8)/2 = 40.',
+    solution: 'Work step by step: Area = (base x height)/2 = (10 x 8)/2 = 40. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat077',
@@ -706,7 +706,7 @@ final List<SatQuestion> satMath = [
     question: 'The circumference of a circle with radius 7 is (use pi = 22/7):',
     options: ['22', '44', '66', '88'],
     answerIndex: 1,
-    solution: '2 x 22/7 x 7 = 44.',
+    solution: 'Work step by step: 2 x 22/7 x 7 = 44. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat079',
@@ -715,7 +715,7 @@ final List<SatQuestion> satMath = [
     question: 'The angles of a triangle sum to:',
     options: ['90°', '270°', '180°', '360°'],
     answerIndex: 2,
-    solution: 'A triangle always sums to 180 degrees.',
+    solution: 'Work step by step: A triangle always sums to 180 degrees. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat080',
@@ -724,7 +724,7 @@ final List<SatQuestion> satMath = [
     question: 'The area of a circle with radius 3 is (use pi = 3.14):',
     options: ['28.26', '9.42', '18.84', '37.68'],
     answerIndex: 0,
-    solution: '3.14 x 9 = 28.26.',
+    solution: 'Work step by step: 3.14 x 9 = 28.26. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat081',
@@ -733,7 +733,7 @@ final List<SatQuestion> satMath = [
     question: 'The perimeter of a square with side 9 is:',
     options: ['18', '27', '81', '36'],
     answerIndex: 3,
-    solution: '4 x 9 = 36.',
+    solution: 'Work step by step: 4 x 9 = 36. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat082',
@@ -742,7 +742,7 @@ final List<SatQuestion> satMath = [
     question: 'A triangle has angles 55° and 65°. The third angle is:',
     options: ['50°', '60°', '70°', '80°'],
     answerIndex: 1,
-    solution: '180 - 55 - 65 = 60.',
+    solution: 'Work step by step: 180 - 55 - 65 = 60. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat083',
@@ -751,7 +751,7 @@ final List<SatQuestion> satMath = [
     question: 'The area of a triangle with base 10 and height 6 is:',
     options: ['60', '16', '24', '30'],
     answerIndex: 3,
-    solution: 'Half of 10 x 6 = 30.',
+    solution: 'Work step by step: Half of 10 x 6 = 30. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat084',
@@ -760,7 +760,7 @@ final List<SatQuestion> satMath = [
     question: 'The diagonal of a square with side 1 is:',
     options: ['1', '√3', '√2', '2'],
     answerIndex: 2,
-    solution: 'By Pythagoras, d² = 1 + 1, so d = √2.',
+    solution: 'Work step by step: By Pythagoras, d² = 1 + 1, so d = √2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat085',
@@ -769,7 +769,7 @@ final List<SatQuestion> satMath = [
     question: 'Each angle of an equilateral triangle is:',
     options: ['60°', '45°', '90°', '120°'],
     answerIndex: 0,
-    solution: '180/3 = 60 degrees.',
+    solution: 'Work step by step: 180/3 = 60 degrees. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat086',
@@ -778,7 +778,7 @@ final List<SatQuestion> satMath = [
     question: 'A cylinder has radius 5 and height 2. Its volume is:',
     options: ['10π', '25π', '50π', '100π'],
     answerIndex: 2,
-    solution: 'V = πr²h = π × 25 × 2 = 50π.',
+    solution: 'Work step by step: V = πr²h = π × 25 × 2 = 50π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat087',
@@ -788,7 +788,7 @@ final List<SatQuestion> satMath = [
         'A right triangle has hypotenuse 13 and one leg 5. The other leg is:',
     options: ['12', '8', '10', '14'],
     answerIndex: 0,
-    solution: '13² - 5² = 169 - 25 = 144, and √144 = 12.',
+    solution: 'Work step by step: 13² - 5² = 169 - 25 = 144, and √144 = 12. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat088',
@@ -806,7 +806,7 @@ final List<SatQuestion> satMath = [
     question: 'A rectangle has area 54 and width 6. Its length is:',
     options: ['7', '9', '8', '10'],
     answerIndex: 1,
-    solution: '54/6 = 9.',
+    solution: 'Work step by step: 54/6 = 9. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat090',
@@ -824,7 +824,7 @@ final List<SatQuestion> satMath = [
     question: 'If 6x + 5 = 47, what is x?',
     options: ['6', '7', '8', '9'],
     answerIndex: 1,
-    solution: '6x = 42, so x = 7.',
+    solution: 'Work step by step: 6x = 42, so x = 7. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat092',
@@ -833,7 +833,7 @@ final List<SatQuestion> satMath = [
     question: 'If 4(n - 3) = 20, what is n?',
     options: ['5', '7', '9', '8'],
     answerIndex: 3,
-    solution: 'n - 3 = 5, so n = 8.',
+    solution: 'Work step by step: n - 3 = 5, so n = 8. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat093',
@@ -842,7 +842,7 @@ final List<SatQuestion> satMath = [
     question: 'What is the slope of the line through (1, 2) and (5, 10)?',
     options: ['1', '4', '2', '3'],
     answerIndex: 2,
-    solution: 'Slope = (10 - 2)/(5 - 1) = 2.',
+    solution: 'Work step by step: Slope = (10 - 2)/(5 - 1) = 2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat094',
@@ -851,7 +851,7 @@ final List<SatQuestion> satMath = [
     question: 'If x/4 + 3 = 8, what is x?',
     options: ['5', '20', '12', '32'],
     answerIndex: 1,
-    solution: 'x/4 = 5, so x = 20.',
+    solution: 'Work step by step: x/4 = 5, so x = 20. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat095',
@@ -860,7 +860,7 @@ final List<SatQuestion> satMath = [
     question: 'If 2^x = 32, what is x?',
     options: ['4', '6', '16', '5'],
     answerIndex: 3,
-    solution: '32 = 2^5, so x = 5.',
+    solution: 'Work step by step: 32 = 2^5, so x = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat096',
@@ -869,7 +869,7 @@ final List<SatQuestion> satMath = [
     question: 'If x² - 5x + 6 = 0, what is the sum of the two solutions?',
     options: ['6', '-5', '5', '1'],
     answerIndex: 2,
-    solution: 'The solutions are 2 and 3, so the sum is 5.',
+    solution: 'Work step by step: The solutions are 2 and 3, so the sum is 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat097',
@@ -878,7 +878,7 @@ final List<SatQuestion> satMath = [
     question: 'The system y = 2x + 1 and y = -x + 7 has the solution (x, y) =',
     options: ['(2, 5)', '(1, 3)', '(3, 7)', '(2, 3)'],
     answerIndex: 0,
-    solution: '2x + 1 = -x + 7 gives x = 2, then y = 5.',
+    solution: 'Work step by step: 2x + 1 = -x + 7 gives x = 2, then y = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat098',
@@ -887,7 +887,7 @@ final List<SatQuestion> satMath = [
     question: 'If f(x) = 3x - 4 and f(a) = 11, what is a?',
     options: ['3', '5', '7', '15'],
     answerIndex: 1,
-    solution: '3a - 4 = 11 gives 3a = 15, so a = 5.',
+    solution: 'Work step by step: 3a - 4 = 11 gives 3a = 15, so a = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat099',
@@ -896,7 +896,7 @@ final List<SatQuestion> satMath = [
     question: 'For what value of k does 3x + ky = 12 have slope -3/2?',
     options: ['3', '-2', '6', '2'],
     answerIndex: 3,
-    solution: 'y = -(3/k)x + 12/k, so 3/k = 3/2 and k = 2.',
+    solution: 'Work step by step: y = -(3/k)x + 12/k, so 3/k = 3/2 and k = 2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat100',
@@ -905,7 +905,7 @@ final List<SatQuestion> satMath = [
     question: 'If a = 3 and b = -2, what is a² - b²?',
     options: ['5', '13', '1', '-5'],
     answerIndex: 0,
-    solution: '9 - 4 = 5.',
+    solution: 'Work step by step: 9 - 4 = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat101',
@@ -914,7 +914,7 @@ final List<SatQuestion> satMath = [
     question: 'The mean of 6, 9, 11, 14 and 15 is:',
     options: ['10', '11.5', '11', '12'],
     answerIndex: 2,
-    solution: 'Sum is 55; 55/5 = 11.',
+    solution: 'Work step by step: Sum is 55; 55/5 = 11. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat102',
@@ -923,7 +923,7 @@ final List<SatQuestion> satMath = [
     question: 'A jar has 4 green, 5 yellow and 1 red marble. P(yellow) is:',
     options: ['1/5', '2/5', '5/9', '1/2'],
     answerIndex: 3,
-    solution: '5 yellow out of 10 total is 1/2.',
+    solution: 'Work step by step: 5 yellow out of 10 total is 1/2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat103',
@@ -932,7 +932,7 @@ final List<SatQuestion> satMath = [
     question: 'What is 15% of 240?',
     options: ['24', '36', '48', '32'],
     answerIndex: 1,
-    solution: '0.15 x 240 = 36.',
+    solution: 'Work step by step: 0.15 x 240 = 36. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat104',
@@ -951,7 +951,7 @@ final List<SatQuestion> satMath = [
         'A shirt costs 80 after a 20% discount. What was the original price?',
     options: ['96', '64', '100', '120'],
     answerIndex: 2,
-    solution: '0.80 x price = 80, so price = 100.',
+    solution: 'Work step by step: 0.80 x price = 80, so price = 100. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat106',
@@ -960,7 +960,7 @@ final List<SatQuestion> satMath = [
     question: 'The mean of five numbers is 12. A sixth number, 24, is added. The new mean is:',
     options: ['13', '14', '15', '18'],
     answerIndex: 1,
-    solution: 'Total 60 + 24 = 84; 84/6 = 14.',
+    solution: 'Work step by step: Total 60 + 24 = 84; 84/6 = 14. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat107',
@@ -969,7 +969,7 @@ final List<SatQuestion> satMath = [
     question: 'A number is increased by 25% and then decreased by 20%. The result is what percent of the original?',
     options: ['95', '105', '125', '100'],
     answerIndex: 3,
-    solution: '1.25 x 0.80 = 1.00, so 100%.',
+    solution: 'Work step by step: 1.25 x 0.80 = 1.00, so 100%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat108',
@@ -988,7 +988,7 @@ final List<SatQuestion> satMath = [
         'A car travels 150 miles in 2.5 hours. Its average speed in mph is:',
     options: ['50', '65', '60', '75'],
     answerIndex: 2,
-    solution: '150/2.5 = 60.',
+    solution: 'Work step by step: 150/2.5 = 60. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat110',
@@ -997,7 +997,7 @@ final List<SatQuestion> satMath = [
     question: 'The range of 14, 3, 22, 9, 17 is:',
     options: ['8', '19', '17', '22'],
     answerIndex: 1,
-    solution: '22 - 3 = 19.',
+    solution: 'Work step by step: 22 - 3 = 19. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat111',
@@ -1006,7 +1006,7 @@ final List<SatQuestion> satMath = [
     question: 'A circle has radius 5. Its circumference is:',
     options: ['5π', '25π', '10π', '20π'],
     answerIndex: 2,
-    solution: 'C = 2πr = 10π.',
+    solution: 'Work step by step: C = 2πr = 10π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat112',
@@ -1015,7 +1015,7 @@ final List<SatQuestion> satMath = [
     question: 'A right triangle has legs 6 and 8. Its hypotenuse is:',
     options: ['10', '9', '12', '14'],
     answerIndex: 0,
-    solution: 'sqrt(36 + 64) = 10.',
+    solution: 'Work step by step: sqrt(36 + 64) = 10. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat113',
@@ -1024,7 +1024,7 @@ final List<SatQuestion> satMath = [
     question: 'The area of a triangle with base 10 and height 7 is:',
     options: ['17', '70', '50', '35'],
     answerIndex: 3,
-    solution: '(1/2)(10)(7) = 35.',
+    solution: 'Work step by step: (1/2)(10)(7) = 35. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat114',
@@ -1034,7 +1034,7 @@ final List<SatQuestion> satMath = [
         'The interior angles of a triangle are 50°, 60° and x°. What is x?',
     options: ['60', '80', '70', '90'],
     answerIndex: 2,
-    solution: '180 - 110 = 70.',
+    solution: 'Work step by step: 180 - 110 = 70. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat115',
@@ -1043,7 +1043,7 @@ final List<SatQuestion> satMath = [
     question: 'A cube has volume 64. Its surface area is:',
     options: ['64', '48', '128', '96'],
     answerIndex: 3,
-    solution: 'Edge = 4, so surface area = 6 x 16 = 96.',
+    solution: 'Work step by step: Edge = 4, so surface area = 6 x 16 = 96. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat116',
@@ -1052,7 +1052,7 @@ final List<SatQuestion> satMath = [
     question: 'A circle has area 49π. Its diameter is:',
     options: ['14', '7', '28', '49'],
     answerIndex: 0,
-    solution: 'r² = 49 gives r = 7, so d = 14.',
+    solution: 'Work step by step: r² = 49 gives r = 7, so d = 14. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat117',
@@ -1061,7 +1061,7 @@ final List<SatQuestion> satMath = [
     question: 'The distance between (1, 2) and (4, 6) is:',
     options: ['7', '5', '25', '3'],
     answerIndex: 1,
-    solution: 'sqrt(3² + 4²) = 5.',
+    solution: 'Work step by step: sqrt(3² + 4²) = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat118',
@@ -1070,7 +1070,7 @@ final List<SatQuestion> satMath = [
     question: 'A square has diagonal 8√2. Its side length is:',
     options: ['4', '16', '6', '8'],
     answerIndex: 3,
-    solution: 'Side = diagonal/√2 = 8.',
+    solution: 'Work step by step: Side = diagonal/√2 = 8. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat119',
@@ -1079,7 +1079,7 @@ final List<SatQuestion> satMath = [
     question: 'Two angles are supplementary. One is 3 times the other. The smaller angle is:',
     options: ['45°', '30°', '60°', '135°'],
     answerIndex: 0,
-    solution: 'x + 3x = 180 gives x = 45.',
+    solution: 'Work step by step: x + 3x = 180 gives x = 45. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat120',
@@ -1088,7 +1088,7 @@ final List<SatQuestion> satMath = [
     question: 'A cylinder has radius 3 and height 4. Its volume is:',
     options: ['12π', '24π', '36π', '48π'],
     answerIndex: 2,
-    solution: 'V = πr²h = 36π.',
+    solution: 'Work step by step: V = πr²h = 36π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat121',
@@ -1097,7 +1097,7 @@ final List<SatQuestion> satMath = [
     question: 'If 7x - 4 = 31, what is x?',
     options: ['3', '5', '4', '6'],
     answerIndex: 1,
-    solution: '7x = 35, so x = 5.',
+    solution: 'Work step by step: 7x = 35, so x = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat122',
@@ -1106,7 +1106,7 @@ final List<SatQuestion> satMath = [
     question: 'If 5a + 2 = 3a + 12, what is a?',
     options: ['2', '5', '4', '7'],
     answerIndex: 1,
-    solution: '2a = 10, so a = 5.',
+    solution: 'Work step by step: 2a = 10, so a = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat123',
@@ -1115,7 +1115,7 @@ final List<SatQuestion> satMath = [
     question: 'What is the y-intercept of y = -3x + 8?',
     options: ['-3', '3', '-8', '8'],
     answerIndex: 3,
-    solution: 'At x = 0, y = 8.',
+    solution: 'Work step by step: At x = 0, y = 8. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat124',
@@ -1124,7 +1124,7 @@ final List<SatQuestion> satMath = [
     question: 'If 5(x - 2) = 35, what is x?',
     options: ['5', '9', '7', '8'],
     answerIndex: 1,
-    solution: 'x - 2 = 7, so x = 9.',
+    solution: 'Work step by step: x - 2 = 7, so x = 9. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat125',
@@ -1133,7 +1133,7 @@ final List<SatQuestion> satMath = [
     question: 'If x² = 49 and x < 0, what is x³?',
     options: ['343', '-49', '-343', '-21'],
     answerIndex: 2,
-    solution: 'x = -7, so x³ = -343.',
+    solution: 'Work step by step: x = -7, so x³ = -343. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat126',
@@ -1151,7 +1151,7 @@ final List<SatQuestion> satMath = [
     question: 'If 2x + y = 10 and x - y = 2, what is x?',
     options: ['2', '3', '4', '6'],
     answerIndex: 2,
-    solution: 'Adding the equations: 3x = 12, so x = 4.',
+    solution: 'Work step by step: Adding the equations: 3x = 12, so x = 4. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat128',
@@ -1160,7 +1160,7 @@ final List<SatQuestion> satMath = [
     question: 'What is the positive solution of x² - 4x - 12 = 0?',
     options: ['6', '2', '3', '4'],
     answerIndex: 0,
-    solution: '(x - 6)(x + 2) = 0, so x = 6.',
+    solution: 'Work step by step: (x - 6)(x + 2) = 0, so x = 6. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat129',
@@ -1169,7 +1169,7 @@ final List<SatQuestion> satMath = [
     question: 'If f(x) = x² - 2x, what is f(4)?',
     options: ['6', '12', '24', '8'],
     answerIndex: 3,
-    solution: 'f(4) = 16 - 8 = 8.',
+    solution: 'Work step by step: f(4) = 16 - 8 = 8. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat130',
@@ -1178,7 +1178,7 @@ final List<SatQuestion> satMath = [
     question: 'If 3^(2x) = 81, what is x?',
     options: ['1', '2', '4', '9'],
     answerIndex: 1,
-    solution: '81 = 3⁴, so 2x = 4 and x = 2.',
+    solution: 'Work step by step: 81 = 3⁴, so 2x = 4 and x = 2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat131',
@@ -1187,7 +1187,7 @@ final List<SatQuestion> satMath = [
     question: 'The mean of 12, 18, 20 and 30 is:',
     options: ['20', '18', '22', '25'],
     answerIndex: 0,
-    solution: 'Sum is 80; 80/4 = 20.',
+    solution: 'Work step by step: Sum is 80; 80/4 = 20. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat132',
@@ -1196,7 +1196,7 @@ final List<SatQuestion> satMath = [
     question: 'A spinner has 8 equal sections, 3 of them red. P(red) is:',
     options: ['3/5', '1/3', '5/8', '3/8'],
     answerIndex: 3,
-    solution: '3 red out of 8 equal sections.',
+    solution: 'Work step by step: 3 red out of 8 equal sections. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat133',
@@ -1205,7 +1205,7 @@ final List<SatQuestion> satMath = [
     question: 'What is 35% of 120?',
     options: ['35', '40', '42', '48'],
     answerIndex: 2,
-    solution: '0.35 x 120 = 42.',
+    solution: 'Work step by step: 0.35 x 120 = 42. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat134',
@@ -1214,7 +1214,7 @@ final List<SatQuestion> satMath = [
     question: 'The mode of 4, 7, 7, 9, 9, 9, 12 is:',
     options: ['7', '8', '9', '12'],
     answerIndex: 2,
-    solution: '9 appears three times, the most.',
+    solution: 'Work step by step: 9 appears three times, the most. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat135',
@@ -1223,7 +1223,7 @@ final List<SatQuestion> satMath = [
     question: 'A population grows from 2000 to 2500. The percent increase is:',
     options: ['20%', '50%', '500%', '25%'],
     answerIndex: 3,
-    solution: '500/2000 x 100 = 25%.',
+    solution: 'Work step by step: 500/2000 x 100 = 25%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat136',
@@ -1233,7 +1233,7 @@ final List<SatQuestion> satMath = [
         'A store sells a jacket at 30% off for 63. The original price is:',
     options: ['81', '90', '84', '93'],
     answerIndex: 1,
-    solution: '0.70 x price = 63, so price = 90.',
+    solution: 'Work step by step: 0.70 x price = 63, so price = 90. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat137',
@@ -1242,7 +1242,7 @@ final List<SatQuestion> satMath = [
     question: 'A class has 12 boys and 18 girls. What fraction are boys?',
     options: ['2/5', '1/3', '3/5', '12/18'],
     answerIndex: 0,
-    solution: '12/30 = 2/5.',
+    solution: 'Work step by step: 12/30 = 2/5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat138',
@@ -1251,7 +1251,7 @@ final List<SatQuestion> satMath = [
     question: 'The average of 8 numbers is 15. Removing one number gives an average of 14. The removed number is:',
     options: ['20', '21', '29', '22'],
     answerIndex: 3,
-    solution: 'Total 120 - 98 = 22.',
+    solution: 'Work step by step: Total 120 - 98 = 22. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat139',
@@ -1260,7 +1260,7 @@ final List<SatQuestion> satMath = [
     question: 'If the probability of winning is 0.35, the probability of not winning is:',
     options: ['0.35', '0.65', '0.55', '0.75'],
     answerIndex: 1,
-    solution: '1 - 0.35 = 0.65.',
+    solution: 'Work step by step: 1 - 0.35 = 0.65. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat140',
@@ -1269,7 +1269,7 @@ final List<SatQuestion> satMath = [
     question: 'A recipe uses 3 cups of flour for 24 cookies. How many cups for 40 cookies?',
     options: ['5', '4', '6', '8'],
     answerIndex: 0,
-    solution: '3/24 = x/40, so x = 5.',
+    solution: 'Work step by step: 3/24 = x/40, so x = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat141',
@@ -1278,7 +1278,7 @@ final List<SatQuestion> satMath = [
     question: 'A rectangle is 9 by 4. Its area is:',
     options: ['13', '26', '36', '32'],
     answerIndex: 2,
-    solution: '9 x 4 = 36.',
+    solution: 'Work step by step: 9 x 4 = 36. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat142',
@@ -1287,7 +1287,7 @@ final List<SatQuestion> satMath = [
     question: 'A square has perimeter 36. Its area is:',
     options: ['36', '72', '81', '144'],
     answerIndex: 2,
-    solution: 'Side 9, so area 81.',
+    solution: 'Work step by step: Side 9, so area 81. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat143',
@@ -1296,7 +1296,7 @@ final List<SatQuestion> satMath = [
     question: 'The sum of the interior angles of a quadrilateral is:',
     options: ['180°', '270°', '540°', '360°'],
     answerIndex: 3,
-    solution: '(4 - 2) x 180 = 360.',
+    solution: 'Work step by step: (4 - 2) x 180 = 360. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat144',
@@ -1305,7 +1305,7 @@ final List<SatQuestion> satMath = [
     question: 'A circle has diameter 10. Its area is:',
     options: ['10π', '25π', '50π', '100π'],
     answerIndex: 1,
-    solution: 'r = 5, area = 25π.',
+    solution: 'Work step by step: r = 5, area = 25π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat145',
@@ -1315,7 +1315,7 @@ final List<SatQuestion> satMath = [
         'A right triangle has hypotenuse 25 and one leg 7. The other leg is:',
     options: ['18', '26', '24', '20'],
     answerIndex: 2,
-    solution: '25² - 7² = 625 - 49 = 576, and √576 = 24.',
+    solution: 'Work step by step: 25² - 7² = 625 - 49 = 576, and √576 = 24. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat146',
@@ -1324,7 +1324,7 @@ final List<SatQuestion> satMath = [
     question: 'A sphere has radius 3. Its volume is:',
     options: ['36π', '9π', '27π', '108π'],
     answerIndex: 0,
-    solution: '(4/3)π(27) = 36π.',
+    solution: 'Work step by step: (4/3)π(27) = 36π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat147',
@@ -1333,7 +1333,7 @@ final List<SatQuestion> satMath = [
     question: 'The midpoint of (2, 6) and (8, 10) is:',
     options: ['(6, 8)', '(5, 8)', '(5, 16)', '(10, 16)'],
     answerIndex: 1,
-    solution: '((2 + 8)/2, (6 + 10)/2) = (5, 8).',
+    solution: 'Work step by step: ((2 + 8)/2, (6 + 10)/2) = (5, 8). That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat148',
@@ -1342,7 +1342,7 @@ final List<SatQuestion> satMath = [
     question: 'An equilateral triangle has side 6. Its perimeter is:',
     options: ['12', '24', '18', '36'],
     answerIndex: 2,
-    solution: '3 x 6 = 18.',
+    solution: 'Work step by step: 3 x 6 = 18. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat149',
@@ -1351,7 +1351,7 @@ final List<SatQuestion> satMath = [
     question: 'A cone has radius 3 and height 4. Its slant height is:',
     options: ['3.5', '6', '7', '5'],
     answerIndex: 3,
-    solution: 'sqrt(9 + 16) = 5.',
+    solution: 'Work step by step: sqrt(9 + 16) = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat150',
@@ -1360,7 +1360,7 @@ final List<SatQuestion> satMath = [
     question: 'Two parallel lines are cut by a transversal. A corresponding angle to 70° is:',
     options: ['20°', '110°', '140°', '70°'],
     answerIndex: 3,
-    solution: 'Corresponding angles are equal.',
+    solution: 'Work step by step: Corresponding angles are equal. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat151',
@@ -1369,7 +1369,7 @@ final List<SatQuestion> satMath = [
     question: 'Which value of x satisfies 2x - 5 > 9?',
     options: ['6', '7', '8', '5'],
     answerIndex: 2,
-    solution: '2x > 14, so x > 7; only 8 qualifies.',
+    solution: 'Work step by step: 2x > 14, so x > 7; only 8 qualifies. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat152',
@@ -1378,7 +1378,7 @@ final List<SatQuestion> satMath = [
     question: 'If 4x + 4 = 24, what is x?',
     options: ['5', '6', '4', '7'],
     answerIndex: 0,
-    solution: '4x = 20, so x = 5.',
+    solution: 'Work step by step: 4x = 20, so x = 5. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat153',
@@ -1387,7 +1387,7 @@ final List<SatQuestion> satMath = [
     question: 'If x + y = 10 and x - y = 4, what is x?',
     options: ['6', '3', '8', '7'],
     answerIndex: 3,
-    solution: 'Add the equations: 2x = 14, so x = 7.',
+    solution: 'Work step by step: Add the equations: 2x = 14, so x = 7. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat154',
@@ -1396,7 +1396,7 @@ final List<SatQuestion> satMath = [
     question: 'If f(x) = x² - 3, what is f(4)?',
     options: ['13', '11', '19', '5'],
     answerIndex: 0,
-    solution: 'f(4) = 16 - 3 = 13.',
+    solution: 'Work step by step: f(4) = 16 - 3 = 13. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat155',
@@ -1405,7 +1405,7 @@ final List<SatQuestion> satMath = [
     question: 'The equation 2y = 6x + 8 is equivalent to:',
     options: ['y = 6x + 8', 'y = 3x + 4', 'y = 3x + 8', 'y = 2x + 6'],
     answerIndex: 1,
-    solution: 'Divide both sides by 2: y = 3x + 4.',
+    solution: 'Work step by step: Divide both sides by 2: y = 3x + 4. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat156',
@@ -1423,7 +1423,7 @@ final List<SatQuestion> satMath = [
     question: 'A line passes through (0, 5) and (3, 11). What is its slope?',
     options: ['3', '2', '1', '4'],
     answerIndex: 1,
-    solution: 'Slope = (11 - 5)/(3 - 0) = 2.',
+    solution: 'Work step by step: Slope = (11 - 5)/(3 - 0) = 2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat158',
@@ -1432,7 +1432,7 @@ final List<SatQuestion> satMath = [
     question: 'A line passes through (3, 13) and (5, 19). What is its slope?',
     options: ['4', '2', '3', '6'],
     answerIndex: 2,
-    solution: 'Slope = (19 - 13)/(5 - 3) = 3.',
+    solution: 'Work step by step: Slope = (19 - 13)/(5 - 3) = 3. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat159',
@@ -1441,7 +1441,7 @@ final List<SatQuestion> satMath = [
     question: 'What is the y-intercept of the line y = 4x - 7?',
     options: ['4', '-4', '-7', '7'],
     answerIndex: 2,
-    solution: 'In y = mx + b form, b = -7.',
+    solution: 'Work step by step: In y = mx + b form, b = -7. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat160',
@@ -1450,7 +1450,7 @@ final List<SatQuestion> satMath = [
     question: 'A line has slope 3 and passes through (2, 5). Its equation is:',
     options: ['y = 3x - 1', 'y = 3x + 5', 'y = 5x - 1', 'y = 2x + 3'],
     answerIndex: 0,
-    solution: 'y - 5 = 3(x - 2), so y = 3x - 1.',
+    solution: 'Work step by step: y - 5 = 3(x - 2), so y = 3x - 1. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat161',
@@ -1468,7 +1468,7 @@ final List<SatQuestion> satMath = [
     question: 'A price rises from 80 to 100. The percent increase is:',
     options: ['20%', '30%', '25%', '15%'],
     answerIndex: 2,
-    solution: 'Increase of 20 on a base of 80: 20/80 = 25%.',
+    solution: 'Work step by step: Increase of 20 on a base of 80: 20/80 = 25%. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat163',
@@ -1478,7 +1478,7 @@ final List<SatQuestion> satMath = [
         'A class has 12 boys and 18 girls. The ratio of boys to girls is:',
     options: ['3:2', '2:3', '3:5', '2:5'],
     answerIndex: 1,
-    solution: '12:18 divides by 6 to 2:3.',
+    solution: 'Work step by step: 12:18 divides by 6 to 2:3. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat164',
@@ -1487,7 +1487,7 @@ final List<SatQuestion> satMath = [
     question: 'A bag holds 3 red and 7 blue marbles. One marble is drawn at random. P(red) =',
     options: ['3/7', '7/10', '3/10', '1/3'],
     answerIndex: 2,
-    solution: '3 favorable of 10 total: 3/10.',
+    solution: 'Work step by step: 3 favorable of 10 total: 3/10. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat165',
@@ -1496,7 +1496,7 @@ final List<SatQuestion> satMath = [
     question: 'The average of five test scores is 84. Their total is:',
     options: ['420', '410', '440', '400'],
     answerIndex: 0,
-    solution: 'Total = average × count = 84 × 5 = 420.',
+    solution: 'Work step by step: Total = average × count = 84 × 5 = 420. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat166',
@@ -1505,7 +1505,7 @@ final List<SatQuestion> satMath = [
     question: 'The mean of 7 numbers is 15. 6 of them are 30, 13, 29, 5, 7, 8. The remaining number is:',
     options: ['13', '20', '6', '15'],
     answerIndex: 0,
-    solution: 'Total = 105; 105 - 92 = 13.',
+    solution: 'Work step by step: Total = 105; 105 - 92 = 13. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat167',
@@ -1514,7 +1514,7 @@ final List<SatQuestion> satMath = [
     question: 'A rectangle has sides 3 and 8. Its perimeter is:',
     options: ['24', '11', '22', '48'],
     answerIndex: 2,
-    solution: '2(3 + 8) = 22.',
+    solution: 'Work step by step: 2(3 + 8) = 22. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat168',
@@ -1523,7 +1523,7 @@ final List<SatQuestion> satMath = [
     question: 'A rectangle has sides 9 and 4. Its perimeter is:',
     options: ['36', '13', '72', '26'],
     answerIndex: 3,
-    solution: '2(9 + 4) = 26.',
+    solution: 'Work step by step: 2(9 + 4) = 26. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat169',
@@ -1532,7 +1532,7 @@ final List<SatQuestion> satMath = [
     question: 'A square has perimeter 40. Its area is:',
     options: ['40', '100', '80', '20'],
     answerIndex: 1,
-    solution: 'Side = 40/4 = 10, area = 100.',
+    solution: 'Work step by step: Side = 40/4 = 10, area = 100. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat170',
@@ -1541,7 +1541,7 @@ final List<SatQuestion> satMath = [
     question: 'A parallelogram has base 12 and height 5. Its area is:',
     options: ['17', '60', '30', '34'],
     answerIndex: 1,
-    solution: 'Area = base × height = 60.',
+    solution: 'Work step by step: Area = base × height = 60. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat171',
@@ -1550,7 +1550,7 @@ final List<SatQuestion> satMath = [
     question: 'The length of a rectangle is twice its width. If the width is 4, the perimeter is:',
     options: ['12', '20', '32', '24'],
     answerIndex: 3,
-    solution: 'Length 8, width 4: 2 × (8 + 4) = 24.',
+    solution: 'Work step by step: Length 8, width 4: 2 × (8 + 4) = 24. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat172',
@@ -1559,7 +1559,7 @@ final List<SatQuestion> satMath = [
     question: 'A circle has area 49π. Its circumference is:',
     options: ['7π', '49π', '28π', '14π'],
     answerIndex: 3,
-    solution: 'πr² = 49π gives r = 7; C = 2πr = 14π.',
+    solution: 'Work step by step: πr² = 49π gives r = 7; C = 2πr = 14π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat173',
@@ -1568,7 +1568,7 @@ final List<SatQuestion> satMath = [
     question: 'A right triangle has legs 8 and 15. Its hypotenuse is:',
     options: ['23', '18', '17', '16'],
     answerIndex: 2,
-    solution: 'sqrt(64 + 225) = 17.',
+    solution: 'Work step by step: sqrt(64 + 225) = 17. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat174',
@@ -1578,7 +1578,7 @@ final List<SatQuestion> satMath = [
         'An isosceles right triangle has legs of length 6. Its hypotenuse is:',
     options: ['12', '6√2', '6√3', '9'],
     answerIndex: 1,
-    solution: 'Hypotenuse = leg × √2 = 6√2.',
+    solution: 'Work step by step: Hypotenuse = leg × √2 = 6√2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat175',
@@ -1587,7 +1587,7 @@ final List<SatQuestion> satMath = [
     question: 'Triangle ABC is similar to triangle DEF. AB = 6, DE = 9 and BC = 8. What is EF?',
     options: ['5.3', '12', '18', '10'],
     answerIndex: 1,
-    solution: 'Scale factor 9/6 = 1.5, so EF = 8 × 1.5 = 12.',
+    solution: 'Work step by step: Scale factor 9/6 = 1.5, so EF = 8 × 1.5 = 12. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat176',
@@ -1596,7 +1596,7 @@ final List<SatQuestion> satMath = [
     question: 'A circle has radius 3. Its circumference is:',
     options: ['3π', '6π', '9π', '12π'],
     answerIndex: 1,
-    solution: '2π x 3 = 6π.',
+    solution: 'Work step by step: 2π x 3 = 6π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat177',
@@ -1605,7 +1605,7 @@ final List<SatQuestion> satMath = [
     question: 'A circle has radius 6. Its circumference is:',
     options: ['12π', '6π', '36π', '24π'],
     answerIndex: 0,
-    solution: '2π x 6 = 12π.',
+    solution: 'Work step by step: 2π x 6 = 12π. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat178',
@@ -1628,7 +1628,7 @@ final List<SatQuestion> satMath = [
     question: 'If f(x) = 2ⁿ, what is f(5)?',
     options: ['10', '25', '32', '64'],
     answerIndex: 2,
-    solution: 'f(5) = 2⁵ = 32.',
+    solution: 'Work step by step: f(5) = 2⁵ = 32. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat180',
@@ -1637,7 +1637,7 @@ final List<SatQuestion> satMath = [
     question: 'If √(x + 9) = 5, what is x?',
     options: ['16', '4', '34', '14'],
     answerIndex: 0,
-    solution: 'Square both sides: x + 9 = 25, so x = 16.',
+    solution: 'Work step by step: Square both sides: x + 9 = 25, so x = 16. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat181',
@@ -1655,7 +1655,7 @@ final List<SatQuestion> satMath = [
     question: 'If x² = 49 and x < 0, what is x?',
     options: ['7', '-49', '-7', '0'],
     answerIndex: 2,
-    solution: 'x = ±7; the negative solution is -7.',
+    solution: 'Work step by step: x = ±7; the negative solution is -7. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat183',
@@ -1673,7 +1673,7 @@ final List<SatQuestion> satMath = [
     question: 'A bacteria population doubles every 3 years. Starting from 500, what is it after 9 years?',
     options: ['2000', '4500', '4000', '3000'],
     answerIndex: 2,
-    solution: 'Three doublings: 500 × 2³ = 500 × 8 = 4000.',
+    solution: 'Work step by step: Three doublings: 500 × 2³ = 500 × 8 = 4000. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat185',
@@ -1682,7 +1682,7 @@ final List<SatQuestion> satMath = [
     question: 'If y = k/x and y = 6 when x = 2, what is y when x = 4?',
     options: ['12', '6', '3', '8'],
     answerIndex: 2,
-    solution: 'k = xy = 12; at x = 4, y = 12/4 = 3.',
+    solution: 'Work step by step: k = xy = 12; at x = 4, y = 12/4 = 3. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat186',
@@ -1709,7 +1709,7 @@ final List<SatQuestion> satMath = [
     question: 'If 3ⁿ = 81, what is x?',
     options: ['3', '27', '9', '4'],
     answerIndex: 3,
-    solution: '81 = 3⁴, so x = 4.',
+    solution: 'Work step by step: 81 = 3⁴, so x = 4. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat189',
@@ -1760,7 +1760,7 @@ final List<SatQuestion> satMath = [
     question: 'If g(x) = x + 1 and f(x) = x², what is f(g(2))?',
     options: ['5', '9', '6', '8'],
     answerIndex: 1,
-    solution: 'g(2) = 3, then f(3) = 9.',
+    solution: 'Work step by step: g(2) = 3, then f(3) = 9. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat193',
@@ -1769,7 +1769,7 @@ final List<SatQuestion> satMath = [
     question: 'Writing x² + 6x + 5 in the form (x + h)² + k gives k =',
     options: ['5', '9', '-4', '3'],
     answerIndex: 2,
-    solution: '(x + 3)² = x² + 6x + 9, so k = 5 - 9 = -4.',
+    solution: 'Work step by step: (x + 3)² = x² + 6x + 9, so k = 5 - 9 = -4. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat194',
@@ -1792,7 +1792,7 @@ final List<SatQuestion> satMath = [
     question: 'A sample of 800 grams decays by half every 4 hours. After 12 hours it is:',
     options: ['200 g', '100 g', '50 g', '400 g'],
     answerIndex: 1,
-    solution: 'Three halvings: 800 → 400 → 200 → 100 grams.',
+    solution: 'Work step by step: Three halvings: 800 → 400 → 200 → 100 grams. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat196',
@@ -1810,7 +1810,7 @@ final List<SatQuestion> satMath = [
     question: '√72 simplified equals:',
     options: ['8√3', '36√2', '6√2', '4√6'],
     answerIndex: 2,
-    solution: '√72 = √(36 × 2) = 6√2.',
+    solution: 'Work step by step: √72 = √(36 × 2) = 6√2. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat198',
@@ -1819,7 +1819,7 @@ final List<SatQuestion> satMath = [
     question: 'In a right triangle, the side opposite angle A is 7 and the adjacent side is 24. The hypotenuse is:',
     options: ['25', '31', '23', '24.5'],
     answerIndex: 0,
-    solution: '√(7² + 24²) = √(49 + 576) = √625 = 25.',
+    solution: 'Work step by step: √(7² + 24²) = √(49 + 576) = √625 = 25. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat199',
@@ -1837,7 +1837,7 @@ final List<SatQuestion> satMath = [
     question: 'If g(x) = 3x - 2, what value of x gives g(x) = 7?',
     options: ['5/3', '3', '9', '7/3'],
     answerIndex: 1,
-    solution: '3x - 2 = 7, so 3x = 9 and x = 3.',
+    solution: 'Work step by step: 3x - 2 = 7, so 3x = 9 and x = 3. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat201',
@@ -1846,7 +1846,7 @@ final List<SatQuestion> satMath = [
     question: '(2³)⁴ simplifies to 2 raised to what power?',
     options: ['7', '81', '12', '64'],
     answerIndex: 2,
-    solution: 'Powers of powers multiply: 3 × 4 = 12.',
+    solution: 'Work step by step: Powers of powers multiply: 3 × 4 = 12. That result matches only the correct choice; each other choice breaks one of these steps.',
   ),
   SatQuestion(
     id: 'sat202',

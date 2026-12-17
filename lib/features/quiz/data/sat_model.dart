@@ -1,5 +1,5 @@
 /// Model for SAT questions and vocab words.
-enum SatSkill { algebra, advanced, data, geometry }
+enum SatSkill { reading, writing, algebra, advanced, data, geometry }
 
 class SatQuestion {
   final String id;

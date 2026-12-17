@@ -221,7 +221,7 @@
   "@oneTime": {},
   "noAdsPro": "دراسة هادئة مع برو",
   "@noAdsPro": {},
-  "allOpenPro": "كل الأسئلة 202 وبطاقات الكلمات 60 مفتوحة",
+  "allOpenPro": "كل الأسئلة 565 وبطاقات الكلمات 120 مفتوحة",
   "@allOpenPro": {},
   "freeSolutions": "كل الحلول مجانية دائمًا",
   "@freeSolutions": {},
@@ -232,5 +232,7 @@
   "modulePoolNote": "الخطة المجانية: الأسئلة من محطاتك المفتوحة.",
   "@modulePoolNote": {},
   "closeOffer": "لا، شكرًا",
-  "@closeOffer": {}
+  "@closeOffer": {},
+  "skillReading": "القراءة",
+  "skillWriting": "الكتابة"
 }

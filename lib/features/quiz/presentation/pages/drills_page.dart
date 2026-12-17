@@ -47,6 +47,8 @@ class _DrillsPageState extends ConsumerState<DrillsPage> {
 
   String _skillLabel(AppLocalizations l10n, String section) =>
       switch (section) {
+        'reading' => l10n.skillReading,
+        'writing' => l10n.skillWriting,
         'algebra' => l10n.skillAlgebra,
         'advanced' => l10n.skillAdvanced,
         'data' => l10n.skillData,
@@ -55,6 +57,8 @@ class _DrillsPageState extends ConsumerState<DrillsPage> {
       };
 
   IconData _icon(String section) => switch (section) {
+        'reading' => Icons.menu_book,
+        'writing' => Icons.edit_note,
         'algebra' => Icons.functions,
         'advanced' => Icons.superscript,
         'data' => Icons.bar_chart,
@@ -104,7 +108,7 @@ class _DrillsPageState extends ConsumerState<DrillsPage> {
       );
     }
 
-    final mathSections = FreeTier.sections.where((s) => s != 'vocab').toList();
+    final mathSections = FreeTier.sections.where((s) => s != 'vocab').toList(); // Reading, Writing, then Math stations
 
     return NotebookBackground(
       child: SafeArea(

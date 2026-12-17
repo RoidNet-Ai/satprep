@@ -198,6 +198,12 @@ class AppLocalizationsEs extends AppLocalizations {
   String get skillGeometry => 'Geometría';
 
   @override
+  String get skillReading => 'Lectura';
+
+  @override
+  String get skillWriting => 'Escritura';
+
+  @override
   String get solution => 'Solución paso a paso';
 
   @override
@@ -363,7 +369,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get noAdsPro => 'Estudio tranquilo con Pro';
 
   @override
-  String get allOpenPro => 'Las 202 preguntas y 60 tarjetas abiertas';
+  String get allOpenPro => 'Las 565 preguntas y 120 tarjetas abiertas';
 
   @override
   String get freeSolutions => 'Todas las soluciones son gratis, siempre';
