@@ -1,0 +1,986 @@
+[
+  {
+    "path": "store/art/current/phone/en/01_map.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "565 original questions"
+  },
+  {
+    "path": "store/art/current/phone/en/02_stations.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Reading & Writing stations"
+  },
+  {
+    "path": "store/art/current/phone/en/03_reading.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Read for meaning"
+  },
+  {
+    "path": "store/art/current/phone/en/04_writing.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Find the right wording"
+  },
+  {
+    "path": "store/art/current/phone/en/05_solution.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "See the worked solution"
+  },
+  {
+    "path": "store/art/current/phone/en/06_vocab.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "120 vocabulary cards"
+  },
+  {
+    "path": "store/art/current/phone/en/07_module.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Adaptive mini-module"
+  },
+  {
+    "path": "store/art/current/phone/en/08_plan.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Plan your study weeks"
+  },
+  {
+    "path": "store/art/current/phone/en/09_review.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Revisit your mistakes"
+  },
+  {
+    "path": "store/art/current/phone/en/10_timed.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Practise against the clock"
+  },
+  {
+    "path": "store/art/current/small/en/01_map.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "565 original questions"
+  },
+  {
+    "path": "store/art/current/small/en/02_stations.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Reading & Writing stations"
+  },
+  {
+    "path": "store/art/current/small/en/03_reading.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Read for meaning"
+  },
+  {
+    "path": "store/art/current/small/en/04_writing.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Find the right wording"
+  },
+  {
+    "path": "store/art/current/small/en/05_solution.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "See the worked solution"
+  },
+  {
+    "path": "store/art/current/small/en/06_vocab.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "120 vocabulary cards"
+  },
+  {
+    "path": "store/art/current/small/en/07_module.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Adaptive mini-module"
+  },
+  {
+    "path": "store/art/current/small/en/08_plan.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Plan your study weeks"
+  },
+  {
+    "path": "store/art/current/small/en/09_review.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Revisit your mistakes"
+  },
+  {
+    "path": "store/art/current/small/en/10_timed.png",
+    "locale": "en",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Practise against the clock"
+  },
+  {
+    "path": "store/art/current/tablet/en/01_map.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "565 original questions"
+  },
+  {
+    "path": "store/art/current/tablet/en/02_stations.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Reading & Writing stations"
+  },
+  {
+    "path": "store/art/current/tablet/en/03_reading.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Read for meaning"
+  },
+  {
+    "path": "store/art/current/tablet/en/04_writing.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Find the right wording"
+  },
+  {
+    "path": "store/art/current/tablet/en/05_solution.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "See the worked solution"
+  },
+  {
+    "path": "store/art/current/tablet/en/06_vocab.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "120 vocabulary cards"
+  },
+  {
+    "path": "store/art/current/tablet/en/07_module.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Adaptive mini-module"
+  },
+  {
+    "path": "store/art/current/tablet/en/08_plan.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Plan your study weeks"
+  },
+  {
+    "path": "store/art/current/tablet/en/09_review.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Revisit your mistakes"
+  },
+  {
+    "path": "store/art/current/tablet/en/10_timed.png",
+    "locale": "en",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Practise against the clock"
+  },
+  {
+    "path": "store/art/current/play/en/01_map.png",
+    "locale": "en",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "565 original questions"
+  },
+  {
+    "path": "store/art/current/play/en/02_stations.png",
+    "locale": "en",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Reading & Writing stations"
+  },
+  {
+    "path": "store/art/current/play/en/03_reading.png",
+    "locale": "en",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Read for meaning"
+  },
+  {
+    "path": "store/art/current/play/en/04_writing.png",
+    "locale": "en",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Find the right wording"
+  },
+  {
+    "path": "store/art/current/play/en/05_solution.png",
+    "locale": "en",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "See the worked solution"
+  },
+  {
+    "path": "store/art/current/play/en/06_vocab.png",
+    "locale": "en",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "120 vocabulary cards"
+  },
+  {
+    "path": "store/art/current/play/en/07_module.png",
+    "locale": "en",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Adaptive mini-module"
+  },
+  {
+    "path": "store/art/current/play/en/08_plan.png",
+    "locale": "en",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Plan your study weeks"
+  },
+  {
+    "path": "store/art/current/play/en/feature.png",
+    "locale": "en",
+    "format": "feature",
+    "width": 1024,
+    "height": 500,
+    "alt": "565 original questions. Reading, writing, math and 120 word cards"
+  },
+  {
+    "path": "store/art/current/promotional/en/header.png",
+    "locale": "en",
+    "format": "header",
+    "width": 3840,
+    "height": 1646,
+    "alt": "565 original questions. Reading, writing, math and 120 word cards"
+  },
+  {
+    "path": "store/art/current/promotional/en/search.png",
+    "locale": "en",
+    "format": "search",
+    "width": 3840,
+    "height": 2560,
+    "alt": "565 original questions. Reading, writing, math and 120 word cards"
+  },
+  {
+    "path": "store/art/current/phone/es/01_map.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "565 preguntas originales"
+  },
+  {
+    "path": "store/art/current/phone/es/02_stations.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Estaciones de lectura y escritura"
+  },
+  {
+    "path": "store/art/current/phone/es/03_reading.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Comprende lo que lees"
+  },
+  {
+    "path": "store/art/current/phone/es/04_writing.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Elige la redacción adecuada"
+  },
+  {
+    "path": "store/art/current/phone/es/05_solution.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Mira la solución paso a paso"
+  },
+  {
+    "path": "store/art/current/phone/es/06_vocab.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "120 tarjetas de vocabulario"
+  },
+  {
+    "path": "store/art/current/phone/es/07_module.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Minimódulo adaptativo"
+  },
+  {
+    "path": "store/art/current/phone/es/08_plan.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Organiza tu estudio"
+  },
+  {
+    "path": "store/art/current/phone/es/09_review.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Repasa tus errores"
+  },
+  {
+    "path": "store/art/current/phone/es/10_timed.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Practica con cronómetro"
+  },
+  {
+    "path": "store/art/current/small/es/01_map.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "565 preguntas originales"
+  },
+  {
+    "path": "store/art/current/small/es/02_stations.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Estaciones de lectura y escritura"
+  },
+  {
+    "path": "store/art/current/small/es/03_reading.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Comprende lo que lees"
+  },
+  {
+    "path": "store/art/current/small/es/04_writing.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Elige la redacción adecuada"
+  },
+  {
+    "path": "store/art/current/small/es/05_solution.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Mira la solución paso a paso"
+  },
+  {
+    "path": "store/art/current/small/es/06_vocab.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "120 tarjetas de vocabulario"
+  },
+  {
+    "path": "store/art/current/small/es/07_module.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Minimódulo adaptativo"
+  },
+  {
+    "path": "store/art/current/small/es/08_plan.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Organiza tu estudio"
+  },
+  {
+    "path": "store/art/current/small/es/09_review.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Repasa tus errores"
+  },
+  {
+    "path": "store/art/current/small/es/10_timed.png",
+    "locale": "es",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "Practica con cronómetro"
+  },
+  {
+    "path": "store/art/current/tablet/es/01_map.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "565 preguntas originales"
+  },
+  {
+    "path": "store/art/current/tablet/es/02_stations.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Estaciones de lectura y escritura"
+  },
+  {
+    "path": "store/art/current/tablet/es/03_reading.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Comprende lo que lees"
+  },
+  {
+    "path": "store/art/current/tablet/es/04_writing.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Elige la redacción adecuada"
+  },
+  {
+    "path": "store/art/current/tablet/es/05_solution.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Mira la solución paso a paso"
+  },
+  {
+    "path": "store/art/current/tablet/es/06_vocab.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "120 tarjetas de vocabulario"
+  },
+  {
+    "path": "store/art/current/tablet/es/07_module.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Minimódulo adaptativo"
+  },
+  {
+    "path": "store/art/current/tablet/es/08_plan.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Organiza tu estudio"
+  },
+  {
+    "path": "store/art/current/tablet/es/09_review.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Repasa tus errores"
+  },
+  {
+    "path": "store/art/current/tablet/es/10_timed.png",
+    "locale": "es",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "Practica con cronómetro"
+  },
+  {
+    "path": "store/art/current/play/es/01_map.png",
+    "locale": "es",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "565 preguntas originales"
+  },
+  {
+    "path": "store/art/current/play/es/02_stations.png",
+    "locale": "es",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Estaciones de lectura y escritura"
+  },
+  {
+    "path": "store/art/current/play/es/03_reading.png",
+    "locale": "es",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Comprende lo que lees"
+  },
+  {
+    "path": "store/art/current/play/es/04_writing.png",
+    "locale": "es",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Elige la redacción adecuada"
+  },
+  {
+    "path": "store/art/current/play/es/05_solution.png",
+    "locale": "es",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Mira la solución paso a paso"
+  },
+  {
+    "path": "store/art/current/play/es/06_vocab.png",
+    "locale": "es",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "120 tarjetas de vocabulario"
+  },
+  {
+    "path": "store/art/current/play/es/07_module.png",
+    "locale": "es",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Minimódulo adaptativo"
+  },
+  {
+    "path": "store/art/current/play/es/08_plan.png",
+    "locale": "es",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Organiza tu estudio"
+  },
+  {
+    "path": "store/art/current/play/es/feature.png",
+    "locale": "es",
+    "format": "feature",
+    "width": 1024,
+    "height": 500,
+    "alt": "565 preguntas originales. Lectura, escritura, matemáticas y 120 tarjetas"
+  },
+  {
+    "path": "store/art/current/promotional/es/header.png",
+    "locale": "es",
+    "format": "header",
+    "width": 3840,
+    "height": 1646,
+    "alt": "565 preguntas originales. Lectura, escritura, matemáticas y 120 tarjetas"
+  },
+  {
+    "path": "store/art/current/promotional/es/search.png",
+    "locale": "es",
+    "format": "search",
+    "width": 3840,
+    "height": 2560,
+    "alt": "565 preguntas originales. Lectura, escritura, matemáticas y 120 tarjetas"
+  },
+  {
+    "path": "store/art/current/phone/ar/01_map.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "565 سؤالًا أصليًا"
+  },
+  {
+    "path": "store/art/current/phone/ar/02_stations.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "محطتا القراءة والكتابة"
+  },
+  {
+    "path": "store/art/current/phone/ar/03_reading.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "تدرّب على فهم النص"
+  },
+  {
+    "path": "store/art/current/phone/ar/04_writing.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "اختر الصياغة الأنسب"
+  },
+  {
+    "path": "store/art/current/phone/ar/05_solution.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "شاهد خطوات الحل"
+  },
+  {
+    "path": "store/art/current/phone/ar/06_vocab.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "120 بطاقة مفردات"
+  },
+  {
+    "path": "store/art/current/phone/ar/07_module.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "وحدة تدريب تكيّفية"
+  },
+  {
+    "path": "store/art/current/phone/ar/08_plan.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "خطّط لأسابيع المذاكرة"
+  },
+  {
+    "path": "store/art/current/phone/ar/09_review.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "راجع أسئلتك الخاطئة"
+  },
+  {
+    "path": "store/art/current/phone/ar/10_timed.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "تدرّب مع المؤقّت"
+  },
+  {
+    "path": "store/art/current/small/ar/01_map.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "565 سؤالًا أصليًا"
+  },
+  {
+    "path": "store/art/current/small/ar/02_stations.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "محطتا القراءة والكتابة"
+  },
+  {
+    "path": "store/art/current/small/ar/03_reading.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "تدرّب على فهم النص"
+  },
+  {
+    "path": "store/art/current/small/ar/04_writing.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "اختر الصياغة الأنسب"
+  },
+  {
+    "path": "store/art/current/small/ar/05_solution.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "شاهد خطوات الحل"
+  },
+  {
+    "path": "store/art/current/small/ar/06_vocab.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "120 بطاقة مفردات"
+  },
+  {
+    "path": "store/art/current/small/ar/07_module.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "وحدة تدريب تكيّفية"
+  },
+  {
+    "path": "store/art/current/small/ar/08_plan.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "خطّط لأسابيع المذاكرة"
+  },
+  {
+    "path": "store/art/current/small/ar/09_review.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "راجع أسئلتك الخاطئة"
+  },
+  {
+    "path": "store/art/current/small/ar/10_timed.png",
+    "locale": "ar",
+    "format": "small",
+    "width": 1179,
+    "height": 2556,
+    "alt": "تدرّب مع المؤقّت"
+  },
+  {
+    "path": "store/art/current/tablet/ar/01_map.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "565 سؤالًا أصليًا"
+  },
+  {
+    "path": "store/art/current/tablet/ar/02_stations.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "محطتا القراءة والكتابة"
+  },
+  {
+    "path": "store/art/current/tablet/ar/03_reading.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "تدرّب على فهم النص"
+  },
+  {
+    "path": "store/art/current/tablet/ar/04_writing.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "اختر الصياغة الأنسب"
+  },
+  {
+    "path": "store/art/current/tablet/ar/05_solution.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "شاهد خطوات الحل"
+  },
+  {
+    "path": "store/art/current/tablet/ar/06_vocab.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "120 بطاقة مفردات"
+  },
+  {
+    "path": "store/art/current/tablet/ar/07_module.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "وحدة تدريب تكيّفية"
+  },
+  {
+    "path": "store/art/current/tablet/ar/08_plan.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "خطّط لأسابيع المذاكرة"
+  },
+  {
+    "path": "store/art/current/tablet/ar/09_review.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "راجع أسئلتك الخاطئة"
+  },
+  {
+    "path": "store/art/current/tablet/ar/10_timed.png",
+    "locale": "ar",
+    "format": "tablet",
+    "width": 2048,
+    "height": 2732,
+    "alt": "تدرّب مع المؤقّت"
+  },
+  {
+    "path": "store/art/current/play/ar/01_map.png",
+    "locale": "ar",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "565 سؤالًا أصليًا"
+  },
+  {
+    "path": "store/art/current/play/ar/02_stations.png",
+    "locale": "ar",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "محطتا القراءة والكتابة"
+  },
+  {
+    "path": "store/art/current/play/ar/03_reading.png",
+    "locale": "ar",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "تدرّب على فهم النص"
+  },
+  {
+    "path": "store/art/current/play/ar/04_writing.png",
+    "locale": "ar",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "اختر الصياغة الأنسب"
+  },
+  {
+    "path": "store/art/current/play/ar/05_solution.png",
+    "locale": "ar",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "شاهد خطوات الحل"
+  },
+  {
+    "path": "store/art/current/play/ar/06_vocab.png",
+    "locale": "ar",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "120 بطاقة مفردات"
+  },
+  {
+    "path": "store/art/current/play/ar/07_module.png",
+    "locale": "ar",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "وحدة تدريب تكيّفية"
+  },
+  {
+    "path": "store/art/current/play/ar/08_plan.png",
+    "locale": "ar",
+    "format": "play",
+    "width": 1080,
+    "height": 1920,
+    "alt": "خطّط لأسابيع المذاكرة"
+  },
+  {
+    "path": "store/art/current/play/ar/feature.png",
+    "locale": "ar",
+    "format": "feature",
+    "width": 1024,
+    "height": 500,
+    "alt": "565 سؤالًا أصليًا. قراءة وكتابة ورياضيات و120 بطاقة مفردات"
+  },
+  {
+    "path": "store/art/current/promotional/ar/header.png",
+    "locale": "ar",
+    "format": "header",
+    "width": 3840,
+    "height": 1646,
+    "alt": "565 سؤالًا أصليًا. قراءة وكتابة ورياضيات و120 بطاقة مفردات"
+  },
+  {
+    "path": "store/art/current/promotional/ar/search.png",
+    "locale": "ar",
+    "format": "search",
+    "width": 3840,
+    "height": 2560,
+    "alt": "565 سؤالًا أصليًا. قراءة وكتابة ورياضيات و120 بطاقة مفردات"
+  }
+]
