@@ -2,30 +2,25 @@ import 'package:flutter/foundation.dart';
 
 /// AdMob identifiers for satprep.
 ///
-/// STATUS 2026-12-17: no AdMob app record is verified for satprep yet and
-/// the AdMob API create methods are blocked account-wide with 403
-/// PERMISSION_DENIED (known limited-access gate). The owner creates the
-/// Android + iOS app records named "satprep" with the five standard units
-/// each in the AdMob console; the ids then land here, in
-/// android/gradle.properties (admobAppId) and ios/Flutter/AdMob.xcconfig,
-/// and ads turn on with no code change. Until then every id is empty,
-/// [isConfigured] is false and the app runs ad-free instead of serving
-/// test ads or another app's units. There is no test-id fallback.
+/// The real satprep AdMob app/unit IDs are pinned here (2026-12-18),
+/// in android/gradle.properties (admobAppId) and in
+/// ios/Flutter/AdMob.xcconfig, so a plain release build serves real
+/// ads. There is no test-id fallback.
 class AdConfig {
   AdConfig._();
 
-  static const String androidAppId = '';
-  static const String iosAppId = '';
-  static const String androidBannerUnitId = '';
-  static const String iosBannerUnitId = '';
-  static const String androidRewardedUnitId = '';
-  static const String iosRewardedUnitId = '';
-  static const String androidInterstitialUnitId = '';
-  static const String iosInterstitialUnitId = '';
-  static const String androidAppOpenUnitId = '';
-  static const String iosAppOpenUnitId = '';
-  static const String androidNativeUnitId = '';
-  static const String iosNativeUnitId = '';
+  static const String androidAppId = 'ca-app-pub-1953373847953177~7660810543';
+  static const String iosAppId = 'ca-app-pub-1953373847953177~6180207918';
+  static const String androidBannerUnitId = 'ca-app-pub-1953373847953177/5034647204';
+  static const String iosBannerUnitId = 'ca-app-pub-1953373847953177/7568477055';
+  static const String androidRewardedUnitId = 'ca-app-pub-1953373847953177/5500359095';
+  static const String iosRewardedUnitId = 'ca-app-pub-1953373847953177/4184599964';
+  static const String androidInterstitialUnitId = 'ca-app-pub-1953373847953177/3063089985';
+  static const String iosInterstitialUnitId = 'ca-app-pub-1953373847953177/7285406025';
+  static const String androidAppOpenUnitId = 'ca-app-pub-1953373847953177/7469238855';
+  static const String iosAppOpenUnitId = 'ca-app-pub-1953373847953177/9903830505';
+  static const String androidNativeUnitId = 'ca-app-pub-1953373847953177/7493289583';
+  static const String iosNativeUnitId = 'ca-app-pub-1953373847953177/2216912174';
 
   /// True on iOS when tracking permission was not granted.
   static bool nonPersonalized = false;
