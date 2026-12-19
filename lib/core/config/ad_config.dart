@@ -23,7 +23,7 @@ class AdConfig {
   static const String iosNativeUnitId = 'ca-app-pub-1953373847953177/2216912174';
 
   /// True on iOS when tracking permission was not granted.
-  static bool nonPersonalized = false;
+  static bool nonPersonalized = true;
 
   static bool get isIos => defaultTargetPlatform == TargetPlatform.iOS;
   static String get appId => isIos ? iosAppId : androidAppId;
