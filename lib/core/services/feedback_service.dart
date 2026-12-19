@@ -1,35 +1,33 @@
-import 'dart:io';
-
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
-import 'package:intl/intl.dart';
-import 'package:package_info_plus/package_info_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../config/app_config.dart';
 
-/// Firestore feedback writer (collection: `feedback`, create-only rules).
-/// Gracefully no-ops while Firebase is not configured for this app.
+/// Feedback goes to the person's own mail app.
+///
+/// It used to be written straight into a Firestore collection. A free-text box
+/// that posts silently to a database is collection nobody asked for, and it
+/// forced the privacy policy to describe a transfer the app should not make.
+/// Nothing leaves the device now until the person presses send in their mail
+/// app, where the exact text is on screen before it goes.
 class FeedbackService {
   FeedbackService._();
 
   static Future<void> submit(String message) async {
-    if (!AppConfig.firebaseEnabled) {
-      debugPrint('Feedback captured locally (Firebase not configured yet).');
-      return;
-    }
+    final text = message.trim();
+    if (text.isEmpty) return;
+    final uri = Uri(
+      scheme: 'mailto',
+      path: AppConfig.supportEmail,
+      queryParameters: {
+        'subject': '${AppConfig.appNameEn} feedback',
+        'body': text,
+      },
+    );
     try {
-      final packageInfo = await PackageInfo.fromPlatform();
-      await FirebaseFirestore.instance
-          .collection(AppConfig.feedbackCollection)
-          .add({
-            'message': message,
-            'timestamp': FieldValue.serverTimestamp(),
-            'appVersion': '${packageInfo.version} (${packageInfo.buildNumber})',
-            'platform': Platform.isAndroid ? 'Android' : 'iOS',
-            'language': Intl.getCurrentLocale(),
-          });
+      await launchUrl(uri);
     } catch (e) {
-      debugPrint('Feedback submit failed: $e');
+      debugPrint('Feedback mail failed: $e');
     }
   }
 }
