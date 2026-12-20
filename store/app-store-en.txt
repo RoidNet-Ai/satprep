@@ -53,5 +53,5 @@ App Store Connect Products (one subscription group, auto-renewable + non-consuma
 - Product ID: pro_lifetime | Name: Pro Lifetime (one-time, non-consumable)
 Display name: Pro | Description: Supports ongoing development and unlocks Pro features.
 
-Products (US): pro_weekly $2.99, pro_monthly $6.99, pro_yearly $24.99, pro_lifetime $34.99, pro_yearly_discount $17.99, pro_lifetime_discount $24.99.
+Products (US): pro_weekly $2.99, pro_monthly $6.99, pro_yearly $24.99, pro_lifetime $34.99, pro_yearly_offer $17.99, pro_lifetime_offer $24.99.
 Free: 35% of every section, solutions free, rewarded video opens +10.
