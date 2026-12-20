@@ -42,7 +42,7 @@ or official-affiliation claim is used anywhere.
 - pro_weekly $2.99, pro_monthly $6.99, pro_yearly $24.99,
   pro_lifetime $34.99.
 - Discount offer after closing the first paywall:
-  pro_yearly_discount $17.99, pro_lifetime_discount $24.99.
+  pro_yearly_discount $17.99, pro_lifetime_discount $24.99 on Google Play; on Apple the same offer prices use the clean identifiers pro_yearly_offer and pro_lifetime_offer because the Apple discount identifiers are burned empty records.
 - Yearly matches the cheapest full-prep rival yearly ($24.99) while
   the free tier and free solutions beat theirs; lifetime undercuts
   the $39.99+ lifetime rivals. Content is smaller than the big banks,
