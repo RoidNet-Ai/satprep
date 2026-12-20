@@ -50,7 +50,7 @@ class PremiumService {
     await init();
     if (!_configured) return [];
     try {
-      return await Purchases.getProducts(IAPConfig.allProductIds.toList());
+      return await Purchases.getProducts(IAPConfig.allStoreProductIds);
     } catch (e) {
       debugPrint('RevenueCat product load failed: $e');
       return [];
