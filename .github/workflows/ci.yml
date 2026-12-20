@@ -25,14 +25,12 @@ jobs:
       - run: flutter pub get
       - run: flutter gen-l10n
       - run: flutter analyze --no-fatal-infos
-      - name: Tests (owner rules, free tier, question tap, paywall discount)
-        run: >
-          flutter test test/owner_rules_guard_test.dart
-          test/free_tier_test.dart test/widget_test.dart
-          test/l10n_complete_test.dart test/no_adfree_claims_test.dart
-          test/sat_engine_test.dart test/answer_balance_test.dart
-          test/mistake_book_test.dart test/locale_switch_test.dart
-          test/bank_quality_test.dart
+      # The whole directory, not a list. A named list stops covering every test
+      # added after it was written, and this one had already stopped covering
+      # the store-shot golden compare - which is how CI stayed green on a set
+      # that was 91% off a current build.
+      - name: Tests
+        run: flutter test
       - name: Build release APK (arm64)
         env:
           RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}
