@@ -1,27 +1,35 @@
 {
   "name": {
     "en": "SAT Prep: Score Quest",
-    "ar": "SAT Prep: Score Quest"
+    "ar": "SAT Prep: Score Quest",
+    "es": "SAT Prep: Score Quest"
   },
   "tagline": {
     "en": "SAT practice that shows the reasoning, not just the answer",
-    "ar": "تدريب SAT يشرح السبب لا الإجابة فقط"
+    "ar": "تدريب SAT يشرح السبب لا الإجابة فقط",
+    "es": "Práctica SAT que muestra el razonamiento, no solo la respuesta"
   },
   "claims": {
     "en": [
       "565 questions",
       "120 vocabulary cards",
-      "Explanations always free"
+      "A step-by-step solution"
     ],
     "ar": [
       "565 سؤالاً",
       "120 بطاقة مفردات",
-      "الشرح مجاني دائماً"
+      "حل خطوة بخطوة"
+    ],
+    "es": [
+      "565 preguntas",
+      "120 tarjetas de vocabulario",
+      "Solución paso a paso"
     ]
   },
   "langs": [
     "en",
-    "ar"
+    "ar",
+    "es"
   ],
   "bg": [
     "#4C1D95",
@@ -41,8 +49,6 @@
       "ar": "assets/fonts/almarai/Almarai-Regular.ttf"
     }
   },
-  "shot": {
-    "en": "store/art/current/phone/en/02_stations.png",
-    "ar": "store/art/current/phone/ar/02_stations.png"
-  }
+  "captures": {},
+  "capture_note": "No raw device capture in the repo: every screen file is a composed marketing frame, so re-cutting needs a fresh capture. The reading, writing and worked-solution screens carry no free or price wording, so the capture can be taken without changing app copy."
 }
