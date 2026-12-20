@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:satprep/core/config/iap_config.dart';
 
 /// Owner rules guard: Latin digits only, Syrian WhatsApp button only
 /// (never a number as text, never a Turkish number), approved WhatsApp
@@ -45,5 +46,41 @@ void main() {
       final s = File('lib/l10n/app_$loc.arb').readAsStringSync();
       expect(s, contains('College Board'), reason: loc);
     }
+  });
+
+  test('Apple offer ids are clean, burned discount ids never on iOS', () {
+    final ios = IAPConfig.storeIdsFor(isIOS: true);
+    expect(ios, contains('com.roidnet.satprep.pro_yearly_offer'));
+    expect(ios, contains('com.roidnet.satprep.pro_lifetime_offer'));
+    expect(
+      ios.where((id) => id.contains('discount')),
+      isEmpty,
+      reason: 'burned Apple discount identifiers must never be requested',
+    );
+    expect(
+      IAPConfig.storeIdFor(IAPConfig.discountYearlyId, isIOS: true),
+      'com.roidnet.satprep.pro_yearly_offer',
+    );
+    expect(
+      IAPConfig.storeIdFor(IAPConfig.discountLifetimeId, isIOS: true),
+      'com.roidnet.satprep.pro_lifetime_offer',
+    );
+    // Google Play keeps its discount identifiers unchanged.
+    final android = IAPConfig.storeIdsFor(isIOS: false);
+    expect(android, contains('pro_yearly_discount:yearly-discount'));
+    expect(
+      android,
+      contains('com.roidnet.satprep.pro_lifetime_discount'),
+    );
+    expect(android.where((id) => id.contains('offer')), isEmpty);
+  });
+
+  test('closing first paywall shows offer, closing offer goes home', () {
+    final s = File(
+      'lib/features/premium/presentation/pages/paywall_page.dart',
+    ).readAsStringSync();
+    expect(s, contains("context.go('\${AppRoutes.paywall}?offer=discount')"));
+    expect(s, contains('context.go(AppRoutes.home)'));
+    expect(s, contains('IAPConfig.discountIds'));
   });
 }
