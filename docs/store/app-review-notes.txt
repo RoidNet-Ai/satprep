@@ -1,7 +1,7 @@
-App Review Notes — SAT Prep: Score Quest (com.roidnet.satprep)
+App Review Notes - SAT Prep: Score Quest (com.roidnet.satprep)
 
 Purpose and audience: independent SAT study app for students. Short
-math drills by skill (algebra, advanced math, problem solving & data,
+math drills by skill (algebra, advanced math, problem solving and data,
 geometry), vocabulary flip cards, a timed two-stage practice module
 with an estimated score band, and a study-date plan. All questions,
 solutions, definitions and sentences are original content written for
@@ -20,29 +20,36 @@ sticker cards; the icon is an original graduation cap and pencil on
 notebook paper, and the store screenshots show this map, the worked
 solutions and the vocabulary cards. The content is specific to this
 app: 565 original SAT-style questions (Reading 100, Writing 100,
-Math 365) with step-by-step solutions, 120 original vocabulary cards, and a timed two-stage practice module with
-an estimated score band. No official test questions are used.
+Math 365) with step-by-step solutions, 120 original vocabulary cards,
+and a timed two-stage practice module with an estimated score band.
+No official test questions are used.
 
 Access: no account or login. On first launch: 3 onboarding pages,
-then one paywall (close it to see the student-discount offer, close
-that to reach the home map). Free tier: 35% of every section is open
+then one paywall (close it to see the student offer, close that to
+reach the home map). Free tier: 35% of every section is open
 (35/100 reading, 35/100 writing, 35/100 algebra, 28/82 advanced,
-31/91 data, 32/92 geometry, 42/120 word cards), every worked solution is free, and a rewarded video opens 10
-more items in a section. Locked items show a lock and lead to the
-paywall.
+31/91 data, 32/92 geometry, 42/120 word cards), every worked
+solution is free, and a rewarded video opens 10 more items in a
+section. Locked items show a lock and lead to the paywall.
 
-Paid content: Pro (weekly/monthly/yearly subscriptions or lifetime,
-plus discount yearly/lifetime on the one-time offer after closing the
-first paywall) opens all 565 questions and 120 word cards and removes
-ads. Purchases and restore are in the paywall; subscription management
-stays with Apple/Google.
+Paid content: Pro opens all 565 questions and 120 word cards and
+removes ads. Paid products (Apple): com.roidnet.satprep.pro_weekly
+(USD 2.99/week), com.roidnet.satprep.pro_monthly (USD 6.99/month),
+com.roidnet.satprep.pro_yearly (USD 24.99/year),
+com.roidnet.satprep.pro_lifetime (USD 34.99 one-time), plus the
+one-time offer shown when the first paywall is closed:
+com.roidnet.satprep.pro_yearly_offer (USD 17.99/year) and
+com.roidnet.satprep.pro_lifetime_offer (USD 24.99 one-time).
+Closing the offer goes to the home map. Every product unlocks the
+same Pro entitlement. Purchases and restore are in the paywall;
+subscription management stays with Apple.
 
 External services: RevenueCat (purchases), Google AdMob (banner,
-interstitial at natural breaks, app-open on return, native labeled in
-the list, rewarded on tap; Pro removes all), Firebase Analytics/
-Crashlytics/Firestore (feedback), App Tracking Transparency on iOS
-before ads; non-personalized ads when tracking is not authorized.
+interstitial at natural breaks, app-open on return, native labeled
+in the list, rewarded on tap; Pro removes all), Firebase Analytics/
+Crashlytics/Firestore (feedback). No App Tracking Transparency
+request; ads are non-personalized.
 
-Regional differences: interface in English, Spanish and Arabic (RTL).
-Content questions are in English, as the exam is. Same features in
-all regions.
+Regional differences: interface in English, Spanish and Arabic
+(RTL). Content questions are in English, as the exam is. Same
+features in all regions.
