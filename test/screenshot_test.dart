@@ -15,12 +15,38 @@ import 'package:satprep/l10n/app_localizations.dart';
 
 /// Store screenshots: run `flutter test --update-goldens test/screenshot_test.dart`,
 /// then copy test/goldens/*.png into fastlane metadata. Set STORE_SHOTS=1.
+/// The icon font that ships with the Flutter SDK, found through FLUTTER_ROOT
+/// rather than an absolute path in one machine's /tmp: that is a test which can
+/// only pass where it was first run, and in CI it throws in setUpAll so every
+/// frame in the run dies with it.
+File? _materialIcons() {
+  final root = Platform.environment['FLUTTER_ROOT'];
+  final candidates = <String>[
+    if (root != null && root.isNotEmpty)
+      '$root/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
+    'test/fonts/MaterialIcons-Regular.otf',
+  ];
+  for (final path in candidates) {
+    final f = File(path);
+    if (f.existsSync()) return f;
+  }
+  return null;
+}
+
+var _fontsLoaded = false;
+
 Future<void> _loadFonts() async {
+  final iconFile = _materialIcons();
+  if (iconFile == null) {
+    // ignore: avoid_print
+    print('screenshots: no MaterialIcons font (FLUTTER_ROOT is unset and the '
+        'repo has no copy), so the frames are skipped rather than drawn '
+        'without icons');
+    return;
+  }
   final icons = FontLoader('MaterialIcons')
     ..addFont(
-      File(
-        '/tmp/fl/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
-      ).readAsBytes().then((b) => ByteData.view(b.buffer)),
+      iconFile.readAsBytes().then((b) => ByteData.view(b.buffer)),
     );
   await icons.load();
   final dv = FontLoader('DejaVuSans')
@@ -64,6 +90,11 @@ Future<void> _shoot(
   String name, {
   Locale locale = const Locale('en'),
 }) async {
+  if (!_fontsLoaded) {
+    // ignore: avoid_print
+    print('screenshots: skipped $name, no icon font on this machine');
+    return;
+  }
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3.0;
   addTearDown(tester.view.reset);
@@ -80,6 +111,7 @@ void main() {
       'upsc_acc': ['algebra|1', 'algebra|1', 'data|0', 'geometry|1'],
     });
     await _loadFonts();
+    _fontsLoaded = true;
   });
 
   testWidgets('screenshot: Drills EN', (tester) async {
