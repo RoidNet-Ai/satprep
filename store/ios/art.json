@@ -1,0 +1,48 @@
+{
+  "name": {
+    "en": "SAT Prep: Score Quest",
+    "ar": "SAT Prep: Score Quest"
+  },
+  "tagline": {
+    "en": "SAT practice that shows the reasoning, not just the answer",
+    "ar": "تدريب SAT يشرح السبب لا الإجابة فقط"
+  },
+  "claims": {
+    "en": [
+      "565 questions",
+      "120 vocabulary cards",
+      "Explanations always free"
+    ],
+    "ar": [
+      "565 سؤالاً",
+      "120 بطاقة مفردات",
+      "الشرح مجاني دائماً"
+    ]
+  },
+  "langs": [
+    "en",
+    "ar"
+  ],
+  "bg": [
+    "#4C1D95",
+    "#2A1057"
+  ],
+  "arc": "#C4B5FD",
+  "accent": "#FFC531",
+  "tagline_colour": "#E6DEFF",
+  "icon": null,
+  "fonts": {
+    "bold": {
+      "en": "assets/fonts/almarai/Almarai-Bold.ttf",
+      "ar": "assets/fonts/almarai/Almarai-Bold.ttf"
+    },
+    "regular": {
+      "en": "assets/fonts/almarai/Almarai-Regular.ttf",
+      "ar": "assets/fonts/almarai/Almarai-Regular.ttf"
+    }
+  },
+  "shot": {
+    "en": "store/art/current/phone/en/02_stations.png",
+    "ar": "store/art/current/phone/ar/02_stations.png"
+  }
+}
