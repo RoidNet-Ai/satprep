@@ -108,10 +108,14 @@ for app in (play, ios):
     for suf in SUFFIXES:
         # Play subscriptions need subscriptionId:basePlanId; the
         # qualified discount id is too long for Play, plain id used.
+        # Apple discount identifiers are burned empty V1 records, so
+        # iOS uses the clean offer identifiers; Play is unchanged.
         if app.get("type") == "play_store" and "lifetime" not in suf:
             store_id = ("pro_yearly_discount:yearly-discount"
                         if suf == "pro_yearly_discount"
                         else f"{PKG}.{suf}:{suf[4:]}")
+        elif app.get("type") == "app_store" and suf.endswith("_discount"):
+            store_id = f"{PKG}.{suf[:-len('_discount')]}_offer"
         else:
             store_id = f"{PKG}.{suf}"
         existing = by_key.get((app["id"], store_id))

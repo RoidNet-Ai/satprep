@@ -51,8 +51,12 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
   }
 
   StoreProduct? _find(String id) {
+    final storeId = IAPConfig.storeId(id);
     for (final p in _products) {
-      if (p.identifier == id || p.identifier.startsWith('$id:')) return p;
+      if (p.identifier == storeId ||
+          p.identifier.startsWith('$storeId:')) {
+        return p;
+      }
     }
     return null;
   }
