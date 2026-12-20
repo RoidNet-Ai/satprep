@@ -19,7 +19,7 @@ Future<void> _loadFonts() async {
   final icons = FontLoader('MaterialIcons')
     ..addFont(
       File(
-        '/tmp/fl/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
+        '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
       ).readAsBytes().then((b) => ByteData.view(b.buffer)),
     );
   await icons.load();

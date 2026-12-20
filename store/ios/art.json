@@ -49,6 +49,19 @@
       "ar": "assets/fonts/almarai/Almarai-Regular.ttf"
     }
   },
-  "captures": {},
-  "capture_note": "No raw device capture in the repo: every screen file is a composed marketing frame, so re-cutting needs a fresh capture. The reading, writing and worked-solution screens carry no free or price wording, so the capture can be taken without changing app copy."
+  "captures": {
+    "en": {
+      "path": "store/ios/captures/en.png",
+      "raw": true
+    },
+    "es": {
+      "path": "store/ios/captures/es.png",
+      "raw": true
+    },
+    "ar": {
+      "path": "store/ios/captures/ar.png",
+      "raw": true
+    }
+  },
+  "capture_note": "Captures are renders of the current build from the app's own bank, written by test/store_capture_test.dart at 1170x2532: one question with the answer revealed and the worked solution open, no free share and no price in it. No Turkish capture exists yet, so the tr header and search are still blocked."
 }
