@@ -109,6 +109,11 @@ void main() {
   setUpAll(() async {
     SharedPreferences.setMockInitialValues({
       'upsc_acc': ['algebra|1', 'algebra|1', 'data|0', 'geometry|1'],
+      // A learner who watched three rewarded videos in Reading, so the first
+      // station on the map is open far enough to look like a place you can
+      // work in. Without this both stations on the frame read "65 locked" and
+      // the store image says the app is a paywall with a demo attached.
+      'rewarded_reading': 30,
     });
     await _loadFonts();
     _fontsLoaded = true;
