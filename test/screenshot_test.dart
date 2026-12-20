@@ -19,31 +19,26 @@ import 'package:satprep/l10n/app_localizations.dart';
 /// rather than an absolute path in one machine's /tmp: that is a test which can
 /// only pass where it was first run, and in CI it throws in setUpAll so every
 /// frame in the run dies with it.
-File? _materialIcons() {
-  final root = Platform.environment['FLUTTER_ROOT'];
-  final candidates = <String>[
-    if (root != null && root.isNotEmpty)
-      '$root/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
-    'test/fonts/MaterialIcons-Regular.otf',
-  ];
-  for (final path in candidates) {
-    final f = File(path);
-    if (f.existsSync()) return f;
+/// A harness font, read from the package. Never from the machine: a path that
+/// exists on the machine that wrote the harness and not on the runner makes the
+/// same tree pass and fail, and a frame drawn without the font looks right and
+/// is wrong. Missing means the run stops here, naming the file.
+File _harnessFont(String name) {
+  final f = File('test/fonts/$name');
+  if (!f.existsSync()) {
+    fail(
+      'Screenshot harness font missing: ${f.path}. The harness fonts are '
+      'bundled in test/fonts/ so a run does not depend on the machine; commit '
+      'the file or restore it from git history.',
+    );
   }
-  return null;
+  return f;
 }
 
 var _fontsLoaded = false;
 
 Future<void> _loadFonts() async {
-  final iconFile = _materialIcons();
-  if (iconFile == null) {
-    // ignore: avoid_print
-    print('screenshots: no MaterialIcons font (FLUTTER_ROOT is unset and the '
-        'repo has no copy), so the frames are skipped rather than drawn '
-        'without icons');
-    return;
-  }
+  final iconFile = _harnessFont('MaterialIcons-Regular.otf');
   final icons = FontLoader('MaterialIcons')
     ..addFont(
       iconFile.readAsBytes().then((b) => ByteData.view(b.buffer)),
@@ -51,8 +46,7 @@ Future<void> _loadFonts() async {
   await icons.load();
   final dv = FontLoader('DejaVuSans')
     ..addFont(
-      File('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
-          .readAsBytes()
+      _harnessFont('DejaVuSans.ttf').readAsBytes()
           .then((b) => ByteData.view(b.buffer)),
     );
   await dv.load();
@@ -91,9 +85,7 @@ Future<void> _shoot(
   Locale locale = const Locale('en'),
 }) async {
   if (!_fontsLoaded) {
-    // ignore: avoid_print
-    print('screenshots: skipped $name, no icon font on this machine');
-    return;
+    fail('screenshots: $name was drawn before the harness fonts loaded');
   }
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3.0;
