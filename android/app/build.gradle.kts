@@ -25,7 +25,7 @@ if (keystorePropertiesFile.exists()) {
 
 // AdMob app id from gradle.properties: the pinned real satprep ID
 // (see lib/core/config/ad_config.dart).
-val admobAppId: String = (project.findProperty("ADMOB_APP_ID_ANDROID") as String?) ?: ""
+val admobAppId: String = (project.findProperty("ADMOB_APP_ID_ANDROID") as String?) ?: "ca-app-pub-3940256099942544~3347511713"
 
 
 if (admobAppId.isEmpty()) {
