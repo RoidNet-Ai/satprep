@@ -239,6 +239,10 @@ jobs:
             -exportPath build/ios/ipa \
             -exportOptionsPlist ExportOptions.plist
           ls -la build/ios/ipa
+          # Artifact upload rejects ':' in file names (app display name
+          # "SAT Prep: Score Quest.ipa"); normalize to Runner.ipa.
+          for f in build/ios/ipa/*.ipa; do mv "$f" build/ios/ipa/Runner.ipa; done
+          ls -la build/ios/ipa
 
       - name: Verify IPA identity, version, AdMob and RevenueCat key
         run: |
