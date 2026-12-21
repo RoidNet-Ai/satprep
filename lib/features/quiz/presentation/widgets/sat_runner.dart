@@ -147,6 +147,12 @@ class _SatRunnerState extends State<SatRunner> {
                 tilt: -0.006,
                 child: Text(
                   q.question,
+                  // The SAT is English in every locale: an English sentence in
+                  // an Arabic paragraph takes the paragraph's direction, so its
+                  // closing "?" lands at the start of the line. Pin the
+                  // paragraph direction, as the ASVAB, IELTS and PMP quiz
+                  // screens already do.
+                  textDirection: TextDirection.ltr,
                   style: const TextStyle(
                     fontSize: 21,
                     fontWeight: FontWeight.w900,
@@ -195,6 +201,7 @@ class _SatRunnerState extends State<SatRunner> {
                         Expanded(
                           child: Text(
                             q.options[i],
+                            textDirection: TextDirection.ltr,
                             style: const TextStyle(
                               fontSize: 18,
                               fontWeight: FontWeight.bold,
@@ -224,7 +231,10 @@ class _SatRunnerState extends State<SatRunner> {
                       const SizedBox(width: 10),
                       Expanded(
                         child: Text(
-                          '${l10n.solution}: ${q.solution}',
+                          // Label is Arabic, the worked solution is English:
+                          // hold the English run in its own direction so its
+                          // full stop stays at the end of the sentence.
+                          '${l10n.solution}: \u2068${q.solution}\u2069',
                           style: const TextStyle(
                             fontSize: 16,
                             fontWeight: FontWeight.bold,
