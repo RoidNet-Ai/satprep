@@ -100,24 +100,24 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                                 ? Column(
                                     mainAxisSize: MainAxisSize.min,
                                     children: [
-                                      Text(
+                                      Directionality(textDirection: TextDirection.ltr, child: Text(
                                         '${w.word} (${w.pos})',
                                         textAlign: TextAlign.center,
                                         style: Theme.of(context)
                                             .textTheme
                                             .titleLarge,
-                                      ),
+                                      )),
                                       const SizedBox(height: 14),
-                                      Text(
+                                      Directionality(textDirection: TextDirection.ltr, child: Text(
                                         w.definition,
                                         textAlign: TextAlign.center,
                                         style: const TextStyle(
                                           fontSize: 19,
                                           fontWeight: FontWeight.bold,
                                         ),
-                                      ),
+                                      )),
                                       const SizedBox(height: 14),
-                                      Text(
+                                      Directionality(textDirection: TextDirection.ltr, child: Text(
                                         '"${w.sentence}"',
                                         textAlign: TextAlign.center,
                                         style: const TextStyle(
@@ -125,7 +125,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                                           fontStyle: FontStyle.italic,
                                           color: AppColors.inkSoft,
                                         ),
-                                      ),
+                                      )),
                                     ],
                                   )
                                 : Column(
@@ -133,19 +133,19 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                                     children: [
                                       const CapPencilArt(size: 110),
                                       const SizedBox(height: 12),
-                                      Text(
+                                      Directionality(textDirection: TextDirection.ltr, child: Text(
                                         w.word,
                                         textAlign: TextAlign.center,
                                         style: const TextStyle(
                                           fontSize: 40,
                                           fontWeight: FontWeight.w900,
                                         ),
-                                      ),
+                                      )),
                                       const SizedBox(height: 6),
-                                      Text(w.pos,
+                                      Directionality(textDirection: TextDirection.ltr, child: Text(w.pos,
                                           style: const TextStyle(
                                               fontSize: 16,
-                                              color: AppColors.inkSoft)),
+                                              color: AppColors.inkSoft))),
                                       const SizedBox(height: 16),
                                       StickerChip(
                                         text: l10n.tapToFlip,
