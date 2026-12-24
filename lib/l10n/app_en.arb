@@ -234,5 +234,8 @@
   "closeOffer": "No thanks",
   "@closeOffer": {},
   "skillReading": "Reading",
-  "skillWriting": "Writing"
+  "skillWriting": "Writing",
+  "@appName": {
+    "description": "The app's own name, shown on the splash, in settings and in share text"
+  }
 }

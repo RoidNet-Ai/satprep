@@ -19,7 +19,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get appLanguage => 'لغة التطبيق';
 
   @override
-  String get appName => 'تحضير SAT: رياضيات ومفردات';
+  String get appName => 'تحضير SAT';
 
   @override
   String get bestValue => 'الأوفر';
@@ -193,12 +193,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get skillGeometry => 'الهندسة';
 
   @override
-  String get skillReading => 'القراءة';
-
-  @override
-  String get skillWriting => 'الكتابة';
-
-  @override
   String get solution => 'الحل المفصل';
 
   @override
@@ -267,7 +261,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get questTitle => 'مهمة رفع النتيجة';
 
   @override
-  String get questSub => 'اتبع طريق الحرم الجامعي. أنهِ محطة، اكسب نجمة، وارفع نتيجتك.';
+  String get questSub =>
+      'اتبع طريق الحرم الجامعي. أنهِ محطة، اكسب نجمة، وارفع نتيجتك.';
 
   @override
   String get todaysMission => 'مهمة اليوم';
@@ -279,10 +274,14 @@ class AppLocalizationsAr extends AppLocalizations {
   String get tabMap => 'الخريطة';
 
   @override
-  String freeOfTotal(int open, int total) => '$open مجاني من $total';
+  String freeOfTotal(int open, int total) {
+    return '$open مجاني من $total';
+  }
 
   @override
-  String lockedCount(int count) => '$count مقفل';
+  String lockedCount(int count) {
+    return '$count مقفل';
+  }
 
   @override
   String get watchAdPlus10 => 'شاهد فيديو وافتح +10';
@@ -306,19 +305,22 @@ class AppLocalizationsAr extends AppLocalizations {
   String get onboard1Title => 'مهمة نتيجتك تبدأ هنا';
 
   @override
-  String get onboard1Body => 'تدريبات رياضيات قصيرة وبطاقات كلمات للطلاب. كلمات بسيطة وأزرار كبيرة.';
+  String get onboard1Body =>
+      'تدريبات رياضيات قصيرة وبطاقات كلمات للطلاب. كلمات بسيطة وأزرار كبيرة.';
 
   @override
   String get onboard2Title => 'اتبع خريطة الحرم';
 
   @override
-  String get onboard2Body => 'كل محطة مهارة واحدة. 35% من كل محطة مجاني، وكل الحلول مجانية.';
+  String get onboard2Body =>
+      'كل محطة مهارة واحدة. 35% من كل محطة مجاني، وكل الحلول مجانية.';
 
   @override
   String get onboard3Title => 'تغلّب على نتيجتك السابقة';
 
   @override
-  String get onboard3Body => 'جرّب الوحدة المؤقتة، شاهد نطاق نتيجتك، ثم أصلح أخطاءك خطوة بخطوة.';
+  String get onboard3Body =>
+      'جرّب الوحدة المؤقتة، شاهد نطاق نتيجتك، ثم أصلح أخطاءك خطوة بخطوة.';
 
   @override
   String get nextStep => 'التالي';
@@ -330,13 +332,15 @@ class AppLocalizationsAr extends AppLocalizations {
   String get getStarted => 'ابدأ المهمة';
 
   @override
-  String get disclaimer => 'تطبيق دراسة مستقل. لا ينتمي إلى College Board ولا يحظى بتأييدها. SAT علامة تجارية لـ College Board.';
+  String get disclaimer =>
+      'تطبيق دراسة مستقل. لا ينتمي إلى College Board ولا يحظى بتأييدها. SAT علامة تجارية لـ College Board.';
 
   @override
   String get paywallTitle => 'اشترك في برو وأنهِ المهمة';
 
   @override
-  String get paywallSub => 'افتح كل الأسئلة وبطاقات الكلمات. دراسة هادئة بلا مقاطعات. الحلول تبقى مجانية للجميع.';
+  String get paywallSub =>
+      'افتح كل الأسئلة وبطاقات الكلمات. دراسة هادئة بلا مقاطعات. الحلول تبقى مجانية للجميع.';
 
   @override
   String get discountTitle => 'انتظر — خصم الطلاب';
@@ -345,7 +349,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get discountSub => 'سعر أقل لنفس برو. هذا العرض يظهر مرة واحدة، الآن.';
 
   @override
-  String get plansUnavailable => 'الخطط غير متاحة الآن. المحطات المجانية ما زالت تعمل.';
+  String get plansUnavailable =>
+      'الخطط غير متاحة الآن. المحطات المجانية ما زالت تعمل.';
 
   @override
   String get perWeek => 'أسبوعيًا';
@@ -379,4 +384,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get closeOffer => 'لا، شكرًا';
+
+  @override
+  String get skillReading => 'القراءة';
+
+  @override
+  String get skillWriting => 'الكتابة';
 }

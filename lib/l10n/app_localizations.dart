@@ -79,8 +79,7 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -88,9 +87,7 @@ abstract class AppLocalizations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
         delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
       ];
 
   /// A list of this localizations delegate's supported locales.
@@ -118,7 +115,7 @@ abstract class AppLocalizations {
   /// **'App Language'**
   String get appLanguage;
 
-  /// No description provided for @appName.
+  /// The app's own name, shown on the splash, in settings and in share text
   ///
   /// In en, this message translates to:
   /// **'SAT Prep: Score Quest'**
@@ -454,18 +451,6 @@ abstract class AppLocalizations {
   /// **'Geometry'**
   String get skillGeometry;
 
-  /// No description provided for @skillReading.
-  ///
-  /// In en, this message translates to:
-  /// **'Reading'**
-  String get skillReading;
-
-  /// No description provided for @skillWriting.
-  ///
-  /// In en, this message translates to:
-  /// **'Writing'**
-  String get skillWriting;
-
   /// No description provided for @solution.
   ///
   /// In en, this message translates to:
@@ -592,83 +577,251 @@ abstract class AppLocalizations {
   /// **'Review mistakes'**
   String get reviewMistakes;
 
+  /// No description provided for @questTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Score Quest'**
   String get questTitle;
 
+  /// No description provided for @questSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Follow the campus path. Finish a station, earn a star, raise your score.'**
   String get questSub;
 
+  /// No description provided for @todaysMission.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s mission'**
   String get todaysMission;
 
+  /// No description provided for @missionSub.
+  ///
+  /// In en, this message translates to:
+  /// **'10 questions, one station. Small steps every day.'**
   String get missionSub;
 
+  /// No description provided for @tabMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Map'**
   String get tabMap;
 
+  /// No description provided for @freeOfTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'{open} free of {total}'**
   String freeOfTotal(int open, int total);
 
+  /// No description provided for @lockedCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} locked'**
   String lockedCount(int count);
 
+  /// No description provided for @watchAdPlus10.
+  ///
+  /// In en, this message translates to:
+  /// **'Watch a video, open +10'**
   String get watchAdPlus10;
 
+  /// No description provided for @watchAdSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Free for this station. No payment.'**
   String get watchAdSub;
 
+  /// No description provided for @adNotReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Video is not ready yet. Try again soon.'**
   String get adNotReady;
 
+  /// No description provided for @unlockedPlus10.
+  ///
+  /// In en, this message translates to:
+  /// **'Opened +10 more. Good luck!'**
   String get unlockedPlus10;
 
+  /// No description provided for @proUnlockAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Pro opens everything'**
   String get proUnlockAll;
 
+  /// No description provided for @startStation.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
   String get startStation;
 
+  /// No description provided for @onboard1Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Your score quest starts here'**
   String get onboard1Title;
 
+  /// No description provided for @onboard1Body.
+  ///
+  /// In en, this message translates to:
+  /// **'Short math drills and word cards, made for students. Simple words, big buttons.'**
   String get onboard1Body;
 
+  /// No description provided for @onboard2Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Follow the campus map'**
   String get onboard2Title;
 
+  /// No description provided for @onboard2Body.
+  ///
+  /// In en, this message translates to:
+  /// **'Each station is one skill. 35% of every station is free, and every solution is free.'**
   String get onboard2Body;
 
+  /// No description provided for @onboard3Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Beat your last score'**
   String get onboard3Title;
 
+  /// No description provided for @onboard3Body.
+  ///
+  /// In en, this message translates to:
+  /// **'Try the timed module, see your score band, then fix your mistakes step by step.'**
   String get onboard3Body;
 
+  /// No description provided for @nextStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
   String get nextStep;
 
+  /// No description provided for @skipStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
   String get skipStep;
 
+  /// No description provided for @getStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the quest'**
   String get getStarted;
 
+  /// No description provided for @disclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Independent study app. Not affiliated with or endorsed by the College Board. SAT is a trademark of the College Board.'**
   String get disclaimer;
 
+  /// No description provided for @paywallTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Go Pro, finish the quest'**
   String get paywallTitle;
 
+  /// No description provided for @paywallSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Open every question and word card. Quiet study, no interruptions. Solutions stay free for everyone.'**
   String get paywallSub;
 
+  /// No description provided for @discountTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Wait — student discount'**
   String get discountTitle;
 
+  /// No description provided for @discountSub.
+  ///
+  /// In en, this message translates to:
+  /// **'A lower price for the same Pro. This offer shows once, right now.'**
   String get discountSub;
 
+  /// No description provided for @plansUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Plans are not available right now. The free stations still work.'**
   String get plansUnavailable;
 
+  /// No description provided for @perWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'per week'**
   String get perWeek;
 
+  /// No description provided for @perMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'per month'**
   String get perMonth;
 
+  /// No description provided for @perYear.
+  ///
+  /// In en, this message translates to:
+  /// **'per year'**
   String get perYear;
 
+  /// No description provided for @oneTime.
+  ///
+  /// In en, this message translates to:
+  /// **'one time'**
   String get oneTime;
 
+  /// No description provided for @noAdsPro.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet study with Pro'**
   String get noAdsPro;
 
+  /// No description provided for @allOpenPro.
+  ///
+  /// In en, this message translates to:
+  /// **'All 565 questions and 120 word cards open'**
   String get allOpenPro;
 
+  /// No description provided for @freeSolutions.
+  ///
+  /// In en, this message translates to:
+  /// **'Every solution is free, always'**
   String get freeSolutions;
 
+  /// No description provided for @vocabLockedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'This word card is locked'**
   String get vocabLockedTitle;
 
+  /// No description provided for @mistakesEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No mistakes yet. Answer a few questions first.'**
   String get mistakesEmpty;
 
+  /// No description provided for @modulePoolNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Free plan: questions come from your open stations.'**
   String get modulePoolNote;
 
+  /// No description provided for @closeOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'No thanks'**
   String get closeOffer;
+
+  /// No description provided for @skillReading.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading'**
+  String get skillReading;
+
+  /// No description provided for @skillWriting.
+  ///
+  /// In en, this message translates to:
+  /// **'Writing'**
+  String get skillWriting;
 }
 
 class _AppLocalizationsDelegate

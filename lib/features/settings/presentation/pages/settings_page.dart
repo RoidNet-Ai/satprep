@@ -246,9 +246,9 @@ class SettingsPage extends ConsumerWidget {
         ? AppConfig.appStoreUrl
         : AppConfig.playStoreUrl;
 
-    final appName = Localizations.localeOf(context).languageCode == 'ar'
-        ? AppConfig.appNameAr
-        : AppConfig.appNameEn;
+    // The name lives in the ARB files now: a ternary here meant the Spanish
+    // build showed the English name because nobody had written a third branch.
+    final appName = l10n.appName;
 
     final String text = l10n.shareMessage(appName, storeLink);
 

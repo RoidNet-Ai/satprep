@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../../../../core/config/app_config.dart';
+import '../../../../l10n/app_localizations.dart';
 import '../../../../core/config/app_routes.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/widgets/notebook.dart';
@@ -34,7 +34,6 @@ class _SplashPageState extends ConsumerState<SplashPage> {
 
   @override
   Widget build(BuildContext context) {
-    final isAr = Localizations.localeOf(context).languageCode == 'ar';
     return Scaffold(
       body: NotebookBackground(
         child: Center(
@@ -44,7 +43,7 @@ class _SplashPageState extends ConsumerState<SplashPage> {
               const CapPencilArt(size: 210),
               const SizedBox(height: 22),
               Text(
-                isAr ? AppConfig.appNameAr : AppConfig.appNameEn,
+                AppLocalizations.of(context)!.appName,
                 textAlign: TextAlign.center,
                 style: Theme.of(context).textTheme.headlineMedium,
               ),

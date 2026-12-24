@@ -40,9 +40,12 @@ class AppConfig {
   static String getWhatsappUrl(String languageCode) {
     final isArabic = languageCode == 'ar';
     final appName = isArabic ? appNameAr : appNameEn;
-    final message = isArabic
-        ? 'السلام عليكم، أنا قادم من تطبيق ($appName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات مخصصة.'
-        : 'Hello, I am coming from ($appName) app and I want to inquire about custom app development services.';
+    // A branch per language the app declares. This had two, for three.
+    final message = switch (languageCode) {
+      'ar' => 'السلام عليكم، أنا قادم من تطبيق ($appName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات مخصصة.',
+      'es' => 'Hola, les escribo desde la aplicación ($appName) y quiero consultar por sus servicios de desarrollo de aplicaciones a medida.',
+      _ => 'Hello, I am coming from ($appName) app and I want to inquire about custom app development services.',
+    };
     return 'https://wa.me/${whatsappNumber.replaceAll('+', '').replaceAll(' ', '')}?text=${Uri.encodeComponent(message)}';
   }
 

@@ -19,7 +19,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get appLanguage => 'Idioma de la app';
 
   @override
-  String get appName => 'SAT Prep: Mat + Voc';
+  String get appName => 'SAT Prep: Score Quest';
 
   @override
   String get bestValue => 'MEJOR VALOR';
@@ -198,12 +198,6 @@ class AppLocalizationsEs extends AppLocalizations {
   String get skillGeometry => 'Geometría';
 
   @override
-  String get skillReading => 'Lectura';
-
-  @override
-  String get skillWriting => 'Escritura';
-
-  @override
   String get solution => 'Solución paso a paso';
 
   @override
@@ -273,22 +267,28 @@ class AppLocalizationsEs extends AppLocalizations {
   String get questTitle => 'Misión de puntaje';
 
   @override
-  String get questSub => 'Sigue el camino del campus. Termina una estación, gana una estrella y sube tu puntaje.';
+  String get questSub =>
+      'Sigue el camino del campus. Termina una estación, gana una estrella y sube tu puntaje.';
 
   @override
   String get todaysMission => 'Misión de hoy';
 
   @override
-  String get missionSub => '10 preguntas, una estación. Pasos pequeños cada día.';
+  String get missionSub =>
+      '10 preguntas, una estación. Pasos pequeños cada día.';
 
   @override
   String get tabMap => 'Mapa';
 
   @override
-  String freeOfTotal(int open, int total) => '$open gratis de $total';
+  String freeOfTotal(int open, int total) {
+    return '$open gratis de $total';
+  }
 
   @override
-  String lockedCount(int count) => '$count bloqueadas';
+  String lockedCount(int count) {
+    return '$count bloqueadas';
+  }
 
   @override
   String get watchAdPlus10 => 'Mira un video y abre +10';
@@ -312,19 +312,22 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboard1Title => 'Tu misión de puntaje empieza aquí';
 
   @override
-  String get onboard1Body => 'Ejercicios cortos de matemáticas y tarjetas de palabras para estudiantes. Palabras simples y botones grandes.';
+  String get onboard1Body =>
+      'Ejercicios cortos de matemáticas y tarjetas de palabras para estudiantes. Palabras simples y botones grandes.';
 
   @override
   String get onboard2Title => 'Sigue el mapa del campus';
 
   @override
-  String get onboard2Body => 'Cada estación es una habilidad. El 35% de cada estación es gratis y todas las soluciones son gratis.';
+  String get onboard2Body =>
+      'Cada estación es una habilidad. El 35% de cada estación es gratis y todas las soluciones son gratis.';
 
   @override
   String get onboard3Title => 'Supera tu puntaje anterior';
 
   @override
-  String get onboard3Body => 'Prueba el módulo con tiempo, mira tu banda de puntaje y corrige tus errores paso a paso.';
+  String get onboard3Body =>
+      'Prueba el módulo con tiempo, mira tu banda de puntaje y corrige tus errores paso a paso.';
 
   @override
   String get nextStep => 'Siguiente';
@@ -336,22 +339,26 @@ class AppLocalizationsEs extends AppLocalizations {
   String get getStarted => 'Empezar la misión';
 
   @override
-  String get disclaimer => 'Aplicación de estudio independiente. No está afiliada ni respaldada por College Board. SAT es una marca de College Board.';
+  String get disclaimer =>
+      'Aplicación de estudio independiente. No está afiliada ni respaldada por College Board. SAT es una marca de College Board.';
 
   @override
   String get paywallTitle => 'Hazte Pro y termina la misión';
 
   @override
-  String get paywallSub => 'Abre todas las preguntas y tarjetas. Estudio tranquilo, sin interrupciones. Las soluciones siguen gratis para todos.';
+  String get paywallSub =>
+      'Abre todas las preguntas y tarjetas. Estudio tranquilo, sin interrupciones. Las soluciones siguen gratis para todos.';
 
   @override
   String get discountTitle => 'Espera: descuento para estudiantes';
 
   @override
-  String get discountSub => 'Un precio menor por el mismo Pro. Esta oferta se muestra una vez, ahora.';
+  String get discountSub =>
+      'Un precio menor por el mismo Pro. Esta oferta se muestra una vez, ahora.';
 
   @override
-  String get plansUnavailable => 'Los planes no están disponibles ahora. Las estaciones gratis siguen funcionando.';
+  String get plansUnavailable =>
+      'Los planes no están disponibles ahora. Las estaciones gratis siguen funcionando.';
 
   @override
   String get perWeek => 'por semana';
@@ -378,11 +385,19 @@ class AppLocalizationsEs extends AppLocalizations {
   String get vocabLockedTitle => 'Esta tarjeta está bloqueada';
 
   @override
-  String get mistakesEmpty => 'Aún no hay errores. Responde algunas preguntas primero.';
+  String get mistakesEmpty =>
+      'Aún no hay errores. Responde algunas preguntas primero.';
 
   @override
-  String get modulePoolNote => 'Plan gratis: las preguntas vienen de tus estaciones abiertas.';
+  String get modulePoolNote =>
+      'Plan gratis: las preguntas vienen de tus estaciones abiertas.';
 
   @override
   String get closeOffer => 'No, gracias';
+
+  @override
+  String get skillReading => 'Lectura';
+
+  @override
+  String get skillWriting => 'Escritura';
 }
