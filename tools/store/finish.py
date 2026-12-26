@@ -141,6 +141,9 @@ def submit_apple():
     for g in d["data"]:
         s2,d2=asc("GET",f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
         for x in d2["data"]:
+            if x["attributes"]["productId"].endswith("pro_yearly_offer") and x["attributes"].get("groupLevel")!=1:
+                s4,d4=asc("PATCH",f"/v1/subscriptions/{x['id']}",{"data":{"type":"subscriptions","id":x["id"],"attributes":{"groupLevel":1}}})
+                print("offer groupLevel->1",s4,json.dumps(d4)[:200])
             s3,d3=asc("GET",f"/v1/subscriptions/{x['id']}/versions?limit=5")
             for ver in d3.get("data",[]): items.append(("subscriptionVersion","subscriptionVersions",ver["id"]))
     s,d=asc("GET",f"/v1/apps/{APP}/inAppPurchasesV2?limit=50")
