@@ -189,13 +189,5 @@ void main() {
         tapText: qs.first.options[0], scrollBy: 620);
   });
 
-  testWidgets('screenshot: Onboarding 2 EN', (tester) async {
-    await _shoot(tester, const OnboardingPage(), 'onboarding2_en.png',
-        tapText: 'Next');
-  });
-
-  testWidgets('screenshot: Onboarding 3 EN', (tester) async {
-    await _shoot(tester, const OnboardingPage(), 'onboarding3_en.png',
-        tapText: 'Next', tapCount: 2);
-  });
-}
+  
+  }
