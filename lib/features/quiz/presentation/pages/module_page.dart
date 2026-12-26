@@ -144,7 +144,9 @@ class _ModulePageState extends ConsumerState<ModulePage> {
                   ),
                   const SizedBox(height: 12),
                   Text(
-                    l10n.modulePoolNote,
+                    ref.watch(premiumStateProvider)
+                        ? l10n.modulePoolNotePro
+                        : l10n.modulePoolNote,
                     textAlign: TextAlign.center,
                     style: const TextStyle(
                       fontWeight: FontWeight.bold,
