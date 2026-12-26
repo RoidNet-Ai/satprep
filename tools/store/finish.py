@@ -310,6 +310,23 @@ def diag():
         except Exception as e: print("RCKEYS",path,"ERR",e)
     s,d=asc("GET",f"/v1/apps/{APP}/appPricePoints?filter[territory]=USA&limit=5")
     print("PRICEPOINTS",s,[(x["id"],x["attributes"]) for x in d.get("data",[])])
+
+    s,d=asc("GET",f"/v1/apps/{APP}/subscriptionGroups?limit=5")
+    for g in d["data"]:
+        s2,d2=asc("GET",f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
+        for x in d2["data"]:
+            print("SUB",x["id"],x["attributes"])
+            s3,d3=asc("GET",f"/v1/subscriptions/{x['id']}/versions?limit=5")
+            for ver in d3.get("data",[]): print(" SUBVER",ver["id"],ver["attributes"])
+            s3,d3=asc("GET",f"/v1/subscriptions/{x['id']}/subscriptionLocalizations?limit=20")
+            print(" SUBLOC",[(l["attributes"].get("locale"),l["attributes"].get("state")) for l in d3.get("data",[])])
+            s3,d3=asc("GET",f"/v1/subscriptions/{x['id']}/prices?limit=5&include=subscriptionPricePoint")
+            print(" SUBPRICES",s3,len(d3.get("data",[])))
+    s,d=asc("GET",f"/v1/apps/{APP}/inAppPurchasesV2?limit=50")
+    for x in d["data"]:
+        print("IAP",x["id"],x["attributes"])
+        s3,d3=asc("GET",f"/v2/inAppPurchases/{x['id']}/versions?limit=5")
+        for ver in d3.get("data",[]): print(" IAPVER",ver["id"],ver["attributes"])
     for a in apps: print("RCAPP",a["id"],a.get("type"),sorted(a.keys()))
 if MODE=="diag": diag()
 elif MODE=="fix_texts": fix_texts()
