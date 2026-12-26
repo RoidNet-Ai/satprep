@@ -29,7 +29,18 @@ jobs:
           KEYSTORE_KEY_PASSWORD: ${{ secrets.KEYSTORE_KEY_PASSWORD }}
           KEYSTORE_KEY_ALIAS: ${{ secrets.KEYSTORE_KEY_ALIAS }}
           RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
         run: |
+          if [ -z "$RC_ANDROID_KEY" ]; then
+            RC_ANDROID_KEY=$(python3 - <<'PYEOF'
+          import os, json, urllib.request
+          req=urllib.request.Request("https://api.revenuecat.com/v2/projects/proj343b7443/apps",headers={"Authorization":"Bearer "+os.environ["REVENUECAT_DEV_KEY"]})
+          apps=json.load(urllib.request.urlopen(req))["items"]
+          app=[a for a in apps if a["id"]=="app696e3da94c"][0]
+          print(app.get("public_api_key") or app.get("api_key") or "")
+          PYEOF
+          )
+          fi
           test -n "$KEYSTORE_BASE64" && test -n "$RC_ANDROID_KEY"
           echo "$KEYSTORE_BASE64" | base64 --decode > android/app/upload-key.jks
           KEY_PASS="$KEYSTORE_KEY_PASSWORD"; [ -z "$KEY_PASS" ] && KEY_PASS="$KEYSTORE_STORE_PASSWORD"
