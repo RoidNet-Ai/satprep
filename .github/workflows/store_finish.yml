@@ -6,7 +6,7 @@ on:
         required: true
         default: verify
         type: choice
-        options: [verify, fix_texts, apple_images, attach, submit_apple, play_submit]
+        options: [diag, verify, fix_texts, apple_images, attach, submit_apple, play_submit]
 permissions:
   contents: read
 jobs:
