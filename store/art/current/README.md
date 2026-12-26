@@ -18,3 +18,18 @@ English, Arabic and Spanish interface; the SAT questions, worked text and vocabu
 
 The screen pixels are rendered from the current Flutter app widgets and original question data, at distinct phone and iPad logical sizes. The capture test uses a local demonstration learner for progress screens, not a live account. The only outside artwork is the frame, backdrop and title. No prices or personal data are seeded into the captures. No store upload or submission was done.
 
+
+## Generation
+
+The six phone panels in `phone/<locale>/` were redrawn in one run by
+`store/screenshots/tools/render_panels.py`, from the captures in `test/goldens/` and
+the table in `panels.py`. `--check` is green on all six: canvas, card rectangle and
+caption ink box match the previous panels within 2px.
+
+They differ from the previous generation by the decoration (the sparkles are gone) and
+a small baseline shift on the caption. That is deliberate, not drift: one run drew all
+eighteen files, so the set is internally consistent, which a set where five panels are
+old and one is new is not. Do not try to reconcile the two generations by eye.
+
+Captions come from the manifest alt text, and the manifest is written by the composer
+from its own rows, so the copy has one source.

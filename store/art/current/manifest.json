@@ -1,53 +1,5 @@
 [
   {
-    "path": "store/art/current/phone/en/03_reading.png",
-    "locale": "en",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Read for meaning"
-  },
-  {
-    "path": "store/art/current/phone/en/04_writing.png",
-    "locale": "en",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Find the right wording"
-  },
-  {
-    "path": "store/art/current/phone/en/05_solution.png",
-    "locale": "en",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "See the worked solution"
-  },
-  {
-    "path": "store/art/current/phone/en/08_plan.png",
-    "locale": "en",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Plan your study weeks"
-  },
-  {
-    "path": "store/art/current/phone/en/09_review.png",
-    "locale": "en",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Revisit your mistakes"
-  },
-  {
-    "path": "store/art/current/phone/en/10_timed.png",
-    "locale": "en",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Practise against the clock"
-  },
-  {
     "path": "store/art/current/small/en/03_reading.png",
     "locale": "en",
     "format": "small",
@@ -198,54 +150,6 @@
     "width": 3840,
     "height": 2560,
     "alt": "565 original questions. Reading, writing, math and 120 word cards"
-  },
-  {
-    "path": "store/art/current/phone/es/03_reading.png",
-    "locale": "es",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Comprende lo que lees"
-  },
-  {
-    "path": "store/art/current/phone/es/04_writing.png",
-    "locale": "es",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Elige la redacción adecuada"
-  },
-  {
-    "path": "store/art/current/phone/es/05_solution.png",
-    "locale": "es",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Mira la solución paso a paso"
-  },
-  {
-    "path": "store/art/current/phone/es/08_plan.png",
-    "locale": "es",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Organiza tu estudio"
-  },
-  {
-    "path": "store/art/current/phone/es/09_review.png",
-    "locale": "es",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Repasa tus errores"
-  },
-  {
-    "path": "store/art/current/phone/es/10_timed.png",
-    "locale": "es",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "Practica con cronómetro"
   },
   {
     "path": "store/art/current/small/es/03_reading.png",
@@ -400,54 +304,6 @@
     "alt": "565 preguntas originales. Lectura, escritura, matemáticas y 120 tarjetas"
   },
   {
-    "path": "store/art/current/phone/ar/03_reading.png",
-    "locale": "ar",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "تدرّب على فهم النص"
-  },
-  {
-    "path": "store/art/current/phone/ar/04_writing.png",
-    "locale": "ar",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "اختر الصياغة الأنسب"
-  },
-  {
-    "path": "store/art/current/phone/ar/05_solution.png",
-    "locale": "ar",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "شاهد خطوات الحل"
-  },
-  {
-    "path": "store/art/current/phone/ar/08_plan.png",
-    "locale": "ar",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "خطّط لأسابيع المذاكرة"
-  },
-  {
-    "path": "store/art/current/phone/ar/09_review.png",
-    "locale": "ar",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "راجع أسئلتك الخاطئة"
-  },
-  {
-    "path": "store/art/current/phone/ar/10_timed.png",
-    "locale": "ar",
-    "format": "phone",
-    "width": 1290,
-    "height": 2796,
-    "alt": "تدرّب مع المؤقّت"
-  },
-  {
     "path": "store/art/current/small/ar/03_reading.png",
     "locale": "ar",
     "format": "small",
@@ -598,5 +454,149 @@
     "width": 3840,
     "height": 2560,
     "alt": "565 سؤالًا أصليًا. قراءة وكتابة ورياضيات و120 بطاقة مفردات"
+  },
+  {
+    "path": "store/art/current/phone/en/03_reading.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Read for meaning"
+  },
+  {
+    "path": "store/art/current/phone/ar/03_reading.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "تدرّب على فهم النص"
+  },
+  {
+    "path": "store/art/current/phone/es/03_reading.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Comprende lo que lees"
+  },
+  {
+    "path": "store/art/current/phone/en/04_writing.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Find the right wording"
+  },
+  {
+    "path": "store/art/current/phone/ar/04_writing.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "اختر الصياغة الأنسب"
+  },
+  {
+    "path": "store/art/current/phone/es/04_writing.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Elige la redacción adecuada"
+  },
+  {
+    "path": "store/art/current/phone/en/05_solution.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "See the worked solution"
+  },
+  {
+    "path": "store/art/current/phone/ar/05_solution.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "شاهد خطوات الحل"
+  },
+  {
+    "path": "store/art/current/phone/es/05_solution.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Mira la solución paso a paso"
+  },
+  {
+    "path": "store/art/current/phone/en/08_plan.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Plan your study weeks"
+  },
+  {
+    "path": "store/art/current/phone/ar/08_plan.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "خطّط لأسابيع المذاكرة"
+  },
+  {
+    "path": "store/art/current/phone/es/08_plan.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Organiza tu estudio"
+  },
+  {
+    "path": "store/art/current/phone/en/09_review.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Revisit your mistakes"
+  },
+  {
+    "path": "store/art/current/phone/ar/09_review.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "راجع أسئلتك الخاطئة"
+  },
+  {
+    "path": "store/art/current/phone/es/09_review.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Repasa tus errores"
+  },
+  {
+    "path": "store/art/current/phone/en/10_timed.png",
+    "locale": "en",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Practise against the clock"
+  },
+  {
+    "path": "store/art/current/phone/ar/10_timed.png",
+    "locale": "ar",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "تدرّب مع المؤقّت"
+  },
+  {
+    "path": "store/art/current/phone/es/10_timed.png",
+    "locale": "es",
+    "format": "phone",
+    "width": 1290,
+    "height": 2796,
+    "alt": "Practica con cronómetro"
   }
 ]
