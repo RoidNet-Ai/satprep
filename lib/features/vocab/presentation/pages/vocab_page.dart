@@ -73,7 +73,9 @@ class _VocabPageState extends ConsumerState<VocabPage> {
               Row(
                 children: [
                   StickerChip(
-                    text: l10n.freeOfTotal(open, satWords.length),
+                    text: locked == 0
+                          ? l10n.allCardsOpen(satWords.length)
+                          : l10n.freeOfTotal(open, satWords.length),
                     icon: Icons.style,
                   ),
                   const SizedBox(width: 8),
