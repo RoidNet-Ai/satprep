@@ -234,5 +234,22 @@
   "closeOffer": "لا، شكرًا",
   "@closeOffer": {},
   "skillReading": "القراءة",
-  "skillWriting": "الكتابة"
+  "skillWriting": "الكتابة",
+  "allOpenCount": "{total} سؤال · الكل مفتوح",
+  "@allOpenCount": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "allCardsOpen": "{total} بطاقة · الكل مفتوح",
+  "@allCardsOpen": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "modulePoolNotePro": "Pro: الأسئلة تأتي من كل المحطات."
 }
