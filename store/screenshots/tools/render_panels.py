@@ -62,7 +62,7 @@ def draw(row, capture_path):
         d.text(((W - tw) / 2, 46), row["pill"], font=f, fill=YELLOW)
 
     fh = _font(row.get("head", HEAD_SIZE))
-    step = 91 if row.get("head", HEAD_SIZE) < 90 else 101
+    step = row.get("step", 101)
     words, lines, cur = row["caption"].split(), [], ""
     for word in words:
         trial = (cur + " " + word).strip()
