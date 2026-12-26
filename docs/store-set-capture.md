@@ -33,3 +33,31 @@ STORE_SHOTS=1 flutter test test/screenshot_test.dart --update-goldens
 The harness is real and it is a test, not a device run, so satprep is not blocked on a runner either. What is missing is the committed output and the step that copies it into the store folders.
 
 **State, 2026-12-26:** The set in `store/art/current` carries free-plan lines inside the app screens (for example `Free for this station. No payment.` in `play/en/01_map.png`), so it cannot be used as it stands.
+
+## What was tried, 2026-12-26
+
+The obvious fix, and the one that worked on ielts, is to seed the Pro state so no
+frame prints a free claim. It cannot work here, and the reason is in the app
+model rather than the harness:
+
+- there is no `pro_cached` and no Pro flag at all in `lib/`. satprep is not a
+  free/Pro app; it opens questions with rewarded videos and with the free tier.
+- the station card prints `N free of M` for every station, and
+  `Free for this station. No payment.` under any station that is not fully open.
+  Both strings are copy, not state: `watchAdSub` in `lib/l10n/app_en.arb:174`.
+- seeded `rewarded_reading: 100` and re-ran the harness. The Reading station then
+  read `100 free of 100 - 0 locked`, the word is still there because the count
+  itself is phrased as free, and the Writing station still carried the rewarded
+  line.
+
+So satprep is blocked on app copy, not on a capture run and not on a seed. Until
+`N free of M` and `Free for this station` change, no frame of a station card can
+go into a set under the store-image rule.
+
+Two other things found while trying:
+
+- the harness writes four frames at 360x800 (`drills_en`, `module_en`, `vocab_en`,
+  `drills_ar`), not the ten-panel set in `store/art/current`. The store set is
+  not produced by this harness at all.
+- `test/goldens/` is not committed, so a run produces the frames and nothing
+  records them.
