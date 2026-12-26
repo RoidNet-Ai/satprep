@@ -237,5 +237,22 @@
   "skillWriting": "Writing",
   "@appName": {
     "description": "The app's own name, shown on the splash, in settings and in share text"
-  }
+  },
+  "allOpenCount": "{total} questions · all open",
+  "@allOpenCount": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "allCardsOpen": "{total} word cards · all open",
+  "@allCardsOpen": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "modulePoolNotePro": "Pro: questions come from every station."
 }
