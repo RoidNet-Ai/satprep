@@ -71,7 +71,7 @@ def run(form,W,H):
             x=(W*(i+0.5)/4)
             if rtl: x=W-x
             tap(x,H*tab_y)
-        start_y=([0.486,0.695] if locale=="ar" else [0.512,0.723]) if phone else [0.33,0.48]
+        start_y=([0.486,0.695] if locale=="ar" else [0.512,0.723]) if phone else ([0.20,0.29] if locale=="es" else [0.33,0.48])
         seed(locale)
         tap(W*0.20,H*0.235)  # dismiss possible ANR dialog (Wait); harmless otherwise
         shot(f"{base}/01_map.png")
@@ -80,7 +80,7 @@ def run(form,W,H):
         relaunch()
         tap(W//2,H*start_y[0])  # Reading start
         shot(f"{base}/03_reading.png")
-        tap(W//2,H*(0.42 if phone else 0.30))  # an answer option
+        tap(W//2,H*(0.50 if phone else 0.30))  # an answer option
         swipe(W//2,H*0.72,W//2,H*0.34)
         shot(f"{base}/05_solution.png")
         relaunch()
