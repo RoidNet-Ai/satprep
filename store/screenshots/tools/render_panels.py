@@ -61,7 +61,8 @@ def draw(row, capture_path):
         tw = d.textlength(row["pill"], font=f)
         d.text(((W - tw) / 2, 46), row["pill"], font=f, fill=YELLOW)
 
-    fh = _font(HEAD_SIZE)
+    fh = _font(row.get("head", HEAD_SIZE))
+    step = 91 if row.get("head", HEAD_SIZE) < 90 else 101
     words, lines, cur = row["caption"].split(), [], ""
     for word in words:
         trial = (cur + " " + word).strip()
@@ -71,7 +72,7 @@ def draw(row, capture_path):
             cur = trial
     lines.append(cur)
     for i, line in enumerate(lines):
-        d.text((178, 164 + i * 101), line, font=fh, fill=CREAM)
+        d.text((178, 164 + i * step), line, font=fh, fill=CREAM)
     d.rectangle([(568, 503), (722, 511)], fill=YELLOW)
 
     card = Image.new("RGB", (CARD_BOX[2] - CARD_BOX[0], CARD_BOX[3] - CARD_BOX[1]), CARD)

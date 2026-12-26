@@ -32,8 +32,11 @@ PANELS = [
      "question", PILL),
     ("04_writing", {"en": "question_en", "ar": "question_ar", "es": "question_en"},
      "question", PILL),
+    # 05_solution's caption is set smaller in the shipped panel: ink 182-254 and
+    # 273-345, so a 72px cap at 91px spacing, against 91/101 everywhere else.
+    # Measured, not a rule - the shipped design shrank this one caption.
     ("05_solution", {"en": "explanation_en", "ar": "explanation_en",
-                     "es": "explanation_en"}, "solution", ""),
+                     "es": "explanation_en"}, "solution", "", 79),
     ("08_plan", {"en": "plan_en", "ar": "plan_en", "es": "plan_en"}, "plan", ""),
     ("09_review", {"en": "question_answered_en", "ar": "question_answered_en",
                    "es": "question_answered_en"}, "review", ""),
@@ -63,7 +66,9 @@ def rows():
     """Every row with its caption resolved; refuses a missing caption."""
     caps = captions()
     out = []
-    for panel, captures, screen, pill in PANELS:
+    for row in PANELS:
+        panel, captures, screen, pill = row[0], row[1], row[2], row[3]
+        head = row[4] if len(row) > 4 else 100
         if screen not in SCREENS:
             raise SystemExit("panels: %s names screen %r, not in the closed list"
                              % (panel, screen))
@@ -73,5 +78,6 @@ def rows():
                 raise SystemExit("panels: %s has no %s caption in the manifest"
                                  % (panel, locale))
             out.append({"panel": panel, "capture": capture, "screen": screen,
-                        "pill": pill, "locale": locale, "caption": caption})
+                        "pill": pill, "locale": locale, "caption": caption,
+                        "head": head})
     return out
