@@ -4,10 +4,10 @@
 
 | Path under this folder | Per locale | Pixels |
 | --- | ---: | --- |
-| `phone/<locale>/` | 10 | 1290 × 2796 |
-| `small/<locale>/` | 10 | 1179 × 2556 |
-| `tablet/<locale>/` | 10 | 2048 × 2732 |
-| `play/<locale>/` | 8 screenshots | 1080 × 1920 |
+| `phone/<locale>/` | 6 | 1290 × 2796 |
+| `small/<locale>/` | 6 | 1179 × 2556 |
+| `tablet/<locale>/` | 6 | 2048 × 2732 |
+| `play/<locale>/` | 4 screenshots | 1080 × 1920 |
 | `play/<locale>/feature.png` | 1 | 1024 × 500 |
 | `promotional/<locale>/header.png` | 1 | 3840 × 1646 |
 | `promotional/<locale>/search.png` | 1 | 3840 × 2560 |
