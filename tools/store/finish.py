@@ -261,7 +261,30 @@ def verify():
     for off in ("ofrng2eb50f466d","ofrngf7f045606c"):
         d=rc(f"/v2/projects/proj343b7443/offerings/{off}/packages?limit=50")
         print("RC offering",off,[(p["lookup_key"],[x["store_identifier"] for x in p.get("products",[])]) for p in d.get("items",[])])
-if MODE=="fix_texts": fix_texts()
+
+def diag():
+    v=version(); vid=v["id"]; print("VERSION",vid,v["attributes"])
+    s,d=asc("GET",f"/v1/apps/{APP}/appInfos?limit=5")
+    for ai in d.get("data",[]):
+        print("APPINFO",ai["id"],ai["attributes"])
+        s2,d2=asc("GET",f"/v1/appInfos/{ai['id']}/ageRatingDeclaration")
+        print("AGERATING",s2,json.dumps(d2)[:500])
+        s2,d2=asc("GET",f"/v1/appInfos/{ai['id']}/primaryCategory")
+        print("CATEGORY",s2,json.dumps(d2)[:300])
+    s,d=asc("GET",f"/v1/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=50")
+    for l in d.get("data",[]):
+        a=l["attributes"]; print("LOC",a.get("locale"),{k:(len(v) if isinstance(v,str) else v) for k,v in a.items()})
+    s,d=asc("GET",f"/v1/apps/{APP}/reviewSubmissions?limit=10")
+    for r in d.get("data",[]): print("SUBMISSION",r["id"],r["attributes"])
+    s,d=asc("GET",f"/v1/appStoreVersions/{vid}/appStoreReviewDetail")
+    print("REVIEWDETAIL",s,json.dumps(d)[:600])
+    s,d=asc("GET",f"/v1/apps/{APP}/appPriceSchedule")
+    print("PRICESCHEDULE",s,json.dumps(d)[:300])
+    r=urllib.request.Request("https://api.revenuecat.com/v2/projects/proj343b7443/apps",headers={"Authorization":"Bearer "+os.environ["REVENUECAT_DEV_KEY"]})
+    apps=json.loads(urllib.request.urlopen(r).read())["items"]
+    for a in apps: print("RCAPP",a["id"],a.get("type"),sorted(a.keys()))
+if MODE=="diag": diag()
+elif MODE=="fix_texts": fix_texts()
 elif MODE=="apple_images": fix_texts(); apple_images()
 elif MODE=="attach": attach_and_notes(); availability()
 elif MODE=="submit_apple": submit_apple()
