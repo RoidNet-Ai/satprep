@@ -39,7 +39,7 @@ CARD_BOX = (137, 584, 1154, 2732)
 CARD_RADIUS = 72
 STROKE_W = 19
 PILL_SIZE = 44
-HEAD_SIZE = 96
+HEAD_SIZE = 100
 FONT_DIR = os.path.join(panels.ROOT, "assets", "fonts", "almarai")
 SET = os.path.join(panels.ROOT, "store", "art", "current", "phone")
 
@@ -62,8 +62,17 @@ def draw(row, capture_path):
         d.text(((W - tw) / 2, 46), row["pill"], font=f, fill=YELLOW)
 
     fh = _font(HEAD_SIZE)
-    d.text((137, 120), row["caption"], font=fh, fill=CREAM)
-    d.rectangle([(W / 2 - 100, 320), (W / 2 + 100, 330)], fill=YELLOW)
+    words, lines, cur = row["caption"].split(), [], ""
+    for word in words:
+        trial = (cur + " " + word).strip()
+        if d.textlength(trial, font=fh) > 860 and cur:
+            lines.append(cur); cur = word
+        else:
+            cur = trial
+    lines.append(cur)
+    for i, line in enumerate(lines):
+        d.text((178, 164 + i * 101), line, font=fh, fill=CREAM)
+    d.rectangle([(568, 503), (722, 511)], fill=YELLOW)
 
     card = Image.new("RGB", (CARD_BOX[2] - CARD_BOX[0], CARD_BOX[3] - CARD_BOX[1]), CARD)
     shot = Image.open(capture_path).convert("RGB")
@@ -85,39 +94,53 @@ def _structure(im):
     px = im.convert("RGB").load()
     w, h = im.size
     ys = [y for y in range(h) if px[w // 2, y] != GROUND]
-    card_top = next((y for y in range(h // 4, h) if abs(px[w // 2, y][0] - CARD[0]) < 12
-                     and abs(px[w // 2, y][2] - CARD[2]) < 18), None)
+    stroke = lambda p: abs(p[0] - STROKE[0]) < 14 and abs(p[1] - STROKE[1]) < 14 and abs(p[2] - STROKE[2]) < 14
+    card_top = next((y for y in range(h // 4, h) if stroke(px[w // 2, y])), None)
     xs = [x for x in range(w) if abs(px[x, h // 2][0] - CARD[0]) < 12]
-    ink = [y for y in range(40, 400)
-           if any(px[x, y] != GROUND and px[x, y] != RULE for x in range(0, w, 2))]
+    cream = lambda p: p[0] > 240 and p[1] > 235 and p[2] > 200
+    yellow = lambda p: p[0] > 230 and 180 < p[1] < 225 and p[2] < 120
+    ink = [y for y in range(120, 460) if sum(1 for x in range(0, w, 2) if cream(px[x, y])) > 3]
+    rule = [y for y in range(440, 560) if sum(1 for x in range(0, w, 2) if yellow(px[x, y])) > 3]
+    rule_x = [x for x in range(300, w) if rule and yellow(px[x, rule[len(rule) // 2]])]
     return {"card_top": card_top, "card_left": xs[0] if xs else None,
             "card_right": xs[-1] if xs else None,
-            "ink_top": ink[0] if ink else None, "ink_bottom": ink[-1] if ink else None}
+            "ink_top": ink[0] if ink else None, "ink_bottom": ink[-1] if ink else None,
+            "rule_top": rule[0] if rule else None, "rule_bottom": rule[-1] if rule else None,
+            "rule_left": rule_x[0] if rule_x else None, "rule_right": rule_x[-1] if rule_x else None}
 
 
 def check():
-    row = next(r for r in panels.rows() if r["panel"] == "03_reading" and r["locale"] == "en")
-    drawn = draw(row, os.path.join(panels.ROOT, "test", "goldens", row["capture"] + ".png"))
-    shipped = Image.open(os.path.join(SET, "en", "03_reading.png"))
+    bad_all = []
+    for row in panels.rows():
+        if row["locale"] != "en":
+            continue
+        drawn = draw(row, os.path.join(panels.ROOT, "test", "goldens", row["capture"] + ".png"))
+        shipped = Image.open(os.path.join(SET, "en", row["panel"] + ".png"))
+        bad = _diff(row["panel"], drawn, shipped)
+        print(("ok   " if not bad else "DRIFT") + " " + row["panel"])
+        bad_all.extend(bad)
+    if bad_all:
+        print("DRIFT:")
+        for x in bad_all:
+            print("  -", x)
+        return 1
+    print("check: all six panels match the committed design")
+    return 0
+
+
+def _diff(name, drawn, shipped):
     a, b = _structure(drawn), _structure(shipped)
-    print("drawn  ", a)
-    print("shipped", b)
+
     bad = []
     if drawn.size != shipped.size:
         bad.append("canvas %s vs %s" % (drawn.size, shipped.size))
     for k in ("card_top", "card_left", "card_right"):
         if a[k] is None or b[k] is None or abs(a[k] - b[k]) > 2:
             bad.append("%s %s vs %s" % (k, a[k], b[k]))
-    for k in ("ink_top", "ink_bottom"):
-        if a[k] is None or b[k] is None or abs(a[k] - b[k]) > 24:
-            bad.append("%s %s vs %s" % (k, a[k], b[k]))
-    if bad:
-        print("DRIFT:")
-        for x in bad:
-            print("  -", x)
-        return 1
-    print("check: design matches the committed panel")
-    return 0
+    for k in ("ink_top", "ink_bottom", "rule_top", "rule_left", "rule_right"):
+        if a[k] is None or b[k] is None or abs(a[k] - b[k]) > 4:
+            bad.append("%s %s %s vs %s" % (name, k, a[k], b[k]))
+    return bad
 
 
 def draw_all(out):
