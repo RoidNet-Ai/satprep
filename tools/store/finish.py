@@ -139,6 +139,8 @@ def submit_apple():
     items=[("appStoreVersion","appStoreVersions",vid)]
     s,d=asc("GET",f"/v1/apps/{APP}/subscriptionGroups?limit=5")
     for g in d["data"]:
+        s2,d2=asc("GET",f"/v1/subscriptionGroups/{g['id']}/versions?limit=5")
+        for ver in d2.get("data",[]): items.append(("subscriptionGroupVersion","subscriptionGroupVersions",ver["id"]))
         s2,d2=asc("GET",f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
         for x in d2["data"]:
             if x["attributes"]["productId"].endswith("pro_yearly_offer") and x["attributes"].get("groupLevel")!=1:
@@ -239,6 +241,8 @@ def verify():
     # Apple prices
     s,d=asc("GET",f"/v1/apps/{APP}/subscriptionGroups?limit=5")
     for g in d["data"]:
+        s2,d2=asc("GET",f"/v1/subscriptionGroups/{g['id']}/versions?limit=5")
+        for ver in d2.get("data",[]): items.append(("subscriptionGroupVersion","subscriptionGroupVersions",ver["id"]))
         s2,d2=asc("GET",f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
         for x in d2["data"]:
             s3,d3=asc("GET",f"/v1/subscriptions/{x['id']}/prices?limit=200&include=subscriptionPricePoint")
@@ -316,6 +320,8 @@ def diag():
 
     s,d=asc("GET",f"/v1/apps/{APP}/subscriptionGroups?limit=5")
     for g in d["data"]:
+        s2,d2=asc("GET",f"/v1/subscriptionGroups/{g['id']}/versions?limit=5")
+        for ver in d2.get("data",[]): items.append(("subscriptionGroupVersion","subscriptionGroupVersions",ver["id"]))
         s2,d2=asc("GET",f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
         for x in d2["data"]:
             print("SUB",x["id"],x["attributes"])
