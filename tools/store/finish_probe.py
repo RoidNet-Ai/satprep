@@ -14,7 +14,9 @@ def asc(path):
         return e.code,{"err":e.read().decode()[:500]}
 def show(label,path,fields=None):
     s,d=asc(path); print(f"\nASC {label} {s}")
-    for it in d.get("data",[]) if isinstance(d,dict) else []:
+    items=d.get("data",[]) if isinstance(d,dict) else []
+    if isinstance(items,dict): items=[items]
+    for it in items:
         a=it.get("attributes",{})
         print(" ",it["id"],{k:a.get(k) for k in fields} if fields else a)
     if s>=400: print(" ",d)
