@@ -216,7 +216,7 @@ def play_submit():
     notes={"en-US":"Score Quest map with Reading and Writing stations, worked solutions and word cards. Latin digits everywhere.",
            "ar":"خريطة مهمة النتيجة مع محطتي القراءة والكتابة وحلول مشروحة وبطاقات مفردات.",
            "es-419":"Mapa Misión Puntaje con estaciones de lectura y escritura, soluciones paso a paso y tarjetas."}
-    body={"track":"production","releases":[{"name":"1.2.2","versionCodes":[code],"status":"completed",
+    body={"track":"production","releases":[{"name":"1.2.2","versionCodes":[code],"status":"draft",
       "releaseNotes":[{"language":k,"text":v} for k,v in notes.items()]}]}
     r=ps.put(f"{BASE}/edits/{eid}/tracks/production",json=body)
     print("track",r.status_code,r.text[:300])
