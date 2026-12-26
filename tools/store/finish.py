@@ -119,35 +119,45 @@ def availability():
 def submit_apple():
     if not attach_and_notes(): return
     availability()
+    # free app pricing (required for submission)
+    s,d=asc("GET",f"/v1/apps/{APP}/appPricePoints?filter[territory]=USA&limit=5")
+    free=[x["id"] for x in d["data"] if float(x["attributes"]["customerPrice"])==0][0]
+    s,d=asc("POST","/v1/appPriceSchedules",{"data":{"type":"appPriceSchedules",
+      "relationships":{"app":{"data":{"type":"apps","id":APP}},
+        "baseTerritory":{"data":{"type":"territories","id":"USA"}},
+        "manualPrices":{"data":[{"type":"appPrices","id":"${price1}"}]}}},
+      "included":[{"type":"appPrices","id":"${price1}","attributes":{"startDate":None},
+        "relationships":{"appPricePoint":{"data":{"type":"appPricePoints","id":free}}}}]})
+    print("price schedule free",s,json.dumps(d)[:300])
     v=version(); vid=v["id"]
-    s,d=asc("POST","/v1/reviewSubmissions",{"data":{"type":"reviewSubmissions",
-      "attributes":{"platform":"IOS"},"relationships":{"app":{"data":{"type":"apps","id":APP}}}}})
-    print("create submission",s,json.dumps(d)[:300])
-    if s>=400:
-        s,d=asc("GET",f"/v1/apps/{APP}/reviewSubmissions?limit=10&filter[state]=READY_FOR_REVIEW")
-        print("existing",s,[(x["id"],x["attributes"]["state"]) for x in d.get("data",[])])
-        if not d.get("data"): return
-        sub=d["data"][0]["id"]
-    else: sub=d["data"]["id"]
-    items=[("appStoreVersion",vid)]
+    s,d=asc("GET",f"/v1/apps/{APP}/reviewSubmissions?limit=10&filter[state]=READY_FOR_REVIEW")
+    if d.get("data"): sub=d["data"][0]["id"]; print("reuse submission",sub)
+    else:
+        s,d=asc("POST","/v1/reviewSubmissions",{"data":{"type":"reviewSubmissions",
+          "attributes":{"platform":"IOS"},"relationships":{"app":{"data":{"type":"apps","id":APP}}}}})
+        print("create submission",s,json.dumps(d)[:200]); sub=d["data"]["id"]
+    items=[("appStoreVersion","appStoreVersions",vid)]
     s,d=asc("GET",f"/v1/apps/{APP}/subscriptionGroups?limit=5")
     for g in d["data"]:
-        items.append(("subscriptionGroup",g["id"]))
         s2,d2=asc("GET",f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
-        for x in d2["data"]: items.append(("subscription",x["id"]))
+        for x in d2["data"]:
+            s3,d3=asc("GET",f"/v1/subscriptions/{x['id']}/versions?limit=5")
+            for ver in d3.get("data",[]): items.append(("subscriptionVersion","subscriptionVersions",ver["id"]))
     s,d=asc("GET",f"/v1/apps/{APP}/inAppPurchasesV2?limit=50")
-    for x in d["data"]: items.append(("inAppPurchaseV2",x["id"]))
-    for typ,iid in items:
+    for x in d["data"]:
+        s3,d3=asc("GET",f"/v2/inAppPurchases/{x['id']}/versions?limit=5")
+        for ver in d3.get("data",[]): items.append(("inAppPurchaseVersion","inAppPurchaseVersions",ver["id"]))
+    for typ,plural,iid in items:
         s,d=asc("POST","/v1/reviewSubmissionItems",{"data":{"type":"reviewSubmissionItems",
           "relationships":{"reviewSubmission":{"data":{"type":"reviewSubmissions","id":sub}},
-                           typ:{"data":{"type":typ+"s" if typ!="inAppPurchaseV2" else "inAppPurchases", "id":iid}}}}})
-        print("item",typ,iid,s,json.dumps(d)[:220] if s>=400 else "")
+                           typ:{"data":{"type":plural,"id":iid}}}}})
+        print("item",typ,iid,s,json.dumps(d)[:300] if s>=400 else "")
     s,d=asc("PATCH",f"/v1/reviewSubmissions/{sub}",{"data":{"type":"reviewSubmissions","id":sub,
       "attributes":{"submitted":True}}})
-    print("SUBMIT",s,json.dumps(d)[:400])
+    print("SUBMIT",s,json.dumps(d)[:500])
     time.sleep(5)
     s,d=asc("GET",f"/v1/reviewSubmissions/{sub}")
-    print("submission readback",d["data"]["attributes"])
+    print("submission readback",sub,d["data"]["attributes"])
     s,d=asc("GET",f"/v1/reviewSubmissions/{sub}/items?limit=50")
     for it in d.get("data",[]): print(" item state",it["attributes"])
     v=version(); print("version state",v["attributes"]["appStoreState"],v["attributes"]["releaseType"])
