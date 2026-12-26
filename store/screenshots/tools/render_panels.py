@@ -94,8 +94,19 @@ def _structure(im):
     px = im.convert("RGB").load()
     w, h = im.size
     ys = [y for y in range(h) if px[w // 2, y] != GROUND]
-    stroke = lambda p: abs(p[0] - STROKE[0]) < 14 and abs(p[1] - STROKE[1]) < 14 and abs(p[2] - STROKE[2]) < 14
-    card_top = next((y for y in range(h // 4, h) if stroke(px[w // 2, y])), None)
+    # The card's top is the first row below the caption whose dark run spans the
+    # card's width. Scanning a single column finds the capture's own border inside
+    # the card instead - measuring the thing inside the thing.
+    dark = lambda p: p[0] < 80 and p[1] < 70 and p[2] < 95
+    card_top = None
+    for y in range(450, 1400):
+        run = best = 0
+        for x in range(0, w, 2):
+            run = run + 2 if dark(px[x, y]) else 0
+            best = max(best, run)
+        if best > 700 and not dark(px[20, y]) and not dark(px[w - 20, y]):
+            card_top = y
+            break
     xs = [x for x in range(w) if abs(px[x, h // 2][0] - CARD[0]) < 12]
     cream = lambda p: p[0] > 240 and p[1] > 235 and p[2] > 200
     yellow = lambda p: p[0] > 230 and 180 < p[1] < 225 and p[2] < 120
