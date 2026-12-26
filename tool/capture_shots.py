@@ -59,48 +59,43 @@ def seed(locale):
     launch()
 def launch():
     adb("shell","monkey","-p",PKG,"-c","android.intent.category.LAUNCHER","1")
-    time.sleep(7)
+    time.sleep(14)
 def relaunch():
     adb("shell","am","force-stop",PKG); time.sleep(1); launch()
 def run(form,W,H):
+    phone=(form=="phone")
+    start_y=[0.512,0.723] if phone else [0.33,0.48]
+    tab_y=0.95 if phone else 0.94
     for locale in ("en","ar","es"):
-        t=L[locale]; base=f"{OUT}/{form}/{locale}"
+        base=f"{OUT}/{form}/{locale}"; rtl=(locale=="ar")
+        def tab(i):  # 0 map 1 vocab 2 module 3 plan
+            x=(W*(i+0.5)/4)
+            if rtl: x=W-x
+            tap(x,H*tab_y)
         seed(locale)
         shot(f"{base}/01_map.png")
-        swipe(W//2,H*0.75,W//2,H*0.25)   # stations lower
+        swipe(W//2,H*0.72,W//2,H*0.28)
         shot(f"{base}/02_stations.png")
-        swipe(W//2,H*0.25,W//2,H*0.85); swipe(W//2,H*0.25,W//2,H*0.85)
-        tap_text(t["start"],0,"start reading")
+        relaunch()
+        tap(W//2,H*start_y[0])  # Reading start
         shot(f"{base}/03_reading.png")
-        # answer first option: tap row of "A" chip
-        b=find("A")
-        if b: tap(W//2,(b[1]+b[3])//2)
-        else: tap(W//2,H*0.62)
-        swipe(W//2,H*0.7,W//2,H*0.35)
+        tap(W//2,H*0.58)        # an answer option
+        swipe(W//2,H*0.72,W//2,H*0.34)
         shot(f"{base}/05_solution.png")
-        relaunch()  # runner has no close; restart returns to map
-        # writing: scroll a little, first visible Start after reading card
-        swipe(W//2,H*0.75,W//2,H*0.42)
-        tap_text(t["start"],0,"start writing-ish")
+        relaunch()
+        tap(W//2,H*start_y[1])  # Writing start
         shot(f"{base}/04_writing.png")
         relaunch()
-        tap_text(t["vocab"],0,"tab vocab")
-        shot(f"{base}/06_vocab.png")
-        tap(W//2,H*0.45)
-        shot(f"{base}/07_vocab_flip.png")
-        tap_text(t["plan"],0,"tab plan")
-        shot(f"{base}/08_plan.png")
-        tap_text(t["map"],0,"tab map")
-        # scroll to bottom for review card
-        for _ in range(4): swipe(W//2,H*0.8,W//2,H*0.2)
-        if tap_text(t["review"],0,"review"):
-            shot(f"{base}/09_review.png")
-            relaunch()
-        else:
-            shot(f"{base}/09_review.png")
-        tap_text(t["module"],0,"tab module")
-        shot(f"{base}/11_module_intro.png")
-        tap_text(t["startmod"],0,"start module")
+        tab(1); shot(f"{base}/06_vocab.png")
+        tap(W//2,H*0.45); shot(f"{base}/07_vocab_flip.png")
+        tab(3); shot(f"{base}/08_plan.png")
+        tab(0)
+        for _ in range(4): swipe(W//2,H*0.78,W//2,H*0.22)
+        tap(W//2,H*0.885)       # review mistakes card
+        shot(f"{base}/09_review.png")
+        relaunch()
+        tab(2); shot(f"{base}/11_module_intro.png")
+        tap(W//2,H*0.60)        # start module button area
         shot(f"{base}/10_timed.png")
 if __name__=="__main__":
     adb("install","-r","build/app/outputs/flutter-apk/app-debug.apk")
