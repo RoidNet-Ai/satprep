@@ -291,6 +291,15 @@ def diag():
                        "appStoreVersion":{"data":{"type":"appStoreVersions","id":vid}}}}})
     print("ADDVERSION",s,json.dumps(d)[:1200])
     for a in apps: print("RCNESTED",a["id"],{k:(sorted(v.keys()) if isinstance(v,dict) else v) for k,v in a.items() if k not in ("id","name","object","project_id","created_at")})
+
+    for path in ("/v2/projects/proj343b7443/apps/app696e3da94c/public_api_keys","/v2/projects/proj343b7443/apps/app696e3da94c/api_keys","/v2/projects/proj343b7443/api_keys"):
+        try:
+            r=urllib.request.Request("https://api.revenuecat.com"+path,headers={"Authorization":"Bearer "+os.environ["REVENUECAT_DEV_KEY"]})
+            d=json.loads(urllib.request.urlopen(r).read())
+            print("RCKEYS",path,json.dumps(d)[:400].replace("goog_","goog_***"))
+        except Exception as e: print("RCKEYS",path,"ERR",e)
+    s,d=asc("GET",f"/v1/apps/{APP}/appPricePoints?filter[territory]=USA&limit=5")
+    print("PRICEPOINTS",s,[(x["id"],x["attributes"]) for x in d.get("data",[])])
     for a in apps: print("RCAPP",a["id"],a.get("type"),sorted(a.keys()))
 if MODE=="diag": diag()
 elif MODE=="fix_texts": fix_texts()
