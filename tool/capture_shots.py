@@ -50,14 +50,18 @@ def seed(locale):
 <set name="flutter.sat_known">{known}</set>
 <set name="flutter.sat_acc">{acc}</set>
 </map>"""
+    import base64
     adb("shell","am","force-stop",PKG)
     adb("shell","pm","clear",PKG)
-    open("/tmp/prefs.xml","w").write(xml)
-    adb("push","/tmp/prefs.xml","/sdcard/prefs.xml")
-    r=adb("shell",f"run-as {PKG} sh -c 'mkdir -p shared_prefs && cp /sdcard/prefs.xml shared_prefs/FlutterSharedPreferences.xml && ls -la shared_prefs'")
-    print("seed",locale,r.stdout.strip()[-200:],r.stderr.strip()[-200:])
+    b64=base64.b64encode(xml.encode()).decode()
+    r=adb("shell",f"run-as {PKG} sh -c 'mkdir -p shared_prefs && echo {b64} | base64 -d > shared_prefs/FlutterSharedPreferences.xml && cat shared_prefs/FlutterSharedPreferences.xml'")
+    print("seed",locale,"OK" if "is_premium" in r.stdout else r.stdout[-200:]+r.stderr[-200:])
+    launch()
+def launch():
     adb("shell","monkey","-p",PKG,"-c","android.intent.category.LAUNCHER","1")
-    time.sleep(6)
+    time.sleep(7)
+def relaunch():
+    adb("shell","am","force-stop",PKG); time.sleep(1); launch()
 def run(form,W,H):
     for locale in ("en","ar","es"):
         t=L[locale]; base=f"{OUT}/{form}/{locale}"
@@ -74,12 +78,12 @@ def run(form,W,H):
         else: tap(W//2,H*0.62)
         swipe(W//2,H*0.7,W//2,H*0.35)
         shot(f"{base}/05_solution.png")
-        adb("shell","input","keyevent","4"); time.sleep(1.5)  # back to map
+        relaunch()  # runner has no close; restart returns to map
         # writing: scroll a little, first visible Start after reading card
         swipe(W//2,H*0.75,W//2,H*0.42)
         tap_text(t["start"],0,"start writing-ish")
         shot(f"{base}/04_writing.png")
-        adb("shell","input","keyevent","4"); time.sleep(1.5)
+        relaunch()
         tap_text(t["vocab"],0,"tab vocab")
         shot(f"{base}/06_vocab.png")
         tap(W//2,H*0.45)
@@ -91,7 +95,7 @@ def run(form,W,H):
         for _ in range(4): swipe(W//2,H*0.8,W//2,H*0.2)
         if tap_text(t["review"],0,"review"):
             shot(f"{base}/09_review.png")
-            adb("shell","input","keyevent","4"); time.sleep(1.5)
+            relaunch()
         else:
             shot(f"{base}/09_review.png")
         tap_text(t["module"],0,"tab module")
