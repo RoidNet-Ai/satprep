@@ -325,7 +325,9 @@ class _Station extends StatelessWidget {
                         ),
                       ),
                       Text(
-                        '${l10n.freeOfTotal(open, total)} · ${l10n.lockedCount(locked)}',
+                        locked == 0
+                            ? l10n.allOpenCount(total)
+                            : '${l10n.freeOfTotal(open, total)} · ${l10n.lockedCount(locked)}',
                         style: const TextStyle(
                           fontSize: 14,
                           fontWeight: FontWeight.bold,
