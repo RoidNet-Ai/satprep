@@ -71,7 +71,7 @@ def run(form,W,H):
             x=(W*(i+0.5)/4)
             if rtl: x=W-x
             tap(x,H*tab_y)
-        start_y=([0.486,0.695] if locale=="ar" else [0.512,0.723]) if phone else ([0.20,0.29] if locale=="es" else [0.33,0.48])
+        start_y=([0.486,0.695] if locale=="ar" else [0.512,0.723]) if phone else ([0.355,0.50] if locale=="es" else [0.33,0.48])
         seed(locale)
         tap(W*0.20,H*0.235)  # dismiss possible ANR dialog (Wait); harmless otherwise
         shot(f"{base}/01_map.png")
