@@ -282,6 +282,15 @@ def diag():
     print("PRICESCHEDULE",s,json.dumps(d)[:300])
     r=urllib.request.Request("https://api.revenuecat.com/v2/projects/proj343b7443/apps",headers={"Authorization":"Bearer "+os.environ["REVENUECAT_DEV_KEY"]})
     apps=json.loads(urllib.request.urlopen(r).read())["items"]
+
+    s,d=asc("GET",f"/v1/apps/{APP}")
+    print("APP",s,d.get("data",{}).get("attributes"))
+    sub="a2ee1b73-e8e7-4ffa-b9b4-ce95b6fd5f45"
+    s,d=asc("POST","/v1/reviewSubmissionItems",{"data":{"type":"reviewSubmissionItems",
+      "relationships":{"reviewSubmission":{"data":{"type":"reviewSubmissions","id":sub}},
+                       "appStoreVersion":{"data":{"type":"appStoreVersions","id":vid}}}}})
+    print("ADDVERSION",s,json.dumps(d)[:1200])
+    for a in apps: print("RCNESTED",a["id"],{k:(sorted(v.keys()) if isinstance(v,dict) else v) for k,v in a.items() if k not in ("id","name","object","project_id","created_at")})
     for a in apps: print("RCAPP",a["id"],a.get("type"),sorted(a.keys()))
 if MODE=="diag": diag()
 elif MODE=="fix_texts": fix_texts()
