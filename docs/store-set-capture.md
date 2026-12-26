@@ -129,3 +129,21 @@ its four options stay in English. That is correct bidi rendering of English cont
 not a broken frame. Anyone promising an Arabic listing for this app should read this
 first: there is no Arabic question content to show.
 
+
+## For whoever builds the composer
+
+Two things are already settled, so they do not get decided again:
+
+- **The caption is the manifest's alt text.** `store/art/current/manifest.json` holds
+  the copy for every panel, per locale. The composer reads it; it does not restate it.
+  A caption written twice is a caption that will disagree with itself. If the copy
+  changes, change the manifest and redraw.
+- **Rejected panels stay out of `fastlane/`.** Deliver walks
+  `fastlane/screenshots/<locale>/` and treats every folder there as a locale, so
+  rejected art parked under that path can be uploaded as one. That is why the four
+  free-claim panels live in `store/art/current/rejected/`.
+
+The pattern to follow is ielts's composer: a panel table that names the capture, the
+caption, the locale and the screen, plus a renderer with a `--check` that redraws one
+committed panel and refuses if the design has drifted. `--check` green comes before
+anything is drawn.
