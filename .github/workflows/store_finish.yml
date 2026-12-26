@@ -34,10 +34,9 @@ jobs:
           if [ -z "$RC_ANDROID_KEY" ]; then
             RC_ANDROID_KEY=$(python3 - <<'PYEOF'
           import os, json, urllib.request
-          req=urllib.request.Request("https://api.revenuecat.com/v2/projects/proj343b7443/apps",headers={"Authorization":"Bearer "+os.environ["REVENUECAT_DEV_KEY"]})
-          apps=json.load(urllib.request.urlopen(req))["items"]
-          app=[a for a in apps if a["id"]=="app696e3da94c"][0]
-          print(app.get("public_api_key") or app.get("api_key") or "")
+          req=urllib.request.Request("https://api.revenuecat.com/v2/projects/proj343b7443/apps/app696e3da94c/public_api_keys",headers={"Authorization":"Bearer "+os.environ["REVENUECAT_DEV_KEY"]})
+          items=json.load(urllib.request.urlopen(req))["items"]
+          print(items[0]["key"] if items else "")
           PYEOF
           )
           fi
