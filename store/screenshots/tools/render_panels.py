@@ -176,15 +176,73 @@ def draw_all(out):
     print("wrote manifest with %d entries" % len(entries))
 
 
+PLAY = {"en": "en-US", "ar": "ar", "es": "es-419"}
+
+
+def ship():
+    """Write the set and the Play slot from one frame list, in one run.
+
+    A hand copy between the two paths is how a set and its shipping path drift
+    apart, so this is the only way they are written: store/art/current/phone/<locale>/
+    plus fastlane/metadata/android/<locale>/images/phoneScreenshots/NN.png, numbered
+    in the table's order. Gated behind SHIPPED=1 so a casual run cannot replace art
+    a store would ship.
+    """
+    import shutil
+    if os.environ.get("SHIPPED") != "1":
+        raise SystemExit("ship: set SHIPPED=1 to write the set and the Play slot")
+    rows = panels.rows()
+    entries = []
+    by_locale = {}
+    for row in rows:
+        cap = os.path.join(panels.ROOT, "test", "goldens", row["capture"] + ".png")
+        if not os.path.exists(cap):
+            raise SystemExit("ship: capture missing for %s: %s" % (row["panel"], cap))
+        rel = "store/art/current/phone/%s/%s.png" % (row["locale"], row["panel"])
+        path = os.path.join(panels.ROOT, rel)
+        im = draw(row, cap)
+        im.save(path, "PNG", compress_level=3)
+        entries.append({"path": rel, "locale": row["locale"], "format": "phone",
+                        "width": im.width, "height": im.height, "alt": row["caption"]})
+        by_locale.setdefault(row["locale"], []).append((row["panel"], path))
+
+    manifest = os.path.join(panels.ROOT, "store", "art", "current", "manifest.json")
+    with open(manifest, encoding="utf-8") as fh:
+        old = json.load(fh)
+    out = [e for e in old if e.get("format") != "phone"] + entries
+    with open(manifest, "w", encoding="utf-8") as fh:
+        json.dump(out, fh, indent=2, ensure_ascii=False)
+        fh.write("\n")
+
+    for locale, items in sorted(by_locale.items()):
+        play = PLAY.get(locale)
+        slot = os.path.join(panels.ROOT, "fastlane", "metadata", "android", play or "",
+                            "images", "phoneScreenshots")
+        if not play or not os.path.isdir(slot):
+            print("ship: no Play slot for %s, left alone" % locale)
+            continue
+        for f in os.listdir(slot):
+            if f.endswith(".png"):
+                os.remove(os.path.join(slot, f))
+        for i, (panel, src) in enumerate(sorted(items), 1):
+            shutil.copyfile(src, os.path.join(slot, "%02d.png" % i))
+        print("ship: %s -> %s (%d panels)" % (locale, play, len(items)))
+    print("ship: %d phone entries, %d in the manifest" % (len(entries), len(out)))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--out")
+    ap.add_argument("--ship", action="store_true")
     args = ap.parse_args()
     if args.check:
         sys.exit(check())
     if args.out:
         draw_all(args.out)
+        return
+    if args.ship:
+        ship()
         return
     ap.error("nothing to do: pass --check or --out DIR")
 

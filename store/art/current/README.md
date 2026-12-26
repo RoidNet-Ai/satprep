@@ -36,6 +36,7 @@ from its own rows, so the copy has one source.
 
 The Play slot mirrors this folder: `fastlane/metadata/android/{en-US,ar}/images/phoneScreenshots/`
 holds the same six panels, in the same order, copied from `phone/<locale>/`. A release
-run takes its screenshots from there, so if the two disagree the old art ships. They are
-copied by hand for now; the composer writes this folder, not that one. Committing to
-`fastlane/` is not publishing - the upload is still a separate, deliberate step.
+run takes its screenshots from there, so if the two disagree the old art ships. The composer writes both in one run: `SHIPPED=1 python3 store/screenshots/tools/render_panels.py --ship`
+writes this folder, the manifest and the Play slot from one frame list, so the two cannot
+drift apart. Without `SHIPPED=1` it refuses, so a casual run cannot replace art a store
+would ship. Committing to `fastlane/` is not publishing - the upload stays a deliberate step.
