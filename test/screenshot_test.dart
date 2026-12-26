@@ -190,4 +190,12 @@ void main() {
   });
 
   
-  }
+  
+  testWidgets('screenshot: Vocab card back AR', (tester) async {
+    // The bidi proof frame: the card back carries an English definition and an
+    // English example sentence inside an Arabic paragraph, so terminal punctuation
+    // is where the defect shows.
+    await _shoot(tester, const VocabPage(), 'vocab_back_ar.png',
+        locale: const Locale('ar'), tapText: 'abate');
+  });
+}
