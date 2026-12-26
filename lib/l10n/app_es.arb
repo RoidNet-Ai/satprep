@@ -234,5 +234,22 @@
   "closeOffer": "No, gracias",
   "@closeOffer": {},
   "skillReading": "Lectura",
-  "skillWriting": "Escritura"
+  "skillWriting": "Escritura",
+  "allOpenCount": "{total} preguntas · todo abierto",
+  "@allOpenCount": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "allCardsOpen": "{total} tarjetas · todo abierto",
+  "@allCardsOpen": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "modulePoolNotePro": "Pro: las preguntas vienen de todas las estaciones."
 }
