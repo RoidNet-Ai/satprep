@@ -11,6 +11,12 @@ import 'package:satprep/core/theme/app_theme.dart';
 import 'package:satprep/features/vocab/presentation/pages/vocab_page.dart';
 import 'package:satprep/features/quiz/presentation/pages/module_page.dart';
 import 'package:satprep/features/quiz/presentation/pages/drills_page.dart';
+import 'package:satprep/features/quiz/presentation/widgets/sat_runner.dart';
+import 'package:satprep/features/quiz/data/sat_bank.dart';
+import 'package:satprep/features/quiz/data/sat_model.dart';
+import 'package:satprep/features/plan/presentation/pages/plan_page.dart';
+import 'package:satprep/features/settings/presentation/pages/settings_page.dart';
+import 'package:satprep/features/onboarding/presentation/pages/onboarding_page.dart';
 import 'package:satprep/l10n/app_localizations.dart';
 
 /// Store screenshots: run `flutter test --update-goldens test/screenshot_test.dart`,
@@ -73,6 +79,7 @@ Widget _wrap(Widget child, Locale locale) {
         GlobalCupertinoLocalizations.delegate,
       ],
       theme: AppTheme.light,
+      debugShowCheckedModeBanner: false,
       home: Scaffold(body: child),
     ),
   );
@@ -83,6 +90,9 @@ Future<void> _shoot(
   Widget page,
   String name, {
   Locale locale = const Locale('en'),
+  String? tapText,
+  int tapCount = 1,
+  double scrollBy = 0,
 }) async {
   if (!_fontsLoaded) {
     fail('screenshots: $name was drawn before the harness fonts loaded');
@@ -92,7 +102,19 @@ Future<void> _shoot(
   addTearDown(tester.view.reset);
   await tester.pumpWidget(_wrap(page, locale));
   await tester.pump(const Duration(milliseconds: 300));
-  await expectLater(find.byType(Scaffold), matchesGoldenFile('goldens/$name'));
+  if (tapText != null) {
+    for (var i = 0; i < tapCount; i++) {
+      await tester.tap(find.text(tapText).first);
+      await tester.pump(const Duration(milliseconds: 500));
+    }
+  }
+  if (scrollBy != 0) {
+    await tester.drag(find.byType(Scrollable).first, Offset(0, -scrollBy));
+    await tester.pump(const Duration(milliseconds: 400));
+  }
+  // The app, not the Scaffold: a Scaffold golden is captured at its logical
+  // size (360x800 here) and is too small to compose a store panel from.
+  await expectLater(find.byType(MaterialApp), matchesGoldenFile('goldens/$name'));
 }
 
 void main() {
@@ -105,7 +127,7 @@ void main() {
       // station on the map is open far enough to look like a place you can
       // work in. Without this both stations on the frame read "65 locked" and
       // the store image says the app is a paywall with a demo attached.
-      'rewarded_reading': 30,
+      'rewarded_reading': 100,
     });
     await _loadFonts();
     _fontsLoaded = true;
@@ -131,4 +153,41 @@ void main() {
       locale: const Locale('ar'),
     );
   });
-}
+
+  testWidgets('screenshot: Question EN', (tester) async {
+    final qs = satBySkill(SatSkill.reading).take(5).toList();
+    await _shoot(tester, SatRunner(questions: qs), 'question_en.png');
+  });
+
+  testWidgets('screenshot: Question AR', (tester) async {
+    final qs = satBySkill(SatSkill.reading).take(5).toList();
+    await _shoot(tester, SatRunner(questions: qs), 'question_ar.png',
+        locale: const Locale('ar'));
+  });
+
+  testWidgets('screenshot: Plan EN', (tester) async {
+    await _shoot(tester, const PlanPage(), 'plan_en.png');
+  });
+
+  testWidgets('screenshot: Settings EN', (tester) async {
+    await _shoot(tester, const SettingsPage(), 'settings_en.png');
+  });
+
+  testWidgets('screenshot: Onboarding EN', (tester) async {
+    await _shoot(tester, const OnboardingPage(), 'onboarding_en.png');
+  });
+
+  testWidgets('screenshot: Question answered EN', (tester) async {
+    final qs = satBySkill(SatSkill.reading).take(5).toList();
+    await _shoot(tester, SatRunner(questions: qs), 'question_answered_en.png',
+        tapText: qs.first.options[0]);
+  });
+
+  testWidgets('screenshot: Explanation EN', (tester) async {
+    final qs = satBySkill(SatSkill.reading).take(5).toList();
+    await _shoot(tester, SatRunner(questions: qs), 'explanation_en.png',
+        tapText: qs.first.options[0], scrollBy: 620);
+  });
+
+  
+  }
