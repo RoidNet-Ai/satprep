@@ -157,7 +157,7 @@ def submit_apple():
         print("item",typ,iid,s,json.dumps(d)[:300] if s>=400 else "")
     s,d=asc("PATCH",f"/v1/reviewSubmissions/{sub}",{"data":{"type":"reviewSubmissions","id":sub,
       "attributes":{"submitted":True}}})
-    print("SUBMIT",s,json.dumps(d)[:500])
+    print("SUBMIT",s,json.dumps(d)[:2500])
     time.sleep(5)
     s,d=asc("GET",f"/v1/reviewSubmissions/{sub}")
     print("submission readback",sub,d["data"]["attributes"])
