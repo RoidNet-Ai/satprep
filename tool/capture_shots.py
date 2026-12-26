@@ -59,7 +59,7 @@ def seed(locale):
     launch()
 def launch():
     adb("shell","monkey","-p",PKG,"-c","android.intent.category.LAUNCHER","1")
-    time.sleep(14)
+    time.sleep(22)
 def relaunch():
     adb("shell","am","force-stop",PKG); time.sleep(1); launch()
 def run(form,W,H):
@@ -79,7 +79,7 @@ def run(form,W,H):
         relaunch()
         tap(W//2,H*start_y[0])  # Reading start
         shot(f"{base}/03_reading.png")
-        tap(W//2,H*0.58)        # an answer option
+        tap(W//2,H*(0.42 if phone else 0.30))  # an answer option
         swipe(W//2,H*0.72,W//2,H*0.34)
         shot(f"{base}/05_solution.png")
         relaunch()
@@ -91,11 +91,11 @@ def run(form,W,H):
         tab(3); shot(f"{base}/08_plan.png")
         tab(0)
         for _ in range(4): swipe(W//2,H*0.78,W//2,H*0.22)
-        tap(W//2,H*0.885)       # review mistakes card
+        tap(W//2,H*(0.82 if phone else 0.87))  # review mistakes card
         shot(f"{base}/09_review.png")
         relaunch()
         tab(2); shot(f"{base}/11_module_intro.png")
-        tap(W//2,H*0.60)        # start module button area
+        tap(W//2,H*(0.66 if phone else 0.60))  # start module button
         shot(f"{base}/10_timed.png")
 if __name__=="__main__":
     adb("install","-r","build/app/outputs/flutter-apk/app-debug.apk")
