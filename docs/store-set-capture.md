@@ -61,3 +61,71 @@ Two other things found while trying:
   not produced by this harness at all.
 - `test/goldens/` is not committed, so a run produces the frames and nothing
   records them.
+
+## What ships, decided 26 Dec 2026
+
+The composed set at `store/art/current/phone/` is ten panels. Four of them print a
+free claim and are dropped, which leaves six. Six strong study screens beat eight
+with two weak ones. This is the owner's decision, recorded here so it does not get
+reopened.
+
+Dropped, with the reason:
+
+| Panel | Why it is out |
+| --- | --- |
+| `01_map` | station card: `N free of 100`, `65 locked`, `Watch a video, open +10 - Free for this station. No payment.` |
+| `02_stations` | station list: the same `free of` counts and the same footer line on every card |
+| `06_vocab` | word card: `42 free of 120`, `78 locked`, the same footer line |
+| `07_module` | adaptive module: `Free plan: questions come from your open stations.` (`modulePoolNote`, `lib/l10n/app_en.arb:232`) |
+
+The six that ship, all clean of free wording:
+
+`03_reading` (question), `04_writing` (question), `05_solution` (worked solution),
+`08_plan` (populated plan), `09_review` (mistakes), `10_timed` (timer).
+
+Two more claim-free screens exist and were considered, then rejected:
+
+- **Onboarding slide 1** (`Your score quest starts here`). No free claim, but it is a
+  marketing slide, not the product working.
+- **Settings.** No free claim, but it carries an `Upgrade to Premium` row, which is a
+  purchase prompt on a store frame. It breaks no written rule and earns nothing.
+
+The panel count was reached by opening each frame at full size, not by reading
+filenames. If a screen is added to the app later, check it for free wording before it
+enters this list; the two free strings above are copy and will reappear on any new
+screen that reuses the station card.
+
+## The harness, corrected 26 Dec 2026
+
+Two defects in `test/screenshot_test.dart`, both fixed, no app code touched.
+
+- **Every frame was 360x800.** The harness set `physicalSize = 1080x2400` and
+  `devicePixelRatio = 3.0`, then captured `find.byType(Scaffold)`. A golden of a
+  widget is taken at that widget's logical size, so the frame came out at 360x800 -
+  the logical size, not the surface - and was too small to compose a store panel
+  from. Capture `find.byType(MaterialApp)` and the frame is 1080x2400. Any set in the
+  fleet that looks like a sub-1080 raw widget render is probably this same line.
+- **The debug banner was on.** The harness built its own `MaterialApp` without
+  `debugShowCheckedModeBanner: false`, so a red corner sat over the top-right of every
+  frame, covering the `Correct: N` chip on the question screens. Fixed in the harness
+  wrapper; `lib/app.dart:59` already sets it false for the app itself, which is why the
+  app on a phone never showed it.
+
+The harness now writes eleven frames at 1080x2400: `drills_en`, `module_en`,
+`vocab_en`, `drills_ar`, `question_en`, `question_ar`, `question_answered_en`,
+`explanation_en`, `plan_en`, `settings_en`, `onboarding_en`. The four original frames
+are unchanged in what they capture; the rest are the screens the set is composed from.
+
+`test/goldens/` is still not committed. A run produces the frames and nothing records
+them, so the next person cannot tell a stale frame from a fresh one. Committing them,
+or a manifest with their hashes, is open work.
+
+## Arabic
+
+An Arabic satprep set can differ from the English one only in the interface strings.
+The question bank is English (`lib/features/quiz/data/`), so the Arabic frame mirrors
+the chrome - counter right, chips right, options right-aligned - while the question and
+its four options stay in English. That is correct bidi rendering of English content,
+not a broken frame. Anyone promising an Arabic listing for this app should read this
+first: there is no Arabic question content to show.
+
