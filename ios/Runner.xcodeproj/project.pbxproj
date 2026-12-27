@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0F2C7EF6C5757E054D40E021 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 934662308014555FFFE054DC /* InfoPlist.strings */; };
+
 		07AD7C8511919739AB8FF571 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 357400FFCF4A835A727650CC /* GoogleService-Info.plist */; };
 		A1B2C3D42E5F60718293A4B5 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42E5F60718293A4B6 /* PrivacyInfo.xcprivacy */; };
 		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
@@ -44,6 +46,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		637BCBAC7F05CB4CFD1D001B /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+
 		357400FFCF4A835A727650CC /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		A1B2C3D42E5F60718293A4B6 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
@@ -130,7 +134,8 @@
 				74858FAE1ED2DC5600515810 /* AppDelegate.swift */,
 				7884E8672EC3CC0400C636F2 /* SceneDelegate.swift */,
 				74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */,
-			);
+							934662308014555FFFE054DC /* InfoPlist.strings */,
+);
 			path = Runner;
 			sourceTree = "<group>";
 		};
@@ -203,6 +208,7 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
+		ar,
 				Base,
 			);
 			mainGroup = 97C146E51CF9000F007C117D;
@@ -237,6 +243,7 @@
 				97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */,
 				97C146FC1CF9000F007C117D /* Main.storyboard in Resources */,
 				A1B2C3D42E5F60718293A4B5 /* PrivacyInfo.xcprivacy in Resources */,
+				0F2C7EF6C5757E054D40E021 /* InfoPlist.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -320,6 +327,14 @@
 				97C147001CF9000F007C117D /* Base */,
 			);
 			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		934662308014555FFFE054DC /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				637BCBAC7F05CB4CFD1D001B /* ar */,
+			);
+			name = InfoPlist.strings;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */
