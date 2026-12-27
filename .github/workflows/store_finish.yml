@@ -21,7 +21,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         if: inputs.mode == 'play_submit'
         with: {channel: stable, flutter-version: 3.50.3, cache: true}
-      - name: Build signed AAB 1.2.2+6
+      - name: Build signed AAB 1.2.3+7
         if: inputs.mode == 'play_submit'
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
@@ -48,6 +48,11 @@ jobs:
           flutter pub get && flutter gen-l10n
           flutter build appbundle --release --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY"
           ls -la build/app/outputs/bundle/release/
+          AAB=build/app/outputs/bundle/release/app-release.aab
+          unzip -p "$AAB" "BUNDLE-METADATA/com.android.tools.build.libraries/dependencies.pb" > /tmp/deps.pb || true
+          echo "billing deps in bundle:"; strings /tmp/deps.pb | grep -i -A1 -B1 billing | head -20 || true
+          if strings /tmp/deps.pb | grep -qE "billingclient|billing" && strings /tmp/deps.pb | grep -q "7.1.1"; then echo "::error::Billing Library 7.1.1 still in bundle"; exit 1; fi
+          grep -A2 "purchases_flutter:" pubspec.lock | head -5
       - run: pip install --quiet google-auth requests "pyjwt[crypto]" pillow
       - name: Run finish tool
         env:
