@@ -213,10 +213,10 @@ def play_submit():
               headers={"Content-Type":"application/octet-stream"})
     print("bundle upload",r.status_code,r.text[:300])
     code=str(r.json().get("versionCode"))
-    notes={"en-US":"Score Quest map with Reading and Writing stations, worked solutions and word cards. Latin digits everywhere.",
-           "ar":"خريطة مهمة النتيجة مع محطتي القراءة والكتابة وحلول مشروحة وبطاقات مفردات.",
-           "es-419":"Mapa Misión Puntaje con estaciones de lectura y escritura, soluciones paso a paso y tarjetas."}
-    body={"track":"production","releases":[{"name":"1.2.2","versionCodes":[code],"status":"draft",
+    notes={"en-US":"Updated billing library for Google Play. Score Quest map, worked solutions and word cards.",
+           "ar":"تحديث مكتبة الدفع لجوجل بلاي. خريطة مهمة النتيجة وحلول مشروحة وبطاقات مفردات.",
+           "es-419":"Biblioteca de pagos actualizada para Google Play. Mapa Misión Puntaje y tarjetas."}
+    body={"track":"production","releases":[{"name":"1.2.3","versionCodes":[code],"status":"draft",
       "releaseNotes":[{"language":k,"text":v} for k,v in notes.items()]}]}
     r=ps.put(f"{BASE}/edits/{eid}/tracks/production",json=body)
     print("track",r.status_code,r.text[:300])
