@@ -61,9 +61,11 @@ class PremiumService {
   static Future<bool> purchase(StoreProduct product) async {
     if (!_configured) return false;
     try {
-      final info = await Purchases.purchaseStoreProduct(product);
-      final active =
-          info.entitlements.all[IAPConfig.entitlementId]?.isActive ?? false;
+      final result =
+          await Purchases.purchase(PurchaseParams.storeProduct(product));
+      final active = result.customerInfo.entitlements
+              .all[IAPConfig.entitlementId]?.isActive ??
+          false;
       if (active) await _persist(true);
       return active;
     } catch (e) {
